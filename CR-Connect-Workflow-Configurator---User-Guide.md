@@ -1,3 +1,4 @@
+
 # Workflow Configuration
 
 ## User Experience (UX) and Usability Guidelines
@@ -67,7 +68,7 @@ If a set of fields belong together, you can add a `group` property:
 All fields with that same group name will be gathered together and displayed in a single box in the form.
 
 
-#### Hiding fields
+### Hiding fields
 
 Fields can be hidden and shown conditionally with a Javascript expression, which will be parsed on the front end by [Formly](https://formly.dev/guide/expression-properties). You can reference any other fields in the form using the prefix `model` in front of its Form Field ID. For example, if you have a `boolean` field with ID of `hasUploadedFile`, you can access its value with `model.hasUploadedFile` in the Formly expression.
 
@@ -76,7 +77,7 @@ Fields can be hidden and shown conditionally with a Javascript expression, which
 | `hide_expression` | `!(model.someBooleanFieldName && (model.enumFieldName === 'Other'))` |
 
 
-#### Required fields
+### Required fields
 
 To make a field required by default, add the following Validation Constraint:
 
@@ -91,7 +92,7 @@ If a field needs to be filled out based on the value of some other field(s) in t
 | `required_expression` | `!(model.someBooleanFieldName && (model.enumFieldName === 'Other'))` |
 
 
-#### Help text
+### Help text
 
 There are three places where help text will be displayed on the front end when the form is rendered:
 - Placeholder text: appears within the field if it is empty
@@ -107,7 +108,7 @@ To display each type of help text, add a custom property:
 | Placeholder text | `help` | `# This is a large heading\n\nParagraph of text goes here.\n\nThe next paragraph goes here. You can even insert [links](https://sartography.com)!\n\nThis is a list:\n- Apples\n- Oranges\n- Bananas` |
 
 
-#### Dynamic labels
+### Dynamic labels
 
 If the text label of a field needs to change based on the value of some other field(s) in the form, you can use a Formly Javascript expression (see above). The example below uses a ternary (if/then) operator to display a different label if the field `dogName` is filled out.
 
