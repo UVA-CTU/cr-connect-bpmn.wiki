@@ -5,23 +5,38 @@
 
 ### User Experience (UX) and Usability Guidelines
 
-#### Break down big, complicated tasks into smaller sub-processes.
-* If a 
+#### Break down big, complicated User Tasks into smaller Sub-Processes.
+* People are easily overwhelmed when presented with too much complexity at once. If a User Task has too many form fields and hide/show logic in it, that's a sign you need to break it out into multiple User Tasks, encapsulated by a Sub-Process.
+* By using Sub-Processes to encapsulate complexity, we can present users with only the information they need to see to accomplish one small thing at a time.
+* With Sub-Processes, your diagrams will also be easier to read and share with others!
 
 #### Limit the number of form fields on each form.
+* Humans are very bad at holding more than 7 things in their heads at once, so limit any single form in a single User Task to 5 (7 max) fields.
+* If a task requires capturing more than 7 fields, break up that task into either a linear or parallel set of User Tasks (see next point below).
 
+#### Provide a mapping between the real world and process flows.
+* If User Tasks really can be done at the same time, use Parallel Gateways to allow users to jump between tasks. Limit the number of _**parallel**_ User Tasks to 3 (5 max).
+* If some User Tasks MUST be done in order, represent those tasks as a linear sequence of tasks. Limit the number of **_sequential_** User Tasks to 3 (5 max).
 
 
 ### Form Field Types in Camunda Modeler
 
-By default, Camunda Modeler supports a very limited set of form field types. To provide more complete support on the front end, we use the form field Property attributes.
+By default, Camunda Modeler supports a very limited set of form field types:
+- `string`: Single line of text
+- `boolean`: Yes/No
+- `long`: Number
+- `date`: Date & Time
+- `enum`: Dropdown Box
+
+To provide more complete support on the front end, we use the form field Property attributes.
 
 You will need to add the following custom types (select `custom type` in the Type dropdown):
-- `textarea`
-- `file`
-- `files`
-- `tel`
-- `email`
+- `textarea`: Multiple lines of text
+- `file`: Single file
+- `files`: Multiple files
+- `tel`: Phone number
+- `email`: Email address
+- `url`: Website address
 
 Then to display each of the following types of form fields, set the type and, in some cases, add a custom property with the listed value.
 
@@ -39,6 +54,7 @@ Then to display each of the following types of form fields, set the type and, in
 | Multiple Files | `files` (Custom Type) | n/a | n/a |
 | Telephone number | `tel` (Custom Type) | n/a | n/a |
 | Email address | `email` (Custom Type) | n/a | n/a |
+| Web address | `url` (Custom Type) | n/a | n/a |
 
 
 ### Form Field Configuration
