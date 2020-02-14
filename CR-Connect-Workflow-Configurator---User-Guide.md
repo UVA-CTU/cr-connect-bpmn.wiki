@@ -1,34 +1,31 @@
-# CR Connect Workflow Configurator
+# Workflow Configuration
 
+## User Experience (UX) and Usability Guidelines
 
-## Workflow Configuration
-
-### User Experience (UX) and Usability Guidelines
-
-#### Break down big, complicated User Tasks into smaller Sub-Processes.
+### Break down big, complicated User Tasks into smaller Sub-Processes.
 * People are easily overwhelmed when presented with too much complexity at once. If a User Task has too many form fields and hide/show logic in it, that's a sign you need to break it out into multiple User Tasks, encapsulated by a Sub-Process.
 * By using Sub-Processes to encapsulate complexity, we can present users with only the information they need to see to accomplish one small thing at a time.
 * With Sub-Processes, your diagrams will also be easier to read and share with others!
 
-#### Limit the number of form fields on each form.
+### Limit the number of form fields on each form.
 * Humans are very bad at holding more than 7 things in their heads at once, so limit any single form in a single User Task to 5 (7 max) fields.
 * If a task requires capturing more than 7 fields, break up that task into either a linear or parallel set of User Tasks (see next point below).
 
-#### Provide a mapping between the real world and process flows.
+### Provide a mapping between the real world and process flows.
 * If User Tasks really can be done at the same time, use Parallel Gateways to allow users to jump between tasks. Limit the number of _**parallel**_ User Tasks to 3 (5 max).
 * If some User Tasks MUST be done in order, represent those tasks as a linear sequence of tasks. Limit the number of **_sequential_** User Tasks to 3 (5 max).
 
 
-### Form Field Types in Camunda Modeler
+## Form Field Types
 
-By default, Camunda Modeler supports a very limited set of form field types:
+By default, the bpmnjs/Camunda modeler supports a very limited set of form field types:
 - `string`: Single line of text
 - `boolean`: Yes/No
 - `long`: Number
 - `date`: Date & Time
 - `enum`: Dropdown Box
 
-To provide more complete support on the front end, we use the form field Property attributes.
+To provide more complete support for forms, we use custom types and the form field Property attributes.
 
 You will need to add the following custom types (select `custom type` in the Type dropdown):
 - `textarea`: Multiple lines of text
@@ -49,7 +46,10 @@ Then to display each of the following types of form fields, set the type and, in
 | Dropdown box | `enum` | n/a | n/a |
 | Checkboxes | `enum` | `enum_type` | `checkbox` |
 | Radio buttons | `enum` | `enum_type` | `radio` |
-| Textarea (multi-line text) | `textarea` (Custom Type) | n/a | n/a |
+| Textarea (multi-line text) | `textarea` (Custom Type) | (optional properties below) |  |
+|                            |                          | `rows`     | a number, e.g., `20` |
+|                            |                          | `cols`     | a number, e.g., `20` |
+|                            |                          | `autosize` | `true|false` |
 | Single File | `file` (Custom Type) | n/a | n/a |
 | Multiple Files | `files` (Custom Type) | n/a | n/a |
 | Telephone number | `tel` (Custom Type) | n/a | n/a |
@@ -57,7 +57,14 @@ Then to display each of the following types of form fields, set the type and, in
 | Web address | `url` (Custom Type) | n/a | n/a |
 
 
-### Form Field Configuration
+### Grouping Fields
+If a set of fields belong together, you can add a `group` property:
+
+| Property > Id | Property > Value (example) |
+| ------------- | -------------------------- |
+| `group` | `Contact Information` |
+
+All fields with that same group name will be gathered together and displayed in a single box in the form.
 
 
 #### Hiding fields
