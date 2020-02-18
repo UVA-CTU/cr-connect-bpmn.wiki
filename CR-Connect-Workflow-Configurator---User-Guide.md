@@ -80,7 +80,7 @@ All fields with that same repeating section name will be gathered together and d
 
 ### Read-only fields
 
-Fields can be locked so the user won't be able to edit them. If you fill out the `defaultValue` field in the form field properties panel, that default value will display in the field. If the user has previously-saved task data, it will automatically override default value.
+Fields can be locked so the user won't be able to edit them. If you enter a Default Value in the form field properties panel, that default value will display in the field. If the user has previously-saved task data, it will automatically override default value.
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
