@@ -137,7 +137,7 @@ If a field needs to be filled out based on the value of some other field(s) in t
 There are three places where help text will be displayed on the front end when the form is rendered:
 - Placeholder text: appears within the field if it is empty
 - Description text: appears below the field
-- Help dialog text: appears in a pop-up when the `?` button next to the field is clicked. [Markdown formatting code](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links) is supported for this field, but you will need to [replace all line breaks with `\n`](https://codepen.io/ajluxn/full/WNvxJre) (for now).
+- Help dialog text: appears in a pop-up when the `?` button next to the field is clicked. [Markdown formatting code](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links) is supported for this field, but you will need to <a href="https://codepen.io/ajluxn/full/WNvxJre" target="_blank">[replace all line breaks with `\n`]</a> (for now).
 
 To display each type of help text, add a custom property:
 
