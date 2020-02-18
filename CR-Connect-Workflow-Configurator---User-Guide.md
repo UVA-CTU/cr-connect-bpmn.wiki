@@ -68,6 +68,25 @@ If a set of fields belong together, you can add a `group` property:
 All fields with that same group name will be gathered together and displayed in a single box in the form.
 
 
+### Repeating Sections
+If you want a user to be able add multiple groups of fields, you can add a `repeat` property:
+
+| Property > Id | Property > Value (example) |
+| ------------- | -------------------------- |
+| `repeat` | `Team Member` |
+
+All fields with that same repeating section name will be gathered together and displayed in a dialog in the form.
+
+
+### Read-only fields
+
+Fields can be locked so the user won't be able to edit them. If you fill out the `defaultValue` field in the form field properties panel, that default value will display in the field. If the user has previously-saved task data, it will automatically override default value.
+
+| Property > Id | Property > Value (example) |
+| ------------- | -------------------------- |
+| `read_only` | `true` |
+
+
 ### Hiding fields
 
 Fields can be hidden and shown conditionally with a Javascript expression, which will be parsed on the front end by [Formly](https://formly.dev/guide/expression-properties). You can reference any other fields in the form using the prefix `model` in front of its Form Field ID. For example, if you have a `boolean` field with ID of `hasUploadedFile`, you can access its value with `model.hasUploadedFile` in the Formly expression.
