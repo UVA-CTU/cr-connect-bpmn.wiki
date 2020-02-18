@@ -78,6 +78,27 @@ If you want a user to be able add multiple groups of fields, you can add a `repe
 All fields with that same repeating section name will be gathered together and displayed in a dialog in the form.
 
 
+### Default values
+
+For any form field, you can enter a value that will automatically populate the form field (unless the user has previously entered and saved a value in that field). Be aware that each form field type will expect different types of default values:
+
+| Field Display Type | Default Value (example) | Restrictions |
+| ------- | ----------------------- | ---- |
+| Text input box (single line) | `ABC, abc, 123, $%^` | Any alphanumeric characters or punctuation |
+| Number input box | `12345.678790` | Only integers or decimal numbers |
+| "Yes/No" radio buttons | `true` | Only the values `true` or `false` |
+| Date picker | `2020-02-18T16:35:07.842Z` | A date in the format `YYYY-MM-DDTHH:mm`. [See this link for more details](https://www.w3schools.com/js/js_date_formats.asp) |
+| Dropdown box | `some value` | Must exactly match one of the values in the values list |
+| Checkboxes | `some value` | Must exactly match one of the values in the values list |
+| Radio buttons | `some value` | Must exactly match one of the values in the values list |
+| Textarea (multi-line text) | `ABC, abc, 123, $%^` | Any alphanumeric characters or punctuation. Line breaks are not supported (for now) |
+| Single File | n/a | Default value not supported on this field type (for now) |
+| Multiple Files | n/a | Default value not supported on this field type (for now)  |
+| Telephone number | `(800) 987-6543` | Validly-formatted U.S. phone number, with or without punctuation |
+| Email address | `some.email@email-server.com` | Validly-formatted email address |
+| Web address | `https://some.web-address.edu` | Valid full URL, including the `http://` or `https://` at the beginning |
+
+
 ### Read-only fields
 
 Fields can be locked so the user won't be able to edit them. If you enter a Default Value in the form field properties panel, that default value will display in the field. If the user has previously-saved task data, it will automatically override default value.
