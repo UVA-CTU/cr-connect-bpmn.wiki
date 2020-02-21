@@ -73,7 +73,7 @@ If you want a user to be able add multiple groups of fields, you can add a `repe
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `repeat` | `Team Member` |
+| `repeat` | `Contact Information` |
 
 All fields with that same repeating section name will be gathered together and displayed in a dialog in the form.
 
