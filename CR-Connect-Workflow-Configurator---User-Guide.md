@@ -114,7 +114,7 @@ Fields can be hidden and shown conditionally with a Javascript expression, which
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `hide_expression` | `!(model.someBooleanFieldName && (model.enumFieldName === 'Other'))` |
+| `hide_expression` | `!(model.booleanFieldName && (model.enumFieldID === 'enumValueId'))` |
 
 
 ### Required fields
