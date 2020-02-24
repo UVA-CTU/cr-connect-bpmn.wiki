@@ -114,7 +114,11 @@ Fields can be hidden and shown conditionally with a Javascript expression, which
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `hide_expression` | `!(model.booleanFieldName && (model.enumFieldID === 'enumValueId'))` |
+| `hide_expression` | boolean (hide when Yes is selected): `model.someBooleanFieldName` |
+|                   | boolean (hide when No is selected): `!(model.someBooleanFieldName)` |
+|                   | boolean (hide when no selection made yet): `model.someBooleanFieldName == null` |
+|                   | enum-other than checkboxes: `model.enumFormFieldID === 'enumValueId'` |
+|                   | enum-checkboxes: `model.enumFormFieldID && model.enumValueId` |
 
 
 ### Required fields
@@ -129,9 +133,9 @@ If a field needs to be filled out based on the value of some other field(s) in t
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `required_expression` | boolean (hide when Yes is selected): `model.someBooleanFieldName` |
-|                       | boolean (hide when No is selected): `!(model.someBooleanFieldName)` |
-|                       | boolean (hide when no selection made yet): `model.someBooleanFieldName == null` |
+| `required_expression` | boolean (required when Yes is selected): `model.someBooleanFieldName` |
+|                       | boolean (required when No is selected): `!(model.someBooleanFieldName)` |
+|                       | boolean (required when no selection made yet): `model.someBooleanFieldName == null` |
 |                       | enum-other than checkboxes: `model.enumFormFieldID === 'enumValueId'` |
 |                       | enum-checkboxes: `model.enumFormFieldID && model.enumValueId` |
 
