@@ -129,9 +129,11 @@ If a field needs to be filled out based on the value of some other field(s) in t
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `required_expression` | boolean: `model.someBooleanFieldName` |
-|                       | enum-other than checkboxes: model.enumFormFieldID === 'enumValueId' |
-|                       | enum-checkboxes: model.enumFormFieldID && model.enumValueId |
+| `required_expression` | boolean (hide when Yes is selected): `model.someBooleanFieldName` |
+|                       | boolean (hide when No is selected): `!(model.someBooleanFieldName)` |
+|                       | boolean (hide when no selection made yet): `model.someBooleanFieldName == null` |
+|                       | enum-other than checkboxes: `model.enumFormFieldID === 'enumValueId'` |
+|                       | enum-checkboxes: `model.enumFormFieldID && model.enumValueId` |
 
 ### Help text
 
