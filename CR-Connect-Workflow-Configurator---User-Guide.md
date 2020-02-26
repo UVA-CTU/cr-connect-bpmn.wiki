@@ -152,6 +152,7 @@ To display each type of help text, add a custom property:
 | ----------------- | ------------- | -------------------------- |
 | Placeholder text | `placeholder` | `Enter your email address here` |
 | Description text | `description` | `Upload a digitally-signed PDF file that is no more than 1GB in size.` |
+| Formatted description text | `markdown_description` | `# Heading 1\n\nMarkdown text goes here.` |
 | Help dialog text | `help` | `# This is a large heading\n\nParagraph of text goes here.\n\nThe next paragraph goes here. You can even insert [links](https://sartography.com)!\n\nThis is a list:\n- Apples\n- Oranges\n- Bananas` |
 
 
