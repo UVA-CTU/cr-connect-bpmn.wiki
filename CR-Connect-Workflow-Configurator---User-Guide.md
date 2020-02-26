@@ -147,7 +147,7 @@ There are three places where help text will be displayed on the front end when t
 - Formatted description text: appears below the description text. [Markdown formatting code](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links) is supported for this field.\*
 - Help dialog text: appears in a pop-up when the `?` button next to the field is clicked. [Markdown formatting code](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links) is supported for this field.\*
 
-\* Please note that you will need to [replace all line breaks with `\n`](https://codepen.io/ajluxn/full/WNvxJre) (for now).
+_\* Please note that you will need to [replace all line breaks with `\n`](https://codepen.io/ajluxn/full/WNvxJre) (for now)._
 
 To display each type of help text, add a custom property:
 
