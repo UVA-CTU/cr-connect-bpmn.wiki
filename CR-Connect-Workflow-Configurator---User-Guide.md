@@ -23,6 +23,7 @@ The bpmnjs/Camunda modeler provides the ability to define data entry forms assoc
 #### Element Documentation field
 
 #### Name field
+The BPMN standard is to use a <verb noun> sequence when naming a User Task, e.g. Enter Study Info.  The leading verb is often redundant and not needed for naming the task in the application.  The application removes the first word in the Name field and uses that as a display field in the application.  If the resulting string is not desired, it can be overridden using the display_name property described in the Extensions tab below.
 
 ### Extensions tab
 | Property > Id | Property > Value (example) |
