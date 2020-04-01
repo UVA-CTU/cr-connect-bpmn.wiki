@@ -16,6 +16,18 @@
 * If User Tasks really can be done at the same time, use Parallel Gateways to allow users to jump between tasks. Limit the number of _**parallel**_ User Tasks to 3 (5 max).
 * If some User Tasks MUST be done in order, represent those tasks as a linear sequence of tasks. Limit the number of **_sequential_** User Tasks to 3 (5 max).
 
+## Form Types
+The bpmnjs/Camunda modeler provides the ability to define data entry forms associated with each User Task.  There are several fields in the modeler that are used to display information on the CR Connect data entry forms, including:
+
+### General tab
+#### Element Documentation field
+
+#### Name field
+
+### Extensions tab
+| Property > Id | Property > Value (example) |
+| ------------- | -------------------------- |
+|display_name | text entry to override General tab Name field |
 
 ## Form Field Types
 
