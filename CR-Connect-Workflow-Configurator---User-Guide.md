@@ -53,8 +53,12 @@ Then to display each of the following types of form fields, set the type and, in
 
 | Display | Type | Property > Id | Property > Value |
 | ------- | ---- | ------------- | ---------------- |
-| Text input box (single line) | `string` | n/a | n/a |
-| Number input box | `long` | n/a | n/a |
+| Text input box (single line) | `string` | (optional properties below) |  |
+|                            |                          | `min_length`     | a number, e.g., `1` |
+|                            |                          | `max_length`     | a number, e.g., `999` |
+| Number input box | `long` | (optional properties below) |  |
+|                            |                          | `min`     | a number, e.g., `1` |
+|                            |                          | `max`     | a number, e.g., `999` |
 | "Yes/No" radio buttons | `boolean` | n/a | n/a |
 | Date picker | `date` | n/a | n/a |
 | Dropdown box | `enum` | n/a | n/a |
@@ -179,3 +183,13 @@ If the text label of a field needs to change based on the value of some other fi
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
 | `label_expression` | `!!model.dogName ? 'How old is ' + model.dogName + '?' : 'How old is your dog?'` |
+
+
+### Dynamic default values
+If you want to populate the default value of a field with the output of a Formly Javascript expression, add a `value_expression` property.
+
+| Property > Id | Property > Value (example) |
+| ------------- | -------------------------- |
+| `value_expression` | `model.otherFieldName` |
+
+
