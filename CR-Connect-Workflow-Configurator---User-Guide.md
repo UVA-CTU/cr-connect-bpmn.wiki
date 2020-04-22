@@ -63,7 +63,7 @@ Then to display each of the following types of form fields, set the type and, in
 | Textarea (multi-line text) | `textarea` (Custom Type) | (optional properties below) |  |
 |                            |                          | `rows`     | a number, e.g., `20` |
 |                            |                          | `cols`     | a number, e.g., `20` |
-|                            |                          | `autosize` | `true|false` |
+|                            |                          | `autosize` | `true\|false` |
 | Single File | `file` (Custom Type) | n/a | n/a |
 | Multiple Files | `files` (Custom Type) | n/a | n/a |
 | Telephone number | `tel` (Custom Type) | n/a | n/a |
