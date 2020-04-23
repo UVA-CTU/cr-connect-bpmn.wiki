@@ -53,12 +53,8 @@ Then to display each of the following types of form fields, set the type and, in
 
 | Display | Type | Property > Id | Property > Value |
 | ------- | ---- | ------------- | ---------------- |
-| Text input box (single line) | `string` | (optional properties below) |  |
-|                            |                          | `min_length`     | a number, e.g., `1` |
-|                            |                          | `max_length`     | a number, e.g., `999` |
-| Number input box | `long` | (optional properties below) |  |
-|                            |                          | `min`     | a number, e.g., `1` |
-|                            |                          | `max`     | a number, e.g., `999` |
+| Text input box (single line) | `string` | n/a | n/a |
+| Number input box | `long` | n/a | n/a |
 | "Yes/No" radio buttons | `boolean` | n/a | n/a |
 | Date picker | `date` | n/a | n/a |
 | Dropdown box | `enum` | n/a | n/a |
@@ -73,6 +69,22 @@ Then to display each of the following types of form fields, set the type and, in
 | Telephone number | `tel` (Custom Type) | n/a | n/a |
 | Email address | `email` (Custom Type) | n/a | n/a |
 | Web address | `url` (Custom Type) | n/a | n/a |
+
+### Min/Max Values
+
+To limit the length of a text input or textarea field, add the following Validation Constraint(s):
+
+| Constraint > Name | Constraint > Config |
+| ----------------- | ------------------- |
+| `min_length`     | a number, e.g., `1` |
+| `max_length`     | a number, e.g., `999` |
+
+To limit the values in a number field, add the following Validation Constraint(s):
+
+| Constraint > Name | Constraint > Config |
+| ----------------- | ------------------- |
+| `min`     | a number, e.g., `1` |
+| `max`     | a number, e.g., `999` |
 
 
 ### Grouping Fields
