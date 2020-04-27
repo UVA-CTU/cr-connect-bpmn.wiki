@@ -207,8 +207,9 @@ If you want to populate the default value of a field with the output of a Formly
 ### Search Field
 If a dropdown enum field is especially long, use this feature to add values from a spreadsheet.  It can also provide additional search capabilities for values in the list.
 
-#### Properties
+### Properties
 | Property > Id | Property > Value | Example |
+| ------------- | ---------------- | ------- |
 | enum.options.file | file name of spreadsheet used | customer_list.xls |
 | enum.options.value.column | column name of values to be stored | CUSTOMER_NUMBER |
 | enum.options.label.column | column name of entries to be searched | CUSTOMER_NAME |
