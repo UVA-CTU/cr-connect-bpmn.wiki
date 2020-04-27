@@ -211,6 +211,5 @@ If a dropdown enum field is especially long, use this feature to add values from
 | Property > Id | Property > Value | Example |
 | enum.options.file | file name of spreadsheet used | customer_list.xls |
 | enum.options.value.column | column name of values to be stored | CUSTOMER_NUMBER |
-| enum.options.label.column | column name of entries to be searched CUSTOMER_NAME |
+| enum.options.label.column | column name of entries to be searched | CUSTOMER_NAME |
 | enum.options.lookup | True | turns on search capabilities (omit this property if no lookup desired |
-| 
