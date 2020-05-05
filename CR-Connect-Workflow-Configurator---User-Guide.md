@@ -53,22 +53,22 @@ Then to display each of the following types of form fields, set the type and, in
 
 | Display | Type | Property > Id | Property > Value |
 | ------- | ---- | ------------- | ---------------- |
-| Text input box (single line) | `string` | n/a | n/a |
-| Number input box | `long` | n/a | n/a |
-| "Yes/No" radio buttons | `boolean` | n/a | n/a |
-| Date picker | `date` | n/a | n/a |
-| Dropdown box | `enum` | n/a | n/a |
+| Text input box (single line) | `string` | *leave blank* | *leave blank* |
+| Number input box | `long` | *leave blank* | *leave blank* |
+| "Yes/No" radio buttons | `boolean` | *leave blank* | *leave blank* |
+| Date picker | `date` | *leave blank* | *leave blank* |
+| Dropdown box | `enum` | *leave blank* | *leave blank* |
 | Checkboxes | `enum` | `enum_type` | `checkbox` |
 | Radio buttons | `enum` | `enum_type` | `radio` |
 | Textarea (multi-line text) | `textarea` (Custom Type) | (optional properties below) |  |
 |                            |                          | `rows`     | a number, e.g., `20` |
 |                            |                          | `cols`     | a number, e.g., `20` |
 |                            |                          | `autosize` | `true\|false` |
-| Single File | `file` (Custom Type) | n/a | n/a |
-| Multiple Files | `files` (Custom Type) | n/a | n/a |
-| Telephone number | `tel` (Custom Type) | n/a | n/a |
-| Email address | `email` (Custom Type) | n/a | n/a |
-| Web address | `url` (Custom Type) | n/a | n/a |
+| Single File | `file` (Custom Type) | *leave blank* | *leave blank* |
+| Multiple Files | `files` (Custom Type) | *leave blank* | *leave blank* |
+| Telephone number | `tel` (Custom Type) | *leave blank* | *leave blank* |
+| Email address | `email` (Custom Type) | *leave blank* | *leave blank* |
+| Web address | `url` (Custom Type) | *leave blank* | *leave blank* |
 
 ### Min/Max Values
 
