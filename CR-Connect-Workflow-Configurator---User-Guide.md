@@ -206,7 +206,7 @@ If you want to populate the default value of a field with the output of a Formly
 | `value_expression` | `model.otherFieldName` |
 
 ### Search Field
-If a dropdown enum field is especially long, use this feature to add values from a spreadsheet.  It can also provide additional search capabilities for values in the list.
+If a dropdown enum field is especially long, use this feature to add values from a spreadsheet.  It can also provide additional search capabilities for values in the list.  Use the Type -> `custom type` option add `autocomplete` in the parameter field and the following Properties below:
 
 #### Properties
 | Property > Id | Property > Value | Example |
