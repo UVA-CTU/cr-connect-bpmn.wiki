@@ -43,6 +43,7 @@ To provide more complete support for forms, we use custom types and the form fie
 
 You will need to add the following custom types (select `custom type` in the Type dropdown):
 - `textarea`: Multiple lines of text
+- `autocomplete`: dropdown list from spreadsheet file with optional search capabilities
 - `file`: Single file
 - `files`: Multiple files
 - `tel`: Phone number
