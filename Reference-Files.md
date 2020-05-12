@@ -1,7 +1,5 @@
 Some behavior of the overall system is guided by Excel Spreadsheets which we call Reference Files.  The following outlines which reference files exist, and how they can be used:
 
-## 1
-
 ## Investigators.xslx
 This controls the order of the investigators that could be linked to a study.
 It further describes the exact label that should be used, if it should be displayed
@@ -20,6 +18,14 @@ investigator with this type.
 | SCI		|Scientific Contact	|Optional	|Yes	|
 
 # Documents.xslx
+The Documents spreadsheet (here is an example of just the first few rows)
+is the canonical list of possible documents associated with a study. 
+Only documents in this list can be uploaded during the course of a workflow.
+These documents, when passed on to the IRB for review, will be named according
+to their category.
+The id column must match the id provided by the Protocol Builder API.  This 
+will allow us to correctly identify documents that were requested by the 
+Protocol Builder.
 
 | code                                       | category1                 | category2                                            | category3                           | Who Uploads? | id | description                                                    |
 |--------------------------------------------|---------------------------|------------------------------------------------------|-------------------------------------|--------------|----|----------------------------------------------------------------|
