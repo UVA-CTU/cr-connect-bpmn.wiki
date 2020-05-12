@@ -1,34 +1,20 @@
-You can write basic expressions in Decision Tables and at Exclusive gateways.  Here are are few examples:
+You can write basic expressions in Decision Tables and at Exclusive gateways.  Generally speaking, the python language is supported, and you can refer to accumulated data using dot notation.
 
-## string length
-Returns the length of a string.  
-Example: 
-``string length('abcd')
-4
+Here are are few examples of common expressions you can create, and the expected result.
 
+| Example                      | Result        |
+|------------------------------|---------------|
+| string length('abcd')        | 4             |
+| contains('abcXYZdef','XYZ')  | True          |
+| list contains(x,'b')         | True          |
+| list contains(x,'z')         | False         |
+| all ([True,True,True])       | True          |
+| all ([True,False,True])      | False         |
+| any ([False,False,False])    | False         |
+| any ([True,False,True])      | True          |
+| day of week('2020-05-07')    | 4             |
+| list contains(['x','y'],'x') | True          |
+| append(['a','b'], 'c')       | ['a','b','c'] |
+| now()                        | 2020-05-07    |
+| concatenate('a','b','c')     | "abc"         |
 
-
-"string length('abcd')",4,{}),
-                 ("contains('abcXYZdef','XYZ')",True,{}),
-                 ("list  contains(x,'b')",True,{'x':['a','b','c']}),
-                 ("list  contains(x,'z')", False,{'x':['a','b','c']}),
-                 #("list contains(['a','b','c'],'b')",True,{}), # fails due to parse error
-                 ("all ([True,True,True])", True, {}),
-                 ("all ([True,False,True])", False, {}),
-                 ("any ([False,False,False])", False, {}),
-                 ("any ([True,False,True])", True, {}),
-                 ("concatenate(a,b,c)",['a','b','c'],{'a':['a'],
-                                                      'b': ['b'],
-                                                      'c': ['c'],
-                                                      }),
-                 ("append(a,'c')",['a','b','c'],{'a':['a','b']}),
-                 ("now()",FeelInterval(datetime.datetime.now()-datetime.timedelta(seconds = 1),
-                                       datetime.datetime.now() + datetime.timedelta(seconds=1)),
-                  {}),
-                 ("day of week('2020-05-07')",4,{}),
-                 ("day of week(a)",0,{'a':datetime.datetime(2020,5,3)}),
-                 ("list contains(a.b,'x')", True, {'a': {'b': ['a', 'x']}}), #combo
-                 ("list contains(a.b,'c')", False, {'a': {'b': ['a', 'x']}}),
-                 ("list contains(a.keys(),'b')", True, {'a': {'b': ['a', 'x']}}),
-                 ("list contains(a.keys(),'c')", False, {'a': {'b': ['a', 'x']}}),
-                 ] 
