@@ -107,6 +107,13 @@ If you want a user to be able add multiple groups of fields, you can add a `repe
 
 All fields with that same repeating section name will be gathered together and displayed in a dialog in the form.
 
+#### Hiding a repeating section
+To hide the repeating section based on the value of some other field, add a `repeat_hide_expression` property to the *first field* in the repeating section (i.e., the set of fields with the same `repeat` property value):
+
+| Property > Id | Property > Value (example) |
+| ------------- | -------------------------- |
+| `repeat_hide_expression` | `model.someFieldName !== 'Some Value'` |
+
 
 ### Default values
 
