@@ -218,17 +218,19 @@ Set the type to **enum** and use the following properties to read the values in 
 #### Properties
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
-| enum.options.file | file name of spreadsheet used | customer_list.xls |
-| enum.options.value.column | column name of values to be stored | CUSTOMER_NUMBER |
-| enum.options.label.column | column name of entries to be searched | CUSTOMER_NAME |
+| options.file | file name of spreadsheet used | customer_list.xls |
+| options.value.column | This value will be saved to the field. | CUSTOMER_NUMBER |
+| options.label.column | This value will be displayed in the drop down (or searched, see later). | CUSTOMER_NAME |
 
 ### Searchable Dropdown Fields 
-If the enum list is too long, you can turn it into an auto-complete field by making two changes:
+If the enum list is too long, you can turn it into an auto-complete field.  At which point it will only be populated as the user types into the field.
 1. Use the Type -> `custom type` option add `autocomplete` 
-2. In the parameter field and the following Properties below:
 
+### LDAP Dropdown fields.
+You may need to search for personnel against the ldap server.  In this case:
+1. Use the Type -> `custom type` option add `autocomplete` 
+2. Add an ldap option to the properties.
 #### Properties
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
-| enum.options.lookup | True | turns on search capabilities 
-
+| options.ldap  | true             | true    |
