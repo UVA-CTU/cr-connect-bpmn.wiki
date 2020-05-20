@@ -1,0 +1,28 @@
+# Document Templates
+To dynamically generate a Word document from a template, add a Script Task with an Inline Script expression:
+
+```CompleteTemplate template_file_name.docx irb_document_code```
+
+Replace `template_file_name.docx` with your template file name. You may add new templates to a workflow specification using the "Upload Template File" button in the Configurator.
+
+## Task Data
+Use Jinja template syntax to display data gathered in a particular workflow task.
+
+## Images
+If a workflow specification contains a form field that allows users to upload image files, you may display those files in a Word template using the following syntax:
+
+```CompleteTemplate template_file_name.docx irb_document_code [form_field_id_1,form_field_id_2]```
+
+Replace `form_field_id_1,form_field_id_2` with a comma-delimited list of the fields you'd like to display in the Word document. The images will be available within the document template in a dictionary called `images`. The image file IDs will be available in a list if you used a `files` (multiple file) uploader, and as a single ID for a `file` (single file) uploader.
+
+For multiple-file uploader field:
+```
+{% for image_id in form_field_id_1 %}
+{{ images[image_id].image }}
+{% endfor %}
+```
+
+For a single-file uploader field:
+```
+{{ images[form_field_id_2].image }}
+```
