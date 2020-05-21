@@ -154,7 +154,7 @@ Fields can be hidden and shown conditionally with a Javascript expression, which
 | `hide_expression` | boolean (hide when Yes is selected): `model.someBooleanFieldName` |
 |                   | boolean (hide when No is selected): `!(model.someBooleanFieldName)` |
 |                   | boolean (hide when no selection made yet): `model.someBooleanFieldName == null` |
-|                   | enum-other than checkboxes: `model.enumFormFieldID === 'enumValueId'` |
+|                   | enum-other than checkboxes: `model.enumFormFieldID === 'enumValueId'` or `model.enumFormFieldID !== 'enumValueId'` or `!(model.enumFormFieldID === 'enumValueId')` |
 |                   | enum-checkboxes: `model.enumFormFieldID && model.enumValueId` |
 
 
