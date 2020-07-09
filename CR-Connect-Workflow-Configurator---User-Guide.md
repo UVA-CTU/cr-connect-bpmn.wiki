@@ -102,8 +102,10 @@ All fields with that same group name will be gathered together and displayed in 
 If you want a user to be able add multiple groups of fields, you can add a `repeat` property:
 
 | Property > Id | Property > Value (example) |
-| ------------- | -------------------------- |
-| `repeat` | `Contact Information` |
+| --------------------- | -------------------------------- |
+| `repeat` | `ConInfo` |
+| `repeat_title` | `Add information for each Contact Type` |
+| `repeat_button_label` | `Add Contact Info` |
 
 All fields with that same repeating section name will be gathered together and displayed in a dialog in the form.
 
