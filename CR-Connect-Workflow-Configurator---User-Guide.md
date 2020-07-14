@@ -200,7 +200,7 @@ To display each type of help text, add a custom property:
 
 ### Dynamic labels
 
-If the text label of a field needs to change based on the value of some other field(s) in the form, you can use a Formly Javascript expression (see above). The example below uses a ternary (if/then) operator to display a different label if the string field `dogName` is filled out. _(Note that the double `!` at the beginning of the example converts the string field to a boolean, returning `true` if there is a value and `false` if there is not a value.)_
+If the text label of a field needs to change based on the value of some other field(s) in the form, you can use a Formly Javascript expression (see above). The example below uses a ternary (if/then) operator to display a different label if the string field `dogName` is filled out. _(Note that the double `!` at the beginning of the example converts the string field to a boolean, returning_ `true` _if there is a value and_ `false` _if there is not a value.)_
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
