@@ -230,8 +230,9 @@ Set the type to **enum** and use the following properties to read the values in 
 If the enum list is too long, you can turn it into an auto-complete field.  At which point it will only be populated as the user types into the field.
 1. Use the Type -> `custom type` option add `autocomplete`
 1. The default number of hits in the resulting list as the user types is 5.. This number can be changed by adding an `autocomplete_num` Property and entering the desired number of results displayed as a numeric value in the Value field.
+
 |   Property > Id   | Property > Value | Example |
-| -----------====-- | ---------------- | ------- |
+| ----------------- | ---------------- | ------- |
 | autocomplete_num  | integer > 0      | 15      |
 
 
