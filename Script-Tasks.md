@@ -11,7 +11,7 @@ Use Jinja template syntax to display data gathered in a particular workflow task
 ## Images
 If a workflow specification contains a form field that allows users to upload image files, you may display those files in a Word template using the following syntax:
 
-```CompleteTemplate template_file_name.docx irb_document_code [form_field_id_1,form_field_id_2]```
+```complete_template('template_file_name.docx', irb_document_code [form_field_id_1,form_field_id_2]```
 
 Replace `form_field_id_1,form_field_id_2` with a comma-delimited list (with _**no spaces**_) of the fields you'd like to display in the Word document. The images will be available within the document template in a dictionary called `images`. The image file IDs will be available in a list if you used a `files` (multiple file) uploader, and as a single ID for a `file` (single file) uploader.
 
