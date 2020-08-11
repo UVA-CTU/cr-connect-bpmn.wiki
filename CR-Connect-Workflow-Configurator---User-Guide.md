@@ -214,16 +214,28 @@ If you want to populate the default value of a field with the output of a Formly
 | ------------- | -------------------------- |
 | `value_expression` | `model.otherFieldName` |
 
-### Dropdown Fields
+
+### Populating `enum` Field Options
+Dropdown fields, checkbox groups, and radio button groups can all have their options populated from two different dynamic sources: spreadsheets and task data.
+
+#### Populating options from a spreadsheet
 Dropdown values can be read from a separate spreadsheet if it becomes cumbersome to maintain them in the BPMN diagram.
 Set the type to **enum** and use the following properties to read the values in from a file:
-#### Properties
+
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
 | spreadsheet.name | file name of spreadsheet used | customer_list.xls |
 | spreadsheet.value.column | This is what will be saved in the task data. | CUSTOMER_NUMBER |
 | spreadsheet.label.column | This value will be displayed in the drop down (or searched, see later). | CUSTOMER_NAME |
 
+#### Populating options from current task data
+Dropdown values can be read from the current task data as well. Set the type to **enum** and use the following properties to read the values in from a file:
+
+| Property > Id | Property > Value | Example |
+| ------------- | ---------------- | ------- |
+| data.name | file name of spreadsheet used | customer_list.xls |
+| data.value.column | This is what will be saved in the task data. | CUSTOMER_NUMBER |
+| data.label.column | This value will be displayed in the drop down (or searched, see later). | CUSTOMER_NAME |
 
 
 ### Searchable Dropdown Fields 
