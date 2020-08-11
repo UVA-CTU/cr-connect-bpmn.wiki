@@ -224,18 +224,18 @@ Set the type to **enum** and use the following properties to read the values in 
 
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
-| spreadsheet.name | file name of spreadsheet used | customer_list.xls |
-| spreadsheet.value.column | This is what will be saved in the task data. | CUSTOMER_NUMBER |
-| spreadsheet.label.column | This value will be displayed in the drop down (or searched, see later). | CUSTOMER_NAME |
+| `spreadsheet.name` | file name of spreadsheet used | `customer_list.xls` |
+| `spreadsheet.value.column` | This is what will be saved in the task data. | `CUSTOMER_NUMBER` |
+| `spreadsheet.label.column` | This value will be displayed in the drop down (or searched, see later). | `CUSTOMER_NAME` |
 
 #### Populating options from current task data
 Dropdown values can be read from the current task data as well. Set the type to **enum** and use the following properties to read the values in from a file:
 
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
-| data.name | file name of spreadsheet used | customer_list.xls |
-| data.value.column | This is what will be saved in the task data. | CUSTOMER_NUMBER |
-| data.label.column | This value will be displayed in the drop down (or searched, see later). | CUSTOMER_NAME |
+| `data.name` | list in the task data to use to populate the `enum` field | `StudyInfo.investigators.values()` |
+| `data.value.column` | This is what will be saved in the task data. | `uid` |
+| `data.label.column` | This value will be displayed in the drop down (or searched, see later). | `display_name` |
 
 
 ### Searchable Dropdown Fields 
