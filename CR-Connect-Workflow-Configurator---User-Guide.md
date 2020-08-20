@@ -233,7 +233,7 @@ Dropdown values can be read from the current task data as well. Set the type to 
 
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
-| `data.name` | list in the task data to use to populate the `enum` field | `StudyInfo.investigators.values()` |
+| `data.name` | list in the task data to use to populate the `enum` field | `study_info('investigators').values()` |
 | `data.value.column` | This is what will be saved in the task data. | `uid` |
 | `data.label.column` | This value will be displayed in the drop down (or searched, see later). | `display_name` |
 
