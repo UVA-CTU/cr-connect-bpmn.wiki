@@ -256,3 +256,17 @@ You may need to search for personnel against the ldap server.  In this case:
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
 | ldap.lookup  | true             | true    |
+
+### Datastore
+Since task data is only accessible within the workflow, he datastore is a key value pair method to store data that can be saved in one workflow and retrieve it in another.  There are two types available:
+#### Study Datastore
+The study datastore allows a user to save data in one workflow within a study and retrieve it in another workflow in the same study.
+The format for script use is:
+`study_data_get(key,default)`
+`study_data_set(key,value)`
+
+#### User Datastore
+The user datastore allows a user to save data in one workflow within a study and retrieve it in another workflow in any study.
+The format for script use is:
+`user_data_get(key,default)`
+`user_data_set(key,value)`
