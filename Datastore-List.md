@@ -1,12 +1,13 @@
 # Overview
 
 ## Study Datastores
-|Value|Workflow(s) Set In|Workflow(s) Get In|
-|-----|------------------|------------------|
-| StudyShortName | Core Info | Data Security Plan |
-| PiUid | Personnel | Data Security Plan |
+|Type|Value|Workflow(s) Set In|Workflow(s) Get In|
+|----|-----|------------------|------------------|
+| Constant | StudyShortName | Core Info | Data Security Plan |
+| Constant | PiUid | Personnel | Data Security Plan |
 
 ## User Datastores
-|Value|Workflow(s) Set In|Workflow(s) Get In|
-|-----|------------------|------------------|
-| pi_experience_key | Personnel | Personnel |
+
+|Type|Value|Workflow(s) Set In|Workflow(s) Get In|
+|----|-----|------------------|------------------|
+| Dynamic | pi_experience_key | Personnel | Personnel |
