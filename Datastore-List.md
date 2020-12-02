@@ -1,7 +1,8 @@
 # Overview
 
 ## Study Datastores
-| Value          | Workflow Set In | Workflow Get In |
-| StudyShortName | Core Info       | DSP             |
+|Value|Workflow(s) Set In|Workflow(s) Get In|
+|-----|------------------|------------------|
+| StudyShortName | Core Info | Data Security Plan |
 
 ## User Datastores
