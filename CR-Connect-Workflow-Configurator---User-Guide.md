@@ -262,13 +262,13 @@ Occasionally there is a need to access data saved in one workflow in another wor
 #### Study Datastore
 The study datastore allows a user to save data in one workflow within a study and retrieve it in another workflow in the same study.
 The format for script use is:
-Store: `study_data_set(key,value)`
-Retrieve: `study_data_get(key,default)`
+* Store: `study_data_set(key,value)`
+* Retrieve: `study_data_get(key,default)`
 
 #### User Datastore
 The user datastore allows a user to save data in one workflow within a study and retrieve it in another workflow in any study.
 The format for script use is:
-Store: `user_data_set(key,value)`
-Retrieve: `user_data_get(key,default)`
+* Store: `user_data_set(key,value)`
+* Retrieve: `user_data_get(key,default)`
 
 A [Datastore List](https://github.com/sartography/cr-connect-bpmn/wiki/Datastore-List) is available to store information about each key value pair used in CR Connect 2.
