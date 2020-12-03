@@ -258,17 +258,17 @@ You may need to search for personnel against the ldap server.  In this case:
 | ldap.lookup  | true             | true    |
 
 ### Datastore
-Since task data is only accessible within the workflow, he datastore is a key value pair method to store data that can be saved in one workflow and retrieve it in another.  There are two types available:
+Occasionally there is a need to access data saved in one workflow in another workflow. Since task data is only accessible within the workflow, the ability to store data and retrieve it is available, aka the datastore.  The datastore is a key value pair with two available types:
 #### Study Datastore
 The study datastore allows a user to save data in one workflow within a study and retrieve it in another workflow in the same study.
 The format for script use is:
-`study_data_get(key,default)`
-`study_data_set(key,value)`
+Store: `study_data_set(key,value)`
+Retrieve: `study_data_get(key,default)`
 
 #### User Datastore
 The user datastore allows a user to save data in one workflow within a study and retrieve it in another workflow in any study.
 The format for script use is:
-`user_data_get(key,default)`
-`user_data_set(key,value)`
+Store: `user_data_set(key,value)`
+Retrieve: `user_data_get(key,default)`
 
-[Datastore List](https://github.com/sartography/cr-connect-bpmn/wiki/Datastore-List)
+A [Datastore List](https://github.com/sartography/cr-connect-bpmn/wiki/Datastore-List) is available to store information about each key value pair used in CR Connect 2.
