@@ -271,4 +271,9 @@ The format for script use is:
 * Store: `user_data_set(key,value)`
 * Retrieve: `user_data_get(key,default)`
 
-A [Datastore List](https://github.com/sartography/cr-connect-bpmn/wiki/Datastore-List) is available to store information about each key value pair used in CR Connect 2.
+#### Terms
+* key - variable name used to identify the value being stored.
+* value - the data value to be associated with the key
+* default - value to return if key value pair has not been stored yet.  
+
+A [Datastore List](https://github.com/sartography/cr-connect-bpmn/wiki/Datastore-List) is available to document information about each key value pair used in CR Connect 2.
