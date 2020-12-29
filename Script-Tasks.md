@@ -26,3 +26,19 @@ For a single-file uploader field:
 ```
 {{ images[form_field_id_2].image }}
 ```
+
+# Email Messages
+Sends an email to the one or more recipients.
+
+```email('My Email Subject', "dhf8r@virginia.edu", pi.email)```
+
+The Documentation for the Script Task will be parsed as Markdown/Jinja and will make up the
+body of the email message you want to send.
+
+In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to 
+see if the generated email looks correct.
+
+
+
+
+
