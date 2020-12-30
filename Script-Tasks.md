@@ -36,7 +36,7 @@ The Documentation for the Script Task will be parsed as Markdown/Jinja and will 
 body of the email message you want to send.
 
 In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to 
-see if the generated email looks correct.
+see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
 
 
 
