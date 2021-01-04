@@ -237,6 +237,14 @@ Dropdown values can be read from the current task data as well. Set the type to 
 | `data.value.column` | This is what will be saved in the task data. | `uid` |
 | `data.label.column` | This value will be displayed in the drop down (or searched, see later). | `display_name` |
 
+### LDAP Dropdown fields.
+You may need to search for personnel against the ldap server.  In this case:
+1. Use the Type -> `custom type` option add `autocomplete` 
+2. Add an ldap.lookup property to the field, so we know this field should search ldap records.
+#### Properties
+| Property > Id | Property > Value | Example |
+| ------------- | ---------------- | ------- |
+| ldap.lookup  | true             | true    |
 
 ### Searchable Dropdown Fields 
 If the enum list is too long, you can turn it into an auto-complete field.  At which point it will only be populated as the user types into the field.
@@ -247,15 +255,7 @@ If the enum list is too long, you can turn it into an auto-complete field.  At w
 | ----------------- | ---------------- | ------- |
 | autocomplete_num  | integer > 0      | 15      |
 
-
-### LDAP Dropdown fields.
-You may need to search for personnel against the ldap server.  In this case:
-1. Use the Type -> `custom type` option add `autocomplete` 
-2. Add an ldap.lookup property to the field, so we know this field should search ldap records.
-#### Properties
-| Property > Id | Property > Value | Example |
-| ------------- | ---------------- | ------- |
-| ldap.lookup  | true             | true    |
+_Note: Currently Searchable Dropdown Fields does not work for enum lists populated from Task Data_
 
 ### Datastore
 Occasionally there is a need to access data saved in one workflow in another workflow. Since task data is only accessible within the workflow, the ability to store data and retrieve it is available, aka the datastore.  The datastore is a key value pair with two available types:
