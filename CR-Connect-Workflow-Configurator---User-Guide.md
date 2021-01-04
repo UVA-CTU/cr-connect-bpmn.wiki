@@ -215,7 +215,7 @@ If you want to populate the default value of a field with the output of a Formly
 | `value_expression` | `model.otherFieldName` |
 
 
-### Populating `enum` Field Options
+### Populating `enum` Dropdown Field Options
 Dropdown fields, checkbox groups, and radio button groups can all have their options populated from two different dynamic sources: spreadsheets and task data.
 
 #### Populating options from a spreadsheet
