@@ -28,7 +28,7 @@ The BPMN standard is to use a <verb noun> sequence when naming a User Task, e.g.
 ### Extensions tab
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-|display_name | text entry to override General tab Name field |
+|display_name | Can be a quoted string like "My title" or reference task data in dot notation, such as sub_invetigator.name |
 
 ## Form Field Types
 
