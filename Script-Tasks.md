@@ -39,6 +39,11 @@ In non-production environments, the email will be delivered to a shared mailtrap
 see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
 
 
+# Is File Uploaded
+It is possible to detect if a file has been uploaded for the current study, using the code in the Documents reference file. For example:
 
+```is_file_uploaded('Consent_AdultParentalPermission')```
+
+would return true if the Adult Parental Permission Consent form has been uploaded during any workflow related to the current study.
 
 
