@@ -144,7 +144,7 @@ Fields can be locked so the user won't be able to edit them. If you enter a Defa
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `read_only` | `true` |
+| `read_only` | `True` |
 
 
 ### Hiding fields
@@ -166,7 +166,7 @@ To make a field required by default, add the following Validation Constraint:
 
 | Constraint > Name | Constraint > Config |
 | ----------------- | ------------------- |
-| `required` | `true` |
+| `required` | `True` |
 
 If a field needs to be filled out based on the value of some other field(s) in the form, you can use a Formly Javascript expression (see above).
 
@@ -244,7 +244,7 @@ You may need to search for personnel against the ldap server.  In this case:
 #### Properties
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
-| ldap.lookup  | true             | true    |
+| ldap.lookup  | True             | True    |
 
 ### Searchable Dropdown Fields 
 If the enum list is too long, you can turn it into an auto-complete field.  At which point it will only be populated as the user types into the field.
