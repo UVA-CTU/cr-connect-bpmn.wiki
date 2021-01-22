@@ -32,11 +32,11 @@ Sends an email to the one or more recipients.
 
 ```email('My Email Subject', "dhf8r@virginia.edu", pi.email)```
 
-The Documentation for the Script Task will be parsed as Markdown/Jinja and will make up the
-body of the email message you want to send.
+The first argument is the subject of the email, all subsequent arguments should be email addresses in quotes, or variables containing an email address or a list of email addresses.
 
-In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to 
-see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
+The Element Documentation for the Script Task will be parsed as Markdown/Jinja and will make up the body of the email message you want to send.
+
+In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
 
 
 # Is File Uploaded
