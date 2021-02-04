@@ -6,9 +6,9 @@ The CR Connect Configurator lets you run a "Shield Test" in order to check the v
 2)
 _(insert graphic link from Mike here)_
 
-Clicking on the shield icon in either level runs a series of tests on the Workflow Specification, i.e., it will attempt to test BPMN, DMN and template files associated with the workflow specification.  The shield test engine will randomly populate form fields for all user tasks and run two passes, one with all fields and one with only required fields.  Messages for up to two errors generated while testing the workflow are displayed in a pop-up from the bottom of the page.  
+Clicking on the shield icon in either level runs a series of tests on the Workflow Specification, i.e., it will attempt to test BPMN, DMN and template files associated with the workflow specification.  The shield test engine will randomly populate form fields for all user tasks and run two passes, one with all fields and one with only required fields.  Since the fields are randomly populated, for complex workflows it is possible that not all paths are tested each time.  
 
-At the very least the error message shown is pulled directly from the Python interpreter.  In many cases the effort has been made to present these error messages first in clear layman's terms, followed by the more technical explanation.   
+Messages for up to two errors generated while testing the workflow are displayed in a pop-up from the bottom of the page.  At the very least the error message shown is pulled directly from the Python interpreter.  In many cases the effort has been made to present these error messages first in clear layman's terms, followed by the more technical explanation.   
 
 ### Understanding the Error Message
 
