@@ -246,6 +246,8 @@ You may need to search for personnel against the ldap server.  In this case:
 | ------------- | ---------------- | ------- |
 | ldap.lookup  | True             | True    |
 
+_Note: The autocomplete features for LDAP fields works by typing in a Computing ID, e.g. dhf8r, or the format Last Name, Fist Name, e.g. Funk, Daniel_
+
 ### Searchable Dropdown Fields 
 If the enum list is too long, you can turn it into an auto-complete field.  At which point it will only be populated as the user types into the field.
 1. Use the Type -> `custom type` option add `autocomplete`
