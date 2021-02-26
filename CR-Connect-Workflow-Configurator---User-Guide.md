@@ -22,8 +22,7 @@ The bpmnjs/Camunda modeler provides the ability to define data entry forms assoc
 ### General tab
 #### Element Documentation field
 When defining a user task you can give the user additional information through this field displayed in a markdown style text box. If that information is long and you'd like to consolidate some of it to a popup you'll need to include a block tag around your text and an extension to the task with the same name as the blocks ID attribute.
-```
-(example)
+
 Element Documentation Text:
 <block id="some_id">
 # How to do the thing
@@ -36,7 +35,6 @@ Extensions tab:
 | --------------- | ---------------- |
 | some_id | ### More detailed instructions on how to do the thing |
 
-```
 #### Name field
 The BPMN standard is to use a <verb noun> sequence when naming a User Task, e.g. Enter Study Info.  The leading verb is often redundant and not needed for naming the task in the application.  The application removes the first word in the Name field and uses that as a display field in the application.  If the resulting string is not desired, it can be overridden using the display_name property described in the Extensions tab below.
 
