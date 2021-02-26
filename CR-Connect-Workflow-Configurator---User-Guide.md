@@ -32,7 +32,7 @@ Element Documentation Text:
 # How to do the other thing
 </block>
 Extensions tab:
-| Property > Name| Property > Value  |
+| Property > Name | Property > Value  |
 | some_id | ### More detailed instructions on how to do the thing |
 
 ```
