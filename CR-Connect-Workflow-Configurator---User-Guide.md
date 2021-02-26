@@ -24,12 +24,14 @@ The bpmnjs/Camunda modeler provides the ability to define data entry forms assoc
 When defining a user task you can give the user additional information through this field displayed in a markdown style text box. If that information is long and you'd like to consolidate some of it to a popup you'll need to include a block tag around your text and an extension to the task with the same name as the blocks ID attribute.
 
 Element Documentation Text:
+```
 <block id="some_id">
 # How to do the thing
 </block>
 <block>
 # How to do the other thing
 </block>
+```
 Extensions tab:
 | Property > Name | Property > Value |
 | --------------- | ---------------- |
