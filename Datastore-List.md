@@ -6,6 +6,7 @@
 | Constant | StudyShortName | Core Info | Data Security Plan |
 | Constant | PiUid | Personnel | Data Security Plan |
 | Constant | RO_DeptName | Personnel | Dept. Chair Letter |
+| Constant | RO_SchlName | Personnel | Dept. Chair Letter |
 
 ## User Datastores
 
