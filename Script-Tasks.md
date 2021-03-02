@@ -46,4 +46,32 @@ It is possible to detect if a file has been uploaded for the current study, usin
 
 would return true if the Adult Parental Permission Consent form has been uploaded during any workflow related to the current study.
 
+# Study Access / Personnel
+It is possible to allow more than the owner of a workflow to log in and complete workflow tasks.
+To do add a new study assosciate, you can call:
+
+```update_study_associate(uid='sbp3ey',role='Unicorn Herder',send_email=False, access=True) ```
+The role is for information purposes only, and can be anything.  setting send_email to True will mean that all correspondence directed at the study owner will also be sent to this associate.  
+
+Be sure to set the access to true for this to have any effect on their ability to log in and see a study.  You can set this to false to remove a users ability to edit workflows.
+
+## Updating / Removing associates
+You can modify the list of all associates in one call by sending in an array to this command:
+```update_study_associates([{'uid':'sbp3ey','role':'Unicorn Herder', 'send_email': False, 'access':True}]) ```
+Calling this with an empty array will clear out all users associated with a study.
+
+## Retrieving a list of Associates
+Returns all people associated with the study - Will always return the study owner as associated
+example : 
+```get_study_associates() => [{'uid':'sbp3ey','role':'Unicorn Herder', 'send_email': False, 'access':True}] ```
+
+## Check for a specific associate
+Returns person assocated with study or an error if one is not associated.
+example : 
+```get_study_associate('sbp3ey') => {'uid':'sbp3ey','role':'Unicorn Herder', 'send_email': False, 
+'access':True}```
+
+
+
+
 
