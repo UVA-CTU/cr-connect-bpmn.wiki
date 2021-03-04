@@ -72,4 +72,4 @@ example :
 
 ## LDAP
 Attempts to create a dictionary with person details, using the provided argument (a UID) and look it up through LDAP.  If no UID is provided, then returns information about the current user.
-Examples: supervisor_info = ldap(supervisor_uid)   // Sets the supervisor information to ldap details for the given uid."
+Example: supervisor_info = ldap(supervisor_uid)   Sets the supervisor information to ldap details for the given uid."
