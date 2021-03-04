@@ -1,4 +1,4 @@
-# Document Templates
+## Document Templates
 To dynamically generate a Word document from a template, add a Script Task with an Inline Script expression:
 
 ```complete_template('template_file_name.docx' irb_document_code)```
@@ -27,7 +27,7 @@ For a single-file uploader field:
 {{ images[form_field_id_2].image }}
 ```
 
-# Email Messages
+## Email Messages
 Sends an email to the one or more recipients.
 
 ```email('My Email Subject', "dhf8r@virginia.edu", pi.email)```
@@ -39,14 +39,14 @@ The Element Documentation for the Script Task will be parsed as Markdown/Jinja a
 In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
 
 
-# Is File Uploaded
+## Is File Uploaded
 It is possible to detect if a file has been uploaded for the current study, using the code in the Documents reference file. For example:
 
 ```is_file_uploaded('Consent_AdultParentalPermission')```
 
 would return true if the Adult Parental Permission Consent form has been uploaded during any workflow related to the current study.
 
-# Study Access / Personnel
+## Study Access / Personnel
 It is possible to allow more than the owner of a workflow to log in and complete workflow tasks.
 To do add a new study assosciate, you can call:
 
@@ -55,22 +55,21 @@ The role is for information purposes only, and can be anything.  setting send_em
 
 Be sure to set the access to true for this to have any effect on their ability to log in and see a study.  You can set this to false to remove a users ability to edit workflows.
 
-## Updating / Removing associates
+### Updating / Removing associates
 You can modify the list of all associates in one call by sending in an array to this command:
 ```update_study_associates([{'uid':'sbp3ey','role':'Unicorn Herder', 'send_email': False, 'access':True}]) ```
 Calling this with an empty array will clear out all users associated with a study.
 
-## Retrieving a list of Associates
+### Retrieving a list of Associates
 Returns all people associated with the study - Will always return the study owner as associated
 example : 
 ```get_study_associates() => [{'uid':'sbp3ey','role':'Unicorn Herder', 'send_email': False, 'access':True}] ```
 
-## Check for a specific associate
+### Check for a specific associate
 Returns person assocated with study or an error if one is not associated.
 example : 
 ```get_study_associate('sbp3ey') => {'uid':'sbp3ey','role':'Unicorn Herder', 'send_email': False, 'access':True}```
 
-
-
-
-
+## LDAP
+Attempts to create a dictionary with person details, using the provided argument (a UID) and look it up through LDAP.  If no UID is provided, then returns information about the current user.
+Examples: supervisor_info = ldap(supervisor_uid)   // Sets the supervisor information to ldap details for the given uid."
