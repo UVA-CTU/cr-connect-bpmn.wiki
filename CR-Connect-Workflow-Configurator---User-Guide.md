@@ -21,17 +21,25 @@ The bpmnjs/Camunda modeler provides the ability to define data entry forms assoc
 
 ### General tab
 #### Element Documentation field
-When defining a user task you can give the user additional information through this field displayed in a markdown style text box. If that information is long and you'd like to consolidate some of it to a popup you'll need to include a block tag around your text and an extension to the task with the same name as the blocks ID attribute.
+When defining a user task you can give the user additional information through this field displayed in a markdown style text box. If that information is long and you'd like to consolidate some of it to a popup you'll need to include a info section around your text.  It will then show up as an info icon off to the far right, next to any content that follows the info tag.
 
 Element Documentation Text:
+(note, don't include that \ in front of the closing ```)
 ```
-<block id="some_id">
-# How to do the thing
-</block>
-<block>
-# How to do the other thing
-</block>
+```info 
+# More about squirels
+* Squirrels can find food buried beneath a foot of snow. ...
+* A squirrel's front teeth never stop growing. ...
+* Squirrels may lose 25 percent of their buried food to thieves. ...
+* They zigzag to escape predators. ...
+* Squirrels may pretend to bury a nut to throw off potential thieves. ...
+* A newborn squirrel is about an inch long.
+\```
+# Squirrels are funny 
 ```
+
+
+
 Extensions tab:
 | Property > Name | Property > Value |
 | --------------- | ---------------- |
