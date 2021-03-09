@@ -28,11 +28,17 @@ For a single-file uploader field:
 ```
 
 ## Email Messages
-Sends an email to the one or more recipients.
+Sends an email to the one or more recipients. Takes two arguments; subject and recipients.
+Recipients can be an email address, a list of email addresses, or the word `associated`.
 
-```email('My Email Subject', "dhf8r@virginia.edu", pi.email)```
+```email(subject='My Email Subject', recipients="dhf8r@virginia.edu")```
 
-The first argument is the subject of the email, all subsequent arguments should be email addresses in quotes, or variables containing an email address or a list of email addresses.
+```email(subject='My Email Subject', recipients=["dhf8r@virginia.edu", pi.email])```
+
+```email(subject='My Email Subject', recipients="associated")```
+
+If recipients is set to asoociated, then all users associated with the study who have the send_email bit set to True will receive the email.
+
 
 The Element Documentation for the Script Task will be parsed as Markdown/Jinja and will make up the body of the email message you want to send.
 
