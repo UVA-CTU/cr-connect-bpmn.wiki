@@ -52,7 +52,7 @@ It is possible to detect if a file has been uploaded for the current study, usin
 
 would return true if the Adult Parental Permission Consent form has been uploaded during any workflow related to the current study.
 
-## Study Access / Personnel
+## Personnel Study Access / Emails
 It is possible to allow more than the owner of a workflow to log in and complete workflow tasks.
 To do add a new study assosciate, you can call:
 
