@@ -3,9 +3,11 @@
 ## Study Datastores
 |Type|Value|Workflow(s) Set In|Workflow(s) Get In|
 |----|-----|------------------|------------------|
-| Constant | PiUid | Personnel | Data Security Plan |
-| Constant | RO_DeptName | Personnel | Dept. Chair Letter |
-| Constant | RO_SchlName | Personnel | Dept. Chair Letter |
+| Dynamic | PiUid | Personnel | Data Security Plan |
+| Dynamic | RO_DeptName | Personnel | Dept. Chair Letter |
+| Dynamic | RO_SchlName | Personnel | Dept. Chair Letter |
+| Dynamic | dsEnteralFunding | Funding Info | Master Workflow |
+| Dynamic | dsNonFundedAgreement | NonFundedAgreement | Master Workflow |
 
 ## User Datastores
 
