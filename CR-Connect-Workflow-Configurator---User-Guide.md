@@ -277,24 +277,3 @@ If the enum list is too long, you can turn it into an auto-complete field.  At w
 | autocomplete_num  | integer > 0      | 15      |
 
 _Note: Currently Searchable Dropdown Fields does not work for enum lists populated from Task Data_
-
-### Datastore
-Occasionally there is a need to access data saved in one workflow in another workflow. Since task data is only accessible within the workflow, the ability to store data and retrieve it is available, aka the datastore.  The datastore is a key value pair with two available types:
-#### Study Datastore
-The study datastore allows a user to save data in one workflow within a study and retrieve it in another workflow in the same study.
-The format for script use is:
-* Store: `study_data_set(key,value)`
-* Retrieve: `study_data_get(key,default)`
-
-#### User Datastore
-The user datastore allows a user to save data in one workflow within a study and retrieve it in another workflow in any study.
-The format for script use is:
-* Store: `user_data_set(key,value)`
-* Retrieve: `user_data_get(key,default)`
-
-#### Terms
-* key - variable name used to identify the value being stored.
-* value - the data value to be associated with the key
-* default - value to return if key value pair has not been stored yet.  
-
-A [Datastore List](https://github.com/sartography/cr-connect-bpmn/wiki/Datastore-List) is available to document information about each key value pair used in CR Connect 2.
