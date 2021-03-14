@@ -7,7 +7,7 @@
 | Dynamic | RO_DeptName | Personnel | Dept. Chair Letter |
 | Dynamic | RO_SchlName | Personnel | Dept. Chair Letter |
 | Dynamic | dsEnteralFunding | Funding Info | Master Workflow |
-| Dynamic | dsNonFundedAgreement | NonFundedAgreement | Master Workflow |
+| Dynamic | dsNonFundedAgreement | Funding Info | Master Workflow |
 
 ## User Datastores
 
