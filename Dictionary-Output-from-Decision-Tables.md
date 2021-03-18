@@ -5,3 +5,21 @@ Normally, this results in unique, independant variable names for each column. Ho
 For instance, instead of a decision table that ouput `name='Mona'` and `breed='Aussie'`, you could output a dictionary `{'name': 'Mona', 'breed': 'Aussie'}
 
 Decision Table:
+
+In the first column, the Output Name is set to dog.name
+
+![Decision Table First Column](https://user-images.githubusercontent.com/1569935/111663386-21407680-87e7-11eb-92d8-a0e7568852a0.png)
+
+In the second column, the Output Name is set to dog.breed
+
+![Decision Table Second Column](https://user-images.githubusercontent.com/1569935/111663625-62d12180-87e7-11eb-9446-de7fbe4c4657.png)
+
+Notice the the Decision Id is set to Decision_Dog.
+
+In the Business Rule Task, I set the Decision Ref to Decision_Dog, as usual.
+
+![Business Rule Task](https://user-images.githubusercontent.com/1569935/111663840-914efc80-87e7-11eb-8bba-5c1d29ca9217.png)
+
+I can access the output as a Python dictionary, or using the dot notation we provide.
+
+![Using the output](https://user-images.githubusercontent.com/1569935/111663861-96ac4700-87e7-11eb-8b26-438816d5bca7.png)
