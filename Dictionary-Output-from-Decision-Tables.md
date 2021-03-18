@@ -18,11 +18,11 @@ Notice that the Decision Id is set to Decision_Dog.
 
 ## Workflow Model
 
-In the Business Rule Task, I set the Decision Ref to Decision_Dog, as usual.
+In the Business Rule Task, set the Decision Ref to the Decision Id in the decision table. In this case, it is Decision_Dog
 
 ![Business Rule Task](https://user-images.githubusercontent.com/1569935/111663840-914efc80-87e7-11eb-8bba-5c1d29ca9217.png)
 
-I can access the output as a Python dictionary, or using the dot notation we provide.
+You can now access the output as a Python dictionary, using the dot notation we provide.
 
 This example outputs the data in Element Documentation. You could also access it in a Script Task.
 
