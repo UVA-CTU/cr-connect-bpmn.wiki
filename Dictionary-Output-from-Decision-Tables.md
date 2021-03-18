@@ -24,4 +24,6 @@ In the Business Rule Task, I set the Decision Ref to Decision_Dog, as usual.
 
 I can access the output as a Python dictionary, or using the dot notation we provide.
 
+This example outputs the data in Element Documentation. You could also access it in a Script Task.
+
 ![Using the output](https://user-images.githubusercontent.com/1569935/111663861-96ac4700-87e7-11eb-8b26-438816d5bca7.png)
