@@ -4,7 +4,7 @@ Normally, this results in unique, independant variable names for each column. Ho
 
 For instance, instead of a decision table that ouput `name='Mona'` and `breed='Aussie'`, you could output a dictionary `{'name': 'Mona', 'breed': 'Aussie'}
 
-Decision Table:
+## Decision Table
 
 In the first column, the Output Name is set to dog.name
 
@@ -14,7 +14,9 @@ In the second column, the Output Name is set to dog.breed
 
 ![Decision Table Second Column](https://user-images.githubusercontent.com/1569935/111663625-62d12180-87e7-11eb-9446-de7fbe4c4657.png)
 
-Notice the the Decision Id is set to Decision_Dog.
+Notice that the Decision Id is set to Decision_Dog.
+
+## Workflow Model
 
 In the Business Rule Task, I set the Decision Ref to Decision_Dog, as usual.
 
