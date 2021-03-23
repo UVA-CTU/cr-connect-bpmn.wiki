@@ -252,9 +252,13 @@ Dropdown values can be read from the current task data as well. Set the type to 
 
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
-| `data.name` | list in the task data to use to populate the `enum` field | `study_info('investigators').values()` |
-| `data.value.column` | This is what will be saved in the task data. | `uid` |
-| `data.label.column` | This value will be displayed in the drop down (or searched, see later). | `display_name` |
+| `data.name` | list in the task data to use to populate the `enum` field | See code block below table |
+| `data.value.column` | This is what will be saved in the task data. | `value` |
+| `data.label.column` | This value will be displayed in the drop down (or searched, see later). | `label` |
+
+`sponsors = study_info("sponsors")`
+
+`spon_enum = [{'value':sponsor['SPONSOR_ID'], 'label':sponsor['SP_NAME']} for sponsor in sponsors]`
 
 ### LDAP Dropdown fields.
 You may need to search for personnel against the ldap server.  In this case:
