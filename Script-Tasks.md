@@ -69,13 +69,13 @@ The Element Documentation for the Script Task will be parsed as Markdown/Jinja a
 In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
 
 
-## Is File Uploaded
+## Is File/Document Uploaded
 It is possible to detect if a file has been uploaded for the current study, using the code in the Documents reference file. For example:
 
 ```is_file_uploaded('Consent_AdultParentalPermission')```
 would return true if the Adult Parental Permission Consent form has been uploaded during any workflow related to the current study.
 
-## Deleting Documents
+## Deleting a File/Document
 You can delete a file using the code in the Documents reference file. For example:
 ```delete_file('Consent_AdultParentalPermission')```
 A list of documents can also be passed in.  If you like named arguments _delete_file(code='Consent....')_ is also acceptable.
