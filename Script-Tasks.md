@@ -73,8 +73,13 @@ In non-production environments, the email will be delivered to a shared mailtrap
 It is possible to detect if a file has been uploaded for the current study, using the code in the Documents reference file. For example:
 
 ```is_file_uploaded('Consent_AdultParentalPermission')```
-
 would return true if the Adult Parental Permission Consent form has been uploaded during any workflow related to the current study.
+
+## Deleting Documents
+You can delete a file using the code in the Documents reference file. For example:
+```delete_file('Consent_AdultParentalPermission')```
+A list of documents can also be passed in.  If you like named arguments _delete_file(code='Consent....')_ is also acceptable.
+
 
 ## Personnel Study Access / Emails
 It is possible to allow more than the owner of a workflow to log in and complete workflow tasks.
