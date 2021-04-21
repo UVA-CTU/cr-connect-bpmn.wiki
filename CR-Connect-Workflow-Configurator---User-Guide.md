@@ -20,14 +20,19 @@
 The bpmnjs/Camunda modeler provides the ability to define data entry forms associated with each User Task.  There are several fields in the modeler that are used to display information on the CR Connect data entry forms, including:
 
 ### General tab
-#### Element Documentation field
-When defining a user task you can give the user additional information through this field displayed in a markdown style text box. If that information is long and you'd like to consolidate some of it to a popup you'll need to include a info section around your text.  It will then show up as an info icon off to the far right, next to any content that follows the info tag.
+#### Footnotes
+When defining a user task you can give the user additional information through this field displayed in a markdown style text box. If that information is long and you'd like to consolidate some of it to a popup you'll need to include a footnote.  It will then show up as an info icon.
+
+Footnote like references can be added in line to paragraphs and headings.  They can occur anywhere in the text, this will result in them showing up as info button, that the user can click to view additional information.
 
 Element Documentation Text:
 (note, don't include that \ in front of the closing ```)
 ```
-```info 
-# More about squirels
+# Nature and Stuff
+## Cute things
+Squirrels[^6] are something some people know, and some don't.
+```[^6]
+# More about squirrels
 * Squirrels can find food buried beneath a foot of snow. ...
 * A squirrel's front teeth never stop growing. ...
 * Squirrels may lose 25 percent of their buried food to thieves. ...
@@ -35,10 +40,9 @@ Element Documentation Text:
 * Squirrels may pretend to bury a nut to throw off potential thieves. ...
 * A newborn squirrel is about an inch long.
 \```
-# Squirrels are funny 
 ```
 Will produce this effect (which opens on clicking the info button):
-![](https://github.com/sartography/cr-connect-bpmn/blob/dev/src/assets/images/squirrels.png)
+![](https://github.com/sartography/cr-connect-bpmn/blob/dev/src/assets/images/squirrels2.png)
 
 
 #### Name field
