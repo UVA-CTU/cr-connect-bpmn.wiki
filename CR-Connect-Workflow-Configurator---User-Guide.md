@@ -23,7 +23,9 @@ The bpmnjs/Camunda modeler provides the ability to define data entry forms assoc
 #### Footnotes
 When defining a user task you can give the user additional information through this field displayed in a markdown style text box. If that information is long and you'd like to consolidate some of it to a popup you'll need to include a footnote.  It will then show up as an info icon.
 
-Footnote like references can be added in line to paragraphs and headings.  They can occur anywhere in the text, this will result in them showing up as info button, that the user can click to view additional information.
+Footnote like references can be added in line to paragraphs and headings.  They can occur anywhere in the text, this will result in them showing up as info button, that the user can click to view additional information. The information that is displayed for a footnote must occur somewhere in the markdown as a code block that starts with the reference.
+
+A footnote should be in the form [^X], where X can be a number or a string.  Examples of valid footnotes: [^1] or [^squirrel]
 
 Element Documentation Text:
 (note, don't include that \ in front of the closing ```)
