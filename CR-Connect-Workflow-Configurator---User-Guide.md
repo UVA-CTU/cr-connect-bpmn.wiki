@@ -20,6 +20,9 @@
 The bpmnjs/Camunda modeler provides the ability to define data entry forms associated with each User Task.  There are several fields in the modeler that are used to display information on the CR Connect data entry forms, including:
 
 ### General tab
+#### Element Documentation
+Text entered into the Element Documentation section of a User or Manual task appears in the header.  In additional to text entry, Markdown can be used to for basic formatting, like bold, underline, tables, bulleted lists, etc.  The Markdown interpreter included used supports most [Basic](https://www.markdownguide.org/basic-syntax) and [Extended](https://www.markdownguide.org/extended-syntax/) formatting.  If Markdown formatting falls short, HTML can be used to supplement.  [Jinja](https://jinja.palletsprojects.com/en/2.11.x/) can also be used to inject variables from that task data into the documentation, and can allow you to do python like things within the markdown, such as looping over a list for instance, and display each item.
+
 #### Footnotes
 When defining a user task you can give the user additional information through this field displayed in a markdown style text box. If that information is long and you'd like to consolidate some of it to a popup you'll need to include a footnote.  It will then show up as an info icon.
 
