@@ -14,3 +14,8 @@
 |Type|Value|Workflow(s) Set In|Workflow(s) Get In|
 |----|-----|------------------|------------------|
 | Dynamic | pi_experience_key | Personnel | Personnel |
+
+## File Datastores
+
+|Type|Value|Workflow(s) Set In|Workflow(s) Get In|
+|----|-----|------------------|------------------|
