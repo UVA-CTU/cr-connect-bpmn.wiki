@@ -49,14 +49,14 @@ Squirrels[^6] are something some people know, and some don't.
 Will produce this effect (which opens on clicking the info button):
 ![](https://github.com/sartography/cr-connect-bpmn/blob/dev/src/assets/images/squirrels2.png)
 
-If you have multiple footnotes and would like to arrange them horizontally to save real estate at the top of the page, insert a [non-breaking space](https://stackoverflow.com/questions/40023013/tab-space-in-markdown) as desired to achieve separation between elements. 
+If you have multiple footnotes and would like to arrange them horizontally to save real estate at the top of the page, insert a [non-breaking space](https://stackoverflow.com/questions/40023013/tab-space-in-markdown) as desired to achieve separation between elements.  Use `&nbsp;` to add a single space, `&ensp;` to add 2 spaces, or `&emsp;` to add 4 spaces
 
-For example:
+The following example uses `emsp`:
 ```
 Squirrel habitat[^1]&emsp;&emsp;Acorns[^2]&emsp;&emsp;Other food sources[^3]
 ```
 
-Will produce this effect   
+To produce this effect:      
 ![](https://images.zenhubusercontent.com/57a0a334e40e5714b16cd4f1/df36d55e-bbd0-4b45-96b0-97c0868202e9)
 
 
