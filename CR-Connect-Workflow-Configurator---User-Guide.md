@@ -57,7 +57,8 @@ Squirrel habitat[^1]&emsp;&emsp;Acorns[^2]&emsp;&emsp;Other food sources[^3]
 \```
 ```
 
-Will produce this effect
+Will produce this effect   
+![](https://images.zenhubusercontent.com/57a0a334e40e5714b16cd4f1/df36d55e-bbd0-4b45-96b0-97c0868202e9)
 
 
 #### Name field
