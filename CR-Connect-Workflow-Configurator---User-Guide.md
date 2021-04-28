@@ -26,7 +26,7 @@ Text entered into the Element Documentation section of a User or Manual task app
 #### Footnotes
 When defining a user task you can give the user additional information through this field displayed in a markdown style text box. If that information is long and you'd like to consolidate some of it to a popup you'll need to include a footnote.  It will then show up as an info icon.
 
-Footnote like references can be added in line to paragraphs and headings.  They can occur anywhere in the text, this will result in them showing up as info button, that the user can click to view additional information. The information that is displayed for a footnote must occur somewhere in the markdown as a code block that starts with the reference.
+Footnote like references can be added in line to paragraphs and headings.  They can occur anywhere in the text, this will result in them showing up as an info button that the user can click to view additional information. The information that is displayed for a footnote must occur somewhere in the markdown as a code block that starts with the reference.
 
 A footnote should be in the form [^X], where X can be a number or a string.  Examples of valid footnotes: [^1] or [^squirrel]
 
@@ -48,6 +48,16 @@ Squirrels[^6] are something some people know, and some don't.
 ```
 Will produce this effect (which opens on clicking the info button):
 ![](https://github.com/sartography/cr-connect-bpmn/blob/dev/src/assets/images/squirrels2.png)
+
+If you have multiple footnotes and would like to arrange them horizontally to save real estate at the top of the page, insert a non-breaking space as desired to achieve separation between elements. 
+
+For example:
+```
+Squirrel habitat[^1]&emsp;&emsp;Acorns[^2]&emsp;&emsp;Other food sources[^3]
+\```
+```
+
+Will produce this effect
 
 
 #### Name field
