@@ -54,7 +54,7 @@ If you have multiple footnotes and would like to arrange them horizontally to sa
 - `&ensp;`to add 2 spaces
 - `&emsp;`to add 4 spaces
 
-The following example uses `emsp`:
+The following example uses `&emsp;`:
 ```
 Squirrel habitat[^1]&emsp;&emsp;Acorns[^2]&emsp;&emsp;Other food sources[^3]
 ```
