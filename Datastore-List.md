@@ -1,21 +1,24 @@
 # Overview
 
 ## Study Datastores
-|Type|Value|Workflow(s) Set In|Workflow(s) Get In|
-|----|-----|------------------|------------------|
-| Dynamic | PiUid | Personnel | Data Security Plan |
-| Dynamic | RO_DeptName | Personnel | Dept. Chair Letter |
-| Dynamic | RO_SchlName | Personnel | Dept. Chair Letter |
-| Dynamic | dsExteralFunding | Funding Info | Top Level Workflow |
-| Dynamic | dsNonFundedAgreement | Funding Info | Top Level Workflow |
+|Value|Workflow(s) Set In|Workflow(s) Get In|
+|-----|------------------|------------------|
+| PiUid | Personnel | Data Security Plan |
+| RO_DeptName | Personnel | Dept. Chair Letter |
+| RO_SchlName | Personnel | Dept. Chair Letter |
+| dsExteralFunding | Funding Info | Top Level Workflow |
+| dsNonFundedAgreement | Funding Info | Top Level Workflow |
 
 ## User Datastores
 
-|Type|Value|Workflow(s) Set In|Workflow(s) Get In|
-|----|-----|------------------|------------------|
-| Dynamic | pi_experience_key | Personnel | Personnel |
+|Value|Workflow(s) Set In|Workflow(s) Get In|
+|-----|------------------|------------------|
+| pi_experience_key | Personnel | Personnel |
 
 ## File Datastores
 
-|Type|Value|Workflow(s) Set In|Workflow(s) Get In|
-|----|-----|------------------|------------------|
+|Value|Workflow(s) Set In|Workflow(s) Get In|
+|-----|------------------|------------------|
+| Study_Protocol_Document_ProtocolVersionDate | Protocol et al | |
+| Study_Protocol_Document_ProtocolOwnerID | Protocol et al | |
+| Study_App_Doc_IRB_HSR_Application_Type | Protocol et al | |
