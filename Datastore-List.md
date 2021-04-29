@@ -19,7 +19,7 @@
 
 |Value|Workflow(s) Set In|Workflow(s) Get In|
 |-----|------------------|------------------|
-| Study_Protocol_Document_ProtocolVersionDate | Protocol et al | |
-| Study_Protocol_Document_ProtocolOwnerID | Protocol et al | |
-| Study_App_Doc_IRB_HSR_Application_Type | Protocol et al | |
-| NonUVAIRB_ContinApprNonUVAIRB_NonUVAIRB_ContinApprNonUVAIRB | Worksheet Documents -> Upload Initial & Last Continuation | |
+| fdsStudy_Protocol_Document_ProtocolVersionDate | Protocol et al | |
+| fdsStudy_Protocol_Document_ProtocolOwnerID | Protocol et al | |
+| fdsStudy_App_Doc_IRB_HSR_Application_Type | Protocol et al | |
+| fdsNonUVAIRB_ContinApprNonUVAIRB_NonUVAIRB_ContinApprNonUVAIRB | Worksheet Documents -> Upload Initial & Last Continuation | |
