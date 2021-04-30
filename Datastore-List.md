@@ -6,11 +6,11 @@
 | sdsPI_Uid | Personnel | Data Security Plan |
 | sdsRO_DeptName | Personnel | Dept. Chair Letter |
 | sdsRO_SchlName | Personnel | Dept. Chair Letter |
-| sdsExteralFunding | Funding Info | Top Level Workflow |
-| sdsNonFundedAgreement | Funding Info | Top Level Workflow |
-| sdsBudget | Funding Info | Top Level Workflow |
-| sdsBCA | Funding Info | Top Level Workflow |
-| sdsCTG | Core Info | Top Level Workflow |
+| sdsExteralFunding | Funding Info | Top Level |
+| sdsNonFundedAgreement | Funding Info | Top Level |
+| sdsBudget | Funding Info | Top Level |
+| sdsBCA | Funding Info | Top Level |
+| sdsCTG | Core Info | Top Level |
 
 ## User Datastores
 
