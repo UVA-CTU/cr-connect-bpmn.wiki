@@ -8,6 +8,7 @@
 | sdsRO_SchlName | Personnel | Dept. Chair Letter |
 | sdsExteralFunding | Funding Info | Top Level Workflow |
 | sdsNonFundedAgreement | Funding Info | Top Level Workflow |
+| sdsCTG | Core Info | Top Level Workflow |
 
 ## User Datastores
 
