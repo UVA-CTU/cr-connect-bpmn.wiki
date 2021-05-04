@@ -16,6 +16,7 @@ The format for script use is:
 * file_id - the unique id of a file associated with a workflow
 * key - variable name used to identify the value being stored.
 * default - value to return if key value pair has not been stored yet.  (Optional)
+
 The file datastore allows a user to save metadata in one workflow within a study and retrieve it in another workflow in that study.
 * Store: `file_data_set(file_id=x,key='somekey',value='somevalue')`
 * Retrieve: `file_data_get(file_id=x,key='somekey', default='xyz')`
@@ -122,3 +123,25 @@ Example: supervisor_info = ldap(supervisor_uid) sets the supervisor information 
 investigators = study_info('investigators')
 pi = study_info('investigators','PI')
 scs = study_info('investigators','SC')
+
+### IRB Info
+It is possible to access details from IRB Online about studies as well.  
+```
+irb_info = get_irb_info()
+```
+Which will return a dictionary of details we can get from IRB Oneline, similar to the following:
+```
+{
+    "AGENDA_DATE": "2021-04-15T00:00:00+00:00",
+    "DATE_MODIFIED": "2021-04-15T00:00:00+00:00",
+    "IRBEVENT": "IRB Event 1",
+    "IRB_ADMINISTRATIVE_REVIEWER": "IRB Admin Reviewer 1",
+    "IRB_OF_RECORD": "IRB of Record 1",
+    "IRB_REVIEW_TYPE": "IRB Review Type 1",
+    "IRB_STATUS": "IRB Status 1",
+    "STUDYIRBREVIEWERADMIN": "Study IRB Review Admin 1",
+    "UVA_IRB_HSR_IS_IRB_OF_RECORD_FOR_ALL_SITES": 1,
+    "UVA_STUDY_TRACKING": "UVA Study Tracking 1"
+  },
+```
+```
