@@ -13,9 +13,13 @@ The format for script use is:
 * Retrieve: `user_data_get(key,default)`
 
 ### File Datastore
-The user datastore allows a user to save metadata in one workflow within a study and retrieve it in another workflow in that study.
+* file_id - the unique id of a file associated with a workflow
+* key - variable name used to identify the value being stored.
+* default - value to return if key value pair has not been stored yet.  (Optional)
+The file datastore allows a user to save metadata in one workflow within a study and retrieve it in another workflow in that study.
 * Store: `file_data_set(file_id=x,key='somekey',value='somevalue')`
-* Retrieve: `file_data_get(file_id=x,key='somekey')`
+* Retrieve: `file_data_get(file_id=x,key='somekey', default='xyz')`
+
 
 ### Terms
 * key - variable name used to identify the value being stored.
