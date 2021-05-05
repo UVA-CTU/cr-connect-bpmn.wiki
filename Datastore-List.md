@@ -25,4 +25,6 @@
 | fdsStudy_Protocol_Document_ProtocolVersionDate | Protocol et al | |
 | fdsStudy_Protocol_Document_ProtocolOwnerID | Protocol et al | |
 | fdsStudy_App_Doc_IRB_HSR_Application_Type | Protocol et al | |
-| fdsNonUVAIRB_ContinApprNonUVAIRB_nonIRB_Name | Worksheet Documents -> Upload Initial & Last Continuation | |
+| fdsNonUVAIRB_ContinApprNonUVAIRB_nonIRB_Name | Non UVA IRB | |
+| fdsStudy_COIManPlan_DateSent | Study | |
+| fdsStudy_COIManPlan_PerWhoSent | Study | |
