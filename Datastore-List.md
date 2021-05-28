@@ -3,7 +3,6 @@
 ## Study Datastores
 | Key |Workflow(s) Set In|Workflow(s) Get In|
 |-----|------------------|------------------|
-| sdsPI_Uid | Personnel | Data Security Plan |
 | sdsRO_DeptName | Personnel | Dept. Chair Letter, Data Security Plan |
 | sdsRO_SchlName | Personnel | Dept. Chair Letter, Data Security Plan |
 | sdsExteralFunding | Funding Info | Top Level |
