@@ -172,8 +172,8 @@ For any form field, you can enter a value that will automatically populate the f
 | Checkboxes | `some value` | Must exactly match one of the values in the values list |
 | Radio buttons | `some value` | Must exactly match one of the values in the values list |
 | Textarea (multi-line text) | `ABC, abc, 123, $%^` | Any alphanumeric characters or punctuation. Line breaks are not supported (for now) |
-| Single File | n/a | Default value not supported on this field type (for now) |
-| Multiple Files | n/a | Default value not supported on this field type (for now)  |
+| Single File | null |  |
+| Multiple Files | null |  |
 | Telephone number | `(800) 987-6543` | Validly-formatted U.S. phone number, with or without punctuation |
 | Email address | `some.email@email-server.com` | Validly-formatted email address |
 | Web address | `https://some.web-address.edu` | Valid full URL, including the `http://` or `https://` at the beginning |
@@ -190,15 +190,14 @@ Fields can be locked so the user won't be able to edit them. If you enter a Defa
 
 ### Hiding fields
 
-Fields can be hidden and shown conditionally with a Javascript expression, which will be parsed on the front end by [Formly](https://formly.dev/guide/expression-properties). You can reference any other fields in the form using the prefix `model` in front of its Form Field ID. For example, if you have a `boolean` field with ID of `hasUploadedFile`, you can access its value with `model.hasUploadedFile` in the Formly expression.
+Fields can be hidden and shown conditionally with an expression.
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `hide_expression` | boolean (hide when Yes is selected): `model.someBooleanFieldName` |
-|                   | boolean (hide when No is selected): `!(model.someBooleanFieldName)` |
-|                   | boolean (hide when no selection made yet): `model.someBooleanFieldName == null` |
-|                   | enum-other than checkboxes: `model.enumFormFieldID === 'enumValueId'` or `model.enumFormFieldID !== 'enumValueId'` or `!(model.enumFormFieldID === 'enumValueId')` |
-|                   | enum-checkboxes: `model.enumFormFieldID && model.enumValueId` |
+| `hide_expression` | boolean (hide when Yes is selected): `someBooleanFieldName` |
+|                   | boolean (hide when No is selected): `!(someBooleanFieldName)` |
+|                   | boolean (hide when no selection made yet): `someBooleanFieldName == null` |
+|                   | enum: `enumFormFieldID == 'enumValueId'` or `enumFormFieldID != 'enumValueId'` |
 
 
 ### Required fields
@@ -209,15 +208,14 @@ To make a field required by default, add the following Validation Constraint:
 | ----------------- | ------------------- |
 | `required` | `True` |
 
-If a field needs to be filled out based on the value of some other field(s) in the form, you can use a Formly Javascript expression (see above).
+If a field needs to be filled out based on the value of some other field(s) in the form, you can use a Python expression (see above).
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `required_expression` | boolean (required when Yes is selected): `model.someBooleanFieldName` |
-|                       | boolean (required when No is selected): `!(model.someBooleanFieldName)` |
-|                       | boolean (required when no selection made yet): `model.someBooleanFieldName == null` |
-|                       | enum-other than checkboxes: `model.enumFormFieldID === 'enumValueId'` |
-|                       | enum-checkboxes: `model.enumFormFieldID && model.enumValueId` |
+| `required_expression` | boolean (required when Yes is selected): `someBooleanFieldName` |
+|                       | boolean (required when No is selected): `!(someBooleanFieldName)` |
+|                       | boolean (required when no selection made yet): `someBooleanFieldName == null` |
+|                       | enum: `enumFormFieldID == 'enumValueId'` |
 
 ### Help text
 
@@ -253,7 +251,7 @@ If you want to populate the default value of a field with the output of a Formly
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `value_expression` | `model.otherFieldName` |
+| `value_expression` | `otherFieldName` |
 
 
 ### Populating `enum` Dropdown Field Options
