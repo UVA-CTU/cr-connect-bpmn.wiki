@@ -5,7 +5,7 @@
 |-----|------------------|------------------|
 | sdsRO_DeptName | Personnel | Dept. Chair Letter, Data Security Plan |
 | sdsRO_SchlName | Personnel | Dept. Chair Letter, Data Security Plan |
-| sdsExteralFunding | Funding Info | Top Level |
+| sdsExternalFunding | Funding Info | Top Level |
 | sdsNonFundedAgreement | Funding Info | Top Level |
 | sdsBudget | Funding Info | Top Level |
 | sdsBCA | Funding Info | Top Level |
