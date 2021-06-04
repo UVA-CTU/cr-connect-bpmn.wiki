@@ -15,7 +15,7 @@
 
 | Key |Workflow(s) Set In|Workflow(s) Get In|
 |-----|------------------|------------------|
-| udsPI_ExperienceKey_'user computing id' | Personnel | Personnel |
+| udsPI_ExperienceKey_'PI computing id' | Personnel | Personnel |
 
 ## File Datastores
 
