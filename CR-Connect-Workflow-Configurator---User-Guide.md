@@ -148,7 +148,7 @@ If you want a user to be able add multiple groups of fields, you can add a `repe
 | `repeat_title` | `Add information for each Contact Type` |
 | `repeat_button_label` | `Add Contact Info` |
 
-All fields with that same repeating section name will be gathered together and displayed in a dialog in the form.
+All fields with that same repeating section name will be gathered together and displayed in a dialog in the form.  Note that the `repeat_title` and `repeat_button_label` must be on the first Form Field in the repeat series.
 
 #### Hiding a repeating section
 To hide the repeating section based on the value of some other field, add a `repeat_hide_expression` property to the *first field* in the repeating section (i.e., the set of fields with the same `repeat` property value):
