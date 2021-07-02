@@ -301,3 +301,10 @@ If the enum list is too long, you can turn it into an auto-complete field.  At w
 | autocomplete_num  | integer > 0      | 15      |
 
 _Note: Currently Searchable Dropdown Fields does not work for enum lists populated from Task Data_
+
+### Timer Events
+| Timer Definition Type | Timer Definition Example(s) |
+| --------------------- | --------------------------- |
+| Cycle | |
+| Date | datetime.datetime.strptime('2020-10-29','%Y-%m-%d') or datetime.datetime.now() + timedelta(days=5) |
+| Duration | timedelta(seconds=30) |
