@@ -148,3 +148,7 @@ Which will return a dictionary of details we can get from IRB Oneline, similar t
 
 ### Main Dashboard URL
 get_dashboard_url()
+
+### Reset Workflow
+reset_workflow
+reset_workflow(workflow_name='blah')
