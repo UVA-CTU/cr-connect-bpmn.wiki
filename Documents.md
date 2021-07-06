@@ -11,13 +11,22 @@ Allows the Configurator to designate which CRC2 user will be uploading each docu
 - Study Team - anyone Associate who was grated access to the application 
 - System - the application will upload the document after it generates it in the workflow.
 ### zip_if_uva_irb
-
+Allows the Configurator to specify if a document category will be included in the zip file of documents sent to the UVA IRB-HSR if it is the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
 ### locked_if_uva_irb
+Allows the Configurator to specify if a document category will be locked, i.e., documents cannot be added, edited or deleted, if the UVA IRB-HSR is the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
 ### zip_if_non_uva_irb
+Allows the Configurator to specify if a document category will be included in the zip file of documents sent to the UVA IRB-HSR if it is **not** the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
 ### locked_if_non_uva_irb
+Allows the Configurator to specify if a document category will be locked, i.e., documents cannot be added, edited or deleted, if the UVA IRB-HSR is **not** the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
 ### has_version_date
+Allows the Configurator to specify if a version date should be one of the available metadata associated with a document.  Implementation of this capability in the Modeler is described in a later section.
 ### has_description
+Allows the Configurator to specify if a short description should be one of the available metadata associated with a document.  Implementation of this capability in the Modeler is described in a later section.
 ### has_language
+Allows the Configurator to specify if a language should be one of the available metadata associated with a document.  Implementation of this capability in the Modeler is described in a later section.
 ### workflow
+Allows the Configurator to specify which workflow a specific document category is associated with, which is primary used as a filter in a Script Task `for` loop.
 ### id
+Allows the Configurator to specify which document categories correlate with the documents which may appear on the PB Cover Sheet as returned by the CrConnectRequiredDocs IRB API.  The document code number is entered.
 ### description
+Allows the Configurator to specify a description to use for each document category.
