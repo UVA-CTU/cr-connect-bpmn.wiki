@@ -303,8 +303,9 @@ If the enum list is too long, you can turn it into an auto-complete field.  At w
 _Note: Currently Searchable Dropdown Fields does not work for enum lists populated from Task Data_
 
 ### Timer Events
-| Timer Definition Type | Timer Definition Example(s) |
-| --------------------- | --------------------------- |
-| Cycle | |
+| Timer Definition Type | Timer Definition Example(s) | Example Explanation |
+| --------------------- | --------------------------- | ------------------- |
+| Cycle | (3,timedelta(minutes=10)) | Execute timer event event three times every 10 minutes |
 | Date | datetime.datetime.strptime('2020-10-29','%Y-%m-%d') or datetime.datetime.now() + timedelta(days=5) |
-| Duration | timedelta(seconds=30) |
+| Duration | timedelta(minutes=10) |
+_**Note:** The shortest duration the timer engine will support at this time is 5 minutes_ 
