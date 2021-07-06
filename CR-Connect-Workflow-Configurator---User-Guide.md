@@ -155,7 +155,7 @@ To hide the repeating section based on the value of some other field, add a `rep
 
 | Property > Id | Property > Value (example) |
 | ------------- | -------------------------- |
-| `repeat_hide_expression` | `model.someFieldName !== 'Some Value'` |
+| `repeat_hide_expression` | `someFieldName !== 'Some Value'` |
 
 
 ### Default values
@@ -198,7 +198,7 @@ Fields can be hidden and shown conditionally with an expression.
 |                   | boolean (hide when No is selected): `!(someBooleanFieldName)` |
 |                   | boolean (hide when no selection made yet): `someBooleanFieldName == null` |
 |                   | enum: `enumFormFieldID == 'enumValueId'` or `enumFormFieldID != 'enumValueId'` |
-
+|                   | date: None |
 
 ### Required fields
 
