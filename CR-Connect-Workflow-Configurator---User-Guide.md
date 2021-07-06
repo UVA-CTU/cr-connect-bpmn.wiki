@@ -306,6 +306,7 @@ _Note: Currently Searchable Dropdown Fields does not work for enum lists populat
 | Timer Definition Type | Timer Definition Example(s) | Example Explanation |
 | --------------------- | --------------------------- | ------------------- |
 | Cycle | (3,timedelta(minutes=10)) | Execute timer event event three times every 10 minutes |
-| Date | datetime.datetime.strptime('2020-10-29','%Y-%m-%d') or datetime.datetime.now() + timedelta(days=5) |
-| Duration | timedelta(minutes=10) |
+| Date | datetime.datetime.strptime('2020-10-29','%Y-%m-%d') **or** datetime.datetime.now() + timedelta(days=5) | Execute the time event on October 29, 2020 **or** execute the timer event 5 days from now |
+| Duration | timedelta(minutes=10) | Execute timer event event after 10 minutes |
+
 _**Note:** The shortest duration the timer engine will support at this time is 5 minutes_ 
