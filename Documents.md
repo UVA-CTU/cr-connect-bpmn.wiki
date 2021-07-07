@@ -5,7 +5,7 @@ The management of documents to be sent to the IRB and other stakeholders is one 
 ### IRB API Endpoint
 The IRB API endpoint [CrConnectRequiredDocs](https://hrpp.irb.virginia.edu/webservices/crconnect/crconnect.cfc?method=CrConnectRequiredDocs&STUDYID=15698) returns a list of all questions which can result in a required document appearing on the PB Cover Sheet.  If a document is required its Name and ID is listed.  The IDs returned by this endpoint are used to designate in CRC2 the subset of IRB documents which could appear on the PB Cover Sheet are required and which are not for a specific study.  There is no CRC2 script to call this endpoint, instead it is used by the study_info("documents") as described later.
 
-### irb_documents.xlsx
+### (irb_)documents.xlsx
 A Reference File named irb_documents.xlsx was created to allow Support users to maintain a list of all current and past IRB Pro categories, as well as non-IRB Pro categories.  The primary column used by the application in this spreadsheet is the first column labeled as `code`.  The value in the `code` column result from a manual concatenation of the subsequent three columns: `category1`, `category2` and `category3`.  The additional columns in the spreadsheet were added for specific reasons as described in the sections which follow.  All added columns and the data stored in them are available in Task Data when study_info(documents") is executed.
 #### who_uploads?
 Allows the Configurator to designate which CRC2 user will be uploading each document category.  The list of options includes:
@@ -86,7 +86,7 @@ The study_info("documents") script was created to provide one script to return a
 ```
 The first rows in the dataset are the columns pulled from the (irb_)documents.xlsx spreadsheet as described above.  The first column, code, is used as the key value.  If any columns are added, edited or deleted in that spreadsheet, this will be reflected in all calls after the updated spreadsheet is uploaded.  The remaining rows are:
 #### "required":
-If the document category is designated as one of the documents on the PB Cover Sheet (see `"id":` explanation below), this data returned will be either True if it is a required document for the current study or False if it is not.  If the document category is **not** designated as one of the documents on the PB Cover Sheet, the data returned will be False.
+If the document category is designated as one of the documents on the PB Cover Sheet (see `"id":` explanation above in the **(irb_)documents.xlsx** section), this data returned will be either True if it is a required document for the current study or False if it is not.  If the document category is **not** designated as one of the documents on the PB Cover Sheet, the data returned will be False.
 #### "study_id":
 Data shown is the Study ID for the current study.
 #### "code":
@@ -98,3 +98,12 @@ Number of files uploaded in this document category.
 #### "files":
 A list of the files uploaded to this document category and associated data as described here:
 ##### "file_id":
+Each uploaded file is assigned a unique number which is used in some scripts to identify it.
+##### "name":
+The file name of the uploaded document.
+##### "url":
+URL which can be used to embed in Jinja text to download the document.
+##### "workflow_id":
+The ID of the workflow in which the document was uploaded.
+##### "data_store":
+Key value pair of all metadata associated with the uploaded file.  This is done by using the `file_data` Property in the Modeler Form tab for a User Task or in a Script task using .  
