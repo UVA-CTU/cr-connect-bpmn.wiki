@@ -84,4 +84,15 @@ The study_info("documents") script was created to provide one script to return a
   ],
   "status": "user_input_required" }
 ```
-The first rows in the dataset are the columns 
+The first rows in the dataset are the columns pulled from the (irb_)documents.xlsx spreadsheet as described above.  The first column, code, is used as the key value.  If any columns are added, edited or deleted in that spreadsheet, this will be reflected in all calls after the updated spreadsheet is uploaded.  The remaining rows are:
+#### "required":
+If the document category is designated as one of the documents on the PB Cover Sheet (see `"id":` explanation below), this data returned will be either True if it is a required document for the current study or False if it is not.  If the document category is **not** designated as one of the documents on the PB Cover Sheet, the data returned will be False.
+#### "study_id":
+Data shown is the Study ID for the current study.
+#### "code":
+Value found in the first column of the (irb_)documents.xlsx spreadsheet.
+#### "display_name":
+Concatenation of the category1, category2 and category3 fields, if not empty, with " / " used as separator.
+#### "count":
+Number of files uploaded in this document category.
+#### 
