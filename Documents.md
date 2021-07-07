@@ -106,4 +106,4 @@ URL which can be used to embed in Jinja text to download the document.
 ##### "workflow_id":
 The ID of the workflow in which the document was uploaded.
 ##### "data_store":
-Key value pair of all metadata associated with the uploaded file.  This is done by using the `file_data` Property in the Modeler Form tab for a User Task or in a Script task using file_data_set().  More information on the `file_data` option can be found in the section which follows.  More information about file_data_set() can be found on the Scripts page of this wiki.
+Key value pair of all metadata associated with the uploaded file.  This is done by using the `file_data` Property in the Modeler Form tab for a User Task or in a Script task using file_data_set().  More information on the `file_data` option can be found in the section which follows.  More information about file_data_set() can be found on the [Scripts](https://github.com/sartography/cr-connect-bpmn/wiki/Script-Tasks#file-datastore) page of this wiki.
