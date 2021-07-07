@@ -107,3 +107,11 @@ URL which can be used to embed in Jinja text to download the document.
 The ID of the workflow in which the document was uploaded.
 ##### "data_store":
 Key value pair of all metadata associated with the uploaded file.  This is done by using the `file_data` Property in the Modeler Form tab for a User Task or in a Script task using file_data_set().  More information on the `file_data` option can be found in the section which follows.  More information about file_data_set() can be found on the [Scripts](https://github.com/sartography/cr-connect-bpmn/wiki/Script-Tasks#file-datastore) page of this wiki.
+
+## Modeler Implementation
+In the Modeler there is only one required configuration needed to upload documents which is to create a Form which has a Form Field for which the Form Field Type is either `custom type->file` (only one file can be uploaded) or `custom type->files` (multiple files can be uploaded.  If no other configuration is done, the file or files will be uploaded into the `Unknown` document category.  If the documents uploaded should be associated with a document category specified in (irb_)documents.xlsx, there are two configuration options available.  
+
+If the form will be associated with only one document category, the preferred approach is to enter the document code, i.e., the first column of the (irb_)documents.xlsx spreadsheet, in the Form Field ID of the Field where the Form Field Type is set as either `custom type->file` or `custom type->files`.  
+file_code
+file_data
+### Multiple files
