@@ -1,8 +1,13 @@
 ## Overview
 The management of documents to be sent to the IRB and other stakeholders is one of the key requirements for CRC2.  To facilitate this requirement, several customizations were made to allow the BPMN standard to easily handle document management, i.e.m the defining, configuration, adding and removing of documents in the application.  The sections below describe these customizations generically.  Further specific applications of these customizations can be found in the many workflows which involve document management.
 
+## API Endpoints for Documents
+### IRB Required Documents
+The IRB API endpoint [CrConnectRequiredDocs](https://hrpp.irb.virginia.edu/webservices/crconnect/crconnect.cfc?method=CrConnectRequiredDocs&STUDYID=15698) returns a list of all 
+
 ## irb_documents.xlsx
-A Reference File named irb_documents.xlsx was created to allow Support users to maintain a list of all current and past IRB Pro categories, as well as non-IRB Pro categories.  The primary column used by the application in this spreadsheet is the first column labeled as `code`.  The value in the `code` column result from a manual concatenation of the subsequent three columns: `category1`, `category2` and `category3`.  The remaining columns in the spreadsheet were added for specific reasons as described in the sections which follow.  All added columns and the data stored in them are available in Task Data when study_info(documents") is executed.
+A Reference File named irb_documents.xlsx was created to allow Support users to maintain a list of all current and past IRB Pro categories, as well as non-IRB Pro categories.  The primary column used by the application in this spreadsheet is the first column labeled as `code`.  The value in the `code` column result from a manual concatenation of the subsequent three columns: `category1`, `category2` and `category3`.  The additional columns in the spreadsheet were added for specific reasons as described in the sections which follow.  All added columns and the data stored in them are available in Task Data when study_info(documents") is executed.
+### Additional Columns
 #### who_uploads?
 Allows the Configurator to designate which CRC2 user will be uploading each document category.  The list of options includes:
 - N/A - specifies that category of documents is not uploaded in CRC2.  Primarily used for IRB Pro categories which are out of scope for CRC2.
@@ -10,23 +15,23 @@ Allows the Configurator to designate which CRC2 user will be uploading each docu
 - CTO - someone from the Clinical Trails Office will upload.  This is similar to the Committee Member upload.
 - Study Team - anyone Associate who was grated access to the application 
 - System - the application will upload the document after it generates it in the workflow.
-### zip_if_uva_irb
+#### zip_if_uva_irb
 Allows the Configurator to specify if a document category will be included in the zip file of documents sent to the UVA IRB-HSR if it is the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
-### locked_if_uva_irb
+#### locked_if_uva_irb
 Allows the Configurator to specify if a document category will be locked, i.e., documents cannot be added, edited or deleted, if the UVA IRB-HSR is the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
-### zip_if_non_uva_irb
+#### zip_if_non_uva_irb
 Allows the Configurator to specify if a document category will be included in the zip file of documents sent to the UVA IRB-HSR if it is **not** the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
-### locked_if_non_uva_irb
+#### locked_if_non_uva_irb
 Allows the Configurator to specify if a document category will be locked, i.e., documents cannot be added, edited or deleted, if the UVA IRB-HSR is **not** the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
-### has_version_date
+#### has_version_date
 Allows the Configurator to specify if a version date should be one of the available metadata associated with a document.  Implementation of this capability in the Modeler is described in a later section.
-### has_description
+#### has_description
 Allows the Configurator to specify if a short description should be one of the available metadata associated with a document.  Implementation of this capability in the Modeler is described in a later section.
-### has_language
+#### has_language
 Allows the Configurator to specify if a language should be one of the available metadata associated with a document.  Implementation of this capability in the Modeler is described in a later section.
-### workflow
+#### workflow
 Allows the Configurator to specify which workflow a specific document category is associated with, which is primary used as a filter in a Script Task `for` loop.
-### id
+#### id
 Allows the Configurator to specify which document categories correlate with the documents which may appear on the PB Cover Sheet as returned by the CrConnectRequiredDocs IRB API.  The document code number is entered.
-### description
+#### description
 Allows the Configurator to specify a description to use for each document category.
