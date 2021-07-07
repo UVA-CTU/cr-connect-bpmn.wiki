@@ -1,16 +1,12 @@
 ## Overview
 The management of documents to be sent to the IRB and other stakeholders is one of the key requirements for CRC2.  To facilitate this requirement, several customizations were made to allow the BPMN standard to easily handle document management, i.e.m the defining, configuration, adding and removing of documents in the application.  The sections below describe these customizations generically.  Further specific applications of these customizations can be found in the many workflows which involve document management.
 
-## IRB API Endpoint and CRC2 Script for Documents
+## Document Data Sources
 ### IRB API Endpoint
-The IRB API endpoint [CrConnectRequiredDocs](https://hrpp.irb.virginia.edu/webservices/crconnect/crconnect.cfc?method=CrConnectRequiredDocs&STUDYID=15698) returns a list of all questions which can result in a required document appearing on the PB Cover Sheet.  If a document is required its Name and ID is listed.  The IDs returned by this endpoint are used to designate in CRC2 the subset of IRB documents which could appear on the PB Cover Sheet are required and which are not for a specific study.  There is no CRC2 script to call this endpoint, instead it is used by the study_info("documents") as described next.
+The IRB API endpoint [CrConnectRequiredDocs](https://hrpp.irb.virginia.edu/webservices/crconnect/crconnect.cfc?method=CrConnectRequiredDocs&STUDYID=15698) returns a list of all questions which can result in a required document appearing on the PB Cover Sheet.  If a document is required its Name and ID is listed.  The IDs returned by this endpoint are used to designate in CRC2 the subset of IRB documents which could appear on the PB Cover Sheet are required and which are not for a specific study.  There is no CRC2 script to call this endpoint, instead it is used by the study_info("documents") as described later.
 
-### CRC2 Script
-The study_info("documents") script was created to provide one script to return a single source of information about documents from multiple sources.
-
-## irb_documents.xlsx
+### irb_documents.xlsx
 A Reference File named irb_documents.xlsx was created to allow Support users to maintain a list of all current and past IRB Pro categories, as well as non-IRB Pro categories.  The primary column used by the application in this spreadsheet is the first column labeled as `code`.  The value in the `code` column result from a manual concatenation of the subsequent three columns: `category1`, `category2` and `category3`.  The additional columns in the spreadsheet were added for specific reasons as described in the sections which follow.  All added columns and the data stored in them are available in Task Data when study_info(documents") is executed.
-### Additional Columns
 #### who_uploads?
 Allows the Configurator to designate which CRC2 user will be uploading each document category.  The list of options includes:
 - N/A - specifies that category of documents is not uploaded in CRC2.  Primarily used for IRB Pro categories which are out of scope for CRC2.
@@ -38,3 +34,6 @@ Allows the Configurator to specify which workflow a specific document category i
 Allows the Configurator to specify which document categories correlate with the documents which may appear on the PB Cover Sheet as returned by the CrConnectRequiredDocs IRB API.  The document code number is entered.
 #### description
 Allows the Configurator to specify a description to use for each document category.
+
+### CRC2 Script
+The study_info("documents") script was created to provide one script to return a single source of information about documents from multiple sources.
