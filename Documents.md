@@ -95,4 +95,6 @@ Value found in the first column of the (irb_)documents.xlsx spreadsheet.
 Concatenation of the category1, category2 and category3 fields, if not empty, with " / " used as separator.
 #### "count":
 Number of files uploaded in this document category.
-#### 
+#### "files":
+A list of the files uploaded to this document category and associated data as described here:
+##### "file_id":
