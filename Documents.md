@@ -36,8 +36,7 @@ Allows the Configurator to specify which document categories correlate with the 
 Allows the Configurator to specify a description to use for each document category.
 
 ### CRC2 Script
-The study_info("documents") script was created to provide one script to return a single source of information about documents from multiple sources.  The primary data point used in this script is the document code found in the first column of the irb_documents.xlsx.  Using this as a key value, the script returns a data dictionary which consolidates the following information.
-
+The study_info("documents") script was created to provide one script to return a single source of information about documents from multiple sources.  The primary data point used in this script is the document code found in the first column of the (irb_)documents.xlsx.  Using this as a key value, the script returns a data dictionary which consolidates the following information presented next from an extract from the Task Data for the Drug/Device FDA Communications category:
 ```
 "DrugDevDoc_FDACommunication": {
   "category1": "Drug Device Document",
@@ -85,3 +84,4 @@ The study_info("documents") script was created to provide one script to return a
   ],
   "status": "user_input_required" }
 ```
+The first rows in the dataset are the columns 
