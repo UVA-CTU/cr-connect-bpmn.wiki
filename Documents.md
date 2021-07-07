@@ -15,13 +15,13 @@ Allows the Configurator to designate which CRC2 user will be uploading each docu
 - Study Team - anyone Associate who was grated access to the application 
 - System - the application will upload the document after it generates it in the workflow.
 #### zip_if_uva_irb
-Allows the Configurator to specify if a document category will be included in the zip file of documents sent to the UVA IRB-HSR if it is the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
+Allows the Configurator to specify if a document category will be included in the zip file of documents sent to the UVA IRB-HSR if it is the IRB of record.  The cell for each document will either contain a `√` or be blank.  Implementation of this capability in the Modeler is described in a later section.
 #### locked_if_uva_irb
-Allows the Configurator to specify if a document category will be locked, i.e., documents cannot be added, edited or deleted, if the UVA IRB-HSR is the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
+Allows the Configurator to specify if a document category will be locked, i.e., documents cannot be added, edited or deleted, if the UVA IRB-HSR is the IRB of record.  The cell for each document will either contain a 🔒 or be blank.  Implementation of this capability in the Modeler is described in a later section.
 #### zip_if_non_uva_irb
-Allows the Configurator to specify if a document category will be included in the zip file of documents sent to the UVA IRB-HSR if it is **not** the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
+Allows the Configurator to specify if a document category will be included in the zip file of documents sent to the UVA IRB-HSR if it is **not** the IRB of record.  The cell for each document will either contain a `√` or be blank.  Implementation of this capability in the Modeler is described in a later section.
 #### locked_if_non_uva_irb
-Allows the Configurator to specify if a document category will be locked, i.e., documents cannot be added, edited or deleted, if the UVA IRB-HSR is **not** the IRB of record.  Implementation of this capability in the Modeler is described in a later section.
+Allows the Configurator to specify if a document category will be locked, i.e., documents cannot be added, edited or deleted, if the UVA IRB-HSR is **not** the IRB of record.  The cell for each document will either contain a 🔒 or be blank.  Implementation of this capability in the Modeler is described in a later section.
 #### has_version_date
 Allows the Configurator to specify if a version date should be one of the available metadata associated with a document.  Implementation of this capability in the Modeler is described in a later section.
 #### has_description
@@ -36,4 +36,4 @@ Allows the Configurator to specify which document categories correlate with the 
 Allows the Configurator to specify a description to use for each document category.
 
 ### CRC2 Script
-The study_info("documents") script was created to provide one script to return a single source of information about documents from multiple sources.
+The study_info("documents") script was created to provide one script to return a single source of information about documents from multiple sources.  The primary data point used in this script is the document code found in the first column of the irb_documents.xlsx.  Using this as a key value, the script returns a data dictionary which consolidates the following information.
