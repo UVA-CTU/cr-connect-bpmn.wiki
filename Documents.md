@@ -37,3 +37,51 @@ Allows the Configurator to specify a description to use for each document catego
 
 ### CRC2 Script
 The study_info("documents") script was created to provide one script to return a single source of information about documents from multiple sources.  The primary data point used in this script is the document code found in the first column of the irb_documents.xlsx.  Using this as a key value, the script returns a data dictionary which consolidates the following information.
+
+```
+"DrugDevDoc_FDACommunication": {
+  "category1": "Drug Device Document",
+  "category2": "FDA Communication",
+  "category3": "",
+  "who_uploads?": "Study Team",
+  "zip_if_uva_irb": "√",
+  "locked_if_uva_irb": "🔒",
+  "zip_if_non_uva_irb": "√",
+  "locked_if_non_uva_irb": "🔒",
+  "has_version_date": "√",
+  "has_description": "",
+  "has_language": "",
+  "workflow": "Drug Device Documents",
+  "id": "0",
+  "description": "FDA Communication",
+  "required": false,
+  "study_id": 17,
+  "code": "DrugDevDoc_FDACommunication",
+  "display_name": "Drug Device Document / FDA Communication",
+  "count": 2,
+  "files": [
+    {
+      "file_id": 1360,
+      "name": "DrugDeviceFDACommunications1.docx",
+      "url": "/api/file/1360/download?auth_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjYWgzdXMifQ.9xkzm3H64rkv0o1y0S---caoxw-4Nx2DM52NBbvONR4",
+      "workflow_id": 15082,
+      "data_store": {
+        "ShortDesc": null,
+        "VerDate": "2020-10-21T04:00:00.000Z",
+        "Lang": null
+      }
+    },
+    {
+      "file_id": 1361,
+      "name": "DrugDeviceFDACommunications2.docx",
+      "url": "/api/file/1361/download?auth_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjYWgzdXMifQ.9xkzm3H64rkv0o1y0S---caoxw-4Nx2DM52NBbvONR4",
+      "workflow_id": 15082,
+      "data_store": {
+        "ShortDesc": null,
+        "VerDate": "2021-01-05T05:00:00.000Z",
+        "Lang": null
+      }
+    }
+  ],
+  "status": "user_input_required" }
+```
