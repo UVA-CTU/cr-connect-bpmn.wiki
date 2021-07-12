@@ -143,7 +143,7 @@ All fields with that same group name will be gathered together and displayed in 
 If you want a user to be able add multiple groups of fields, you can add a `repeat` property:
 
 | Property > Id | Property > Value (example) |
-| --------------------- | -------------------------------- |
+| ------------- | -------------------------- |
 | `repeat` | `ConInfo` |
 | `repeat_title` | `Add information for each Contact Type` |
 | `repeat_button_label` | `Add Contact Info` |
@@ -157,6 +157,11 @@ To hide the repeating section based on the value of some other field, add a `rep
 | ------------- | -------------------------- |
 | `repeat_hide_expression` | `someFieldName !== 'Some Value'` |
 
+#### Making a repeating section required
+By default a repeating section does not require that anything be added.  Clicking of its associated _Save_ button will close the repeating section with no entries.  In some cases you may want to required that at least one repeating section be added and saved.  This can be done by adding the `repeat_required` Constraint to the first field in the repeating section.
+| Constraint > Name | Constraint > Config (example) |
+| ----------------- | ----------------------------- |
+| `repeat_required` | `True` (False by default) |
 
 ### Default values
 
