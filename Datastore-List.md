@@ -3,7 +3,11 @@
 ## Study Datastores
 | Key |Workflow(s) Set In|Workflow(s) Get In|
 |-----|------------------|------------------|
-| sdsRO_OrgName | Personnel | Dept. Chair Letter, Data Security Plan |
+| sdsPI_ComputingID | Personnel | Core Info |
+| sdsDC_ComputingID | Personnel | Core Info |
+| sdsPI_OrgName | Core Info |  |
+| sdsRO_OrgName | Core Info | Dept. Chair Letter, Data Security Plan |
+| sdsAO_OrgName | Core Info |  |
 | sdsExternalFunding | Funding Info | Top Level |
 | sdsNonFundedAgreement | Funding Info | Top Level |
 | sdsBudget | Funding Info | Top Level |
