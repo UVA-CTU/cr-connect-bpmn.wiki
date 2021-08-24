@@ -14,6 +14,7 @@
 | sdsBCA | Funding Info | Top Level |
 | sdsCTG | Study Information | Top Level |
 | sdsCOVID | Study Information | Top Level |
+| sdsNICU | Study Information | Top Level |
 
 ## User Datastores
 
