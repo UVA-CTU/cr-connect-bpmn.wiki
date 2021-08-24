@@ -3,16 +3,17 @@
 ## Study Datastores
 | Key |Workflow(s) Set In|Workflow(s) Get In|
 |-----|------------------|------------------|
-| sdsPI_ComputingID | Personnel | Core Info |
-| sdsDC_ComputingID | Personnel | Core Info |
-| sdsPI_OrgName | Core Info |  |
-| sdsRO_OrgName | Core Info | Dept. Chair Letter, Data Security Plan |
-| sdsAO_OrgName | Core Info |  |
+| sdsPI_ComputingID | Personnel | Study Information |
+| sdsDC_ComputingID | Personnel | Study Information |
+| sdsPI_OrgName | Study Information |  |
+| sdsRO_OrgName | Study Information | Dept. Chair Letter, Data Security Plan |
+| sdsAO_OrgName | Study Information |  |
 | sdsExternalFunding | Funding Info | Top Level |
 | sdsNonFundedAgreement | Funding Info | Top Level |
 | sdsBudget | Funding Info | Top Level |
 | sdsBCA | Funding Info | Top Level |
-| sdsCTG | Core Info | Top Level |
+| sdsCTG | Study Information | Top Level |
+| sdsCOVID | Study Information | Top Level |
 
 ## User Datastores
 
