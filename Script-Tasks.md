@@ -62,7 +62,7 @@ For a single-file uploader field:
 
 ## Email Messages
 Sends an email to one or more recipients. 
-Takes two required arguments; subject and recipients, and one optional argument; cc.
+Takes two required arguments; subject and recipients, and one or more optional arguments; cc and/or bcc.  Reply email can also be set (need more info here).  Attachments can also be set (need more info here).  
 Recipients/cc can be an email address or a list of email addresses.
 You can use the word `associated` in place of an email address, in which case we include all users associated with the study who have the send_email bit set to True.
 
