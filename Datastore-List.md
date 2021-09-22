@@ -15,6 +15,7 @@
 | sdsCTG | Study Information | Top Level |
 | sdsCOVID | Study Information | Top Level |
 | sdsNICU | Study Information | Top Level |
+| sdsFERPA_email | Protocol, Application and Coversheet | |
 
 ## User Datastores
 
