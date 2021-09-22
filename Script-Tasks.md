@@ -152,3 +152,8 @@ get_dashboard_url()
 ### Reset Workflow
 reset_workflow
 reset_workflow(workflow_name='blah')
+
+## Zipped Files
+Creates a zip file from a list of file_ids.
+```file_ids = [1, 2, 3]```
+```zip_file = get_zipped_files(file_ids=file_ids)```
