@@ -154,7 +154,8 @@ reset_workflow(workflow_name='blah')
 ```
 
 ## Zipped Files
-Creates a zip file from a list of file_ids.
+Creates a zip file from a list of file_ids. Returns a file model.
+This is meant to use as an attachment to an email message.
 
 ```file_ids = [1, 2, 3]```
 
