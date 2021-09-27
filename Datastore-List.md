@@ -17,10 +17,15 @@
 | sdsCOVID | Study Information | Top Level |
 | sdsNICU | Study Information | Top Level |
 | sdsESCRO_email | Protocol, Application and Coversheet | |
+| sdsESCRO_updat_email | Protocol, Application and Coversheet | |
 | sdsFERPA_email | Protocol, Application and Coversheet | |
+| sdsFERPA_updt_email | Protocol, Application and Coversheet | |
 | sdsGMEC_email | Protocol, Application and Coversheet | |
+| sdsGMEC_updt_email | Protocol, Application and Coversheet | |
 | sdsGRIME_email | Protocol, Application and Coversheet | |
+| sdsGRIME_updt_email | Protocol, Application and Coversheet | |
 | sdsIDS_email | Protocol, Application and Coversheet | |
+| sdsIDS_updt_email | Protocol, Application and Coversheet | |
 
 ## User Datastores
 
