@@ -26,6 +26,7 @@
 | sdsGRIME_updt_email | Protocol, Application and Coversheet | |
 | sdsIDS_email | Protocol, Application and Coversheet | |
 | sdsIDS_updt_email | Protocol, Application and Coversheet | |
+| sdsIDS_appr_dt | IDS Approval | |
 
 ## User Datastores
 
