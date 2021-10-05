@@ -8,6 +8,9 @@
 | sdsPI_OrgName | Study Information |  |
 | sdsRO_OrgName | Study Information | Dept. Chair Letter, Data Security Plan |
 | sdsAO_OrgName | Study Information |  |
+| sdsIND1_HolderName | IND |  |
+| sdsIND2_HolderName | IND |  |
+| sdsIND3_HolderName | IND |  |
 | sdsProto_OwnerName | Study Information |  |
 | sdsProto_OwnerType | Study Information |  |
 | sdsExternalFunding | Funding Info | Top Level |
