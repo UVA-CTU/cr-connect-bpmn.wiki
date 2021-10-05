@@ -18,8 +18,9 @@
 | sdsMarMat | Study Information | Top Level |
 | sdsCOVID | Study Information | Top Level |
 | sdsNICU | Study Information | Top Level |
+| sdsNonUVA_name | Protocol, Application and Coversheet | |
 | sdsESCRO_email | Protocol, Application and Coversheet | |
-| sdsESCRO_updat_email | Protocol, Application and Coversheet | |
+| sdsESCRO_updt_email | Protocol, Application and Coversheet | |
 | sdsFERPA_email | Protocol, Application and Coversheet | |
 | sdsFERPA_updt_email | Protocol, Application and Coversheet | |
 | sdsGMEC_email | Protocol, Application and Coversheet | |
