@@ -144,13 +144,15 @@ Which will return a dictionary of details we can get from IRB Oneline, similar t
     "UVA_STUDY_TRACKING": "UVA Study Tracking 1"
   },
 ```
-```
 ### Main Dashboard URL
+```
 get_dashboard_url()
+```
 
 ### Reset Workflow
+```
 reset_workflow
-reset_workflow(workflow_name='blah')
+reset_workflow(reset_id='blah')
 ```
 
 ## Zipped Files
