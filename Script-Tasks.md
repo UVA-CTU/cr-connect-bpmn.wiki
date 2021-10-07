@@ -80,6 +80,8 @@ The Element Documentation for the Script Task will be parsed as Markdown/Jinja a
 
 In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
 
+Returns an `email_id` you can pass to the `get_email_data` script.
+
 ## Data about Email Messages
 Retrieves data about one or more email messages.
 
