@@ -66,17 +66,34 @@ Takes two required arguments; subject and recipients, and one or more optional a
 Recipients/cc can be an email address or a list of email addresses.
 You can use the word `associated` in place of an email address, in which case we include all users associated with the study who have the send_email bit set to True.
 
-```email(subject='My Email Subject', recipients="dhf8r@virginia.edu")```
+The script returns an `email_id`, that you can pass to the `get_email_data` script.
 
-```email(subject='My Email Subject', recipients=["dhf8r@virginia.edu", pi.email])```
+```email_id = email(subject='My Email Subject', recipients="dhf8r@virginia.edu")```
 
-```email(subject='My Email Subject', recipients=["dhf8r@virginia.edu", 'associated'])```
+```email_id = email(subject='My Email Subject', recipients=["dhf8r@virginia.edu", pi.email])```
 
-```email(subject='My Email Subject', recipients="dhf8r@virginia.edu", cc='associated')```
+```email_id = email(subject='My Email Subject', recipients=["dhf8r@virginia.edu", 'associated'])```
+
+```email_id = email(subject='My Email Subject', recipients="dhf8r@virginia.edu", cc='associated')```
 
 The Element Documentation for the Script Task will be parsed as Markdown/Jinja and will make up the body of the email message you want to send.
 
 In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
+
+## Data about Email Messages
+Retrieves data about one or more email messages.
+
+If you know the `email_id`, you can get data about a specific email.
+
+```email_data = get_email_data(email_id=email_id)```
+
+This returns a list with 1 email model.
+
+You can also get data about all emails associated with a workflow.
+
+```email_data = get_email_data(workflow_id=workflow_id)```
+
+This returns a list of 1 or more email models.
 
 
 ## Is File/Document Uploaded
