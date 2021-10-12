@@ -93,7 +93,7 @@ This returns a list with 1 email model.
 
 You can also get data about all emails associated with a workflow.
 
-```email_data = get_email_data(workflow_id=workflow_id)```
+```email_data = get_email_data(email_workflow_id=workflow_id)```
 
 This returns a list of 1 or more email models.
 
