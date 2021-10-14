@@ -61,26 +61,36 @@ For a single-file uploader field:
 ```
 
 ## Email Messages
-Sends an email to one or more recipients. 
-Takes two required arguments; subject and recipients, and one or more optional arguments; cc and/or bcc.  Reply email can also be set (need more info here).  Attachments can also be set (need more info here).  
-Recipients/cc can be an email address or a list of email addresses.
-You can use the word `associated` in place of an email address, in which case we include all users associated with the study who have the send_email bit set to True.
+Creates an email, using the provided `subject` and `recipients` arguments, which are required.
+The `Element Documentation` field in the script task must contain markdown/jinja that becomes the body of the email message.
 
-The script returns an `email_id`, that you can pass to the `get_email_data` script.
+You can also provide `cc`, `bcc`, `reply_to` and `attachments` arguments. The cc, bcc, reply_to, and attachments arguments are not required.
 
-```email_id = email(subject='My Email Subject', recipients="dhf8r@virginia.edu")```
 
-```email_id = email(subject='My Email Subject', recipients=["dhf8r@virginia.edu", pi.email])```
+The recipients, cc, and bcc arguments can contain an email address or list of email addresses. 
+In place of an email address, we accept the string 'associated', in which case we look up the users associated with the study who have send_email set to True. 
 
-```email_id = email(subject='My Email Subject', recipients=["dhf8r@virginia.edu", 'associated'])```
+The reply_to argument can contain an email address.
 
-```email_id = email(subject='My Email Subject', recipients="dhf8r@virginia.edu", cc='associated')```
+The attachments arguments can contain a doc_code or list of doc_codes.
 
-The Element Documentation for the Script Task will be parsed as Markdown/Jinja and will make up the body of the email message you want to send.
+Returns an `email_model`. You can pass email_model.id to the `get_email_data` script.
+
+Examples:
+
+```email_model = email(subject="My Subject", recipients=["dhf8r@virginia.edu", pi.email, 'associated'])```
+
+```email_model = email(subject="My Subject", recipients="user@example.com", cc='associated', bcc='test_user@example.com)```
+
+```email_model = email(subject="My Subject", recipients="user@example.com", reply_to="reply_to@example.com")```
+
+```email_model = email(subject="My Subject", recipients="user@example.com", attachments='Study_App_Doc')```
+
+```email_model = email(subject="My Subject", recipients="user@example.com", attachments=['Study_App_Doc','Study_Protocol_Document'])```
+
 
 In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
 
-Returns an `email_id` you can pass to the `get_email_data` script.
 
 ## Data about Email Messages
 Retrieves data about one or more email messages.
