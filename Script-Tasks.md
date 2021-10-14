@@ -70,7 +70,7 @@ You can also provide `cc`, `bcc`, `reply_to` and `attachments` arguments. The cc
 The recipients, cc, and bcc arguments can contain an email address or list of email addresses. 
 In place of an email address, we accept the string 'associated', in which case we look up the users associated with the study who have send_email set to True. 
 
-The reply_to argument can contain an email address.
+The reply_to argument can contain an email address.  Each project will be setup to have have a default reply_to email address.  For CRConnect it is: uvacrconnect@virginia.edu.
 
 The attachments arguments can contain a doc_code or list of doc_codes.
 
