@@ -23,16 +23,7 @@
 | sdsCOVID | Study Information | Top Level |
 | sdsNICU | Study Information | Top Level |
 | sdsNonUVA_name | Protocol, Application and Coversheet | |
-| sdsESCRO_email | Protocol, Application and Coversheet | |
-| sdsESCRO_updt_email | Protocol, Application and Coversheet | |
-| sdsFERPA_email | Protocol, Application and Coversheet | |
-| sdsFERPA_updt_email | Protocol, Application and Coversheet | |
-| sdsGMEC_email | Protocol, Application and Coversheet | |
-| sdsGMEC_updt_email | Protocol, Application and Coversheet | |
-| sdsGRIME_email | Protocol, Application and Coversheet | |
-| sdsGRIME_updt_email | Protocol, Application and Coversheet | |
-| sdsIDS_email | Protocol, Application and Coversheet | |
-| sdsIDS_updt_email | Protocol, Application and Coversheet | |
+| sdsProtocol_init | Protocol, Application and Coversheet | |
 | sdsIDS_appr_dt | IDS Approval | |
 
 ## User Datastores
