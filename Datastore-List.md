@@ -24,6 +24,7 @@
 | sdsNICU | Study Information | Top Level |
 | sdsNonUVA_name | Protocol, Application and Coversheet | |
 | sdsProtocol_init | Protocol, Application and Coversheet | |
+| sdsProtocol_upld_dt | Protocol, Application and Coversheet | |
 | sdsIDS_appr_dt | IDS Approval | |
 
 ## User Datastores
