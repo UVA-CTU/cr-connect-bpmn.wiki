@@ -192,3 +192,10 @@ This is meant to use as an attachment to an email message.
 ```file_ids = [1, 2, 3]```
 
 ```zip_file_model = get_zipped_files(file_ids=file_ids)```
+
+## Get Localtime
+Converts a UTC time to a different timezone. It defaults to US/Eastern
+
+```new_time = get_localtime(timestamp=utc_timestamp_string)```
+
+```new_time = get_localtime(timestamp=utc_timestamp_string, timezone=timezone_string)```
