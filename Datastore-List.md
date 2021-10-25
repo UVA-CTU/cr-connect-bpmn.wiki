@@ -25,7 +25,7 @@
 | sdsNonUVA_name | Protocol, Application and Coversheet | |
 | sdsProtocol_init | Protocol, Application and Coversheet | |
 | sdsProtocol_upld_dt | Protocol, Application and Coversheet | |
-| sdsIDS_appr_dt | IDS Approval | |
+| sdsIDS_reminder_id | IDS Approval | |
 
 ## User Datastores
 
