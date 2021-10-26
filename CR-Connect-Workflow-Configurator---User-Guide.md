@@ -274,8 +274,8 @@ Set the type to **enum** and use the following properties to read the values in 
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
 | `spreadsheet.name` | file name of spreadsheet used | `customer_list.xls` |
-| `spreadsheet.value.column` | This is what will be saved in the task data. | `CUSTOMER_NUMBER` |
-| `spreadsheet.label.column` | This value will be displayed in the drop down (or searched, see later). | `CUSTOMER_NAME` |
+| `value.column` | This is what will be saved in the task data. | `CUSTOMER_NUMBER` |
+| `label.column` | This value will be displayed in the drop down (or searched, see later). | `CUSTOMER_NAME` |
 
 #### Populating options from current task data
 Dropdown values can be read from the current task data as well. Set the type to **enum** and use the following properties to read the values in from a file:
@@ -283,8 +283,8 @@ Dropdown values can be read from the current task data as well. Set the type to 
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
 | `data.name` | list in the task data to use to populate the `enum` field | See code block below table |
-| `data.value.column` | This is what will be saved in the task data. | `value` |
-| `data.label.column` | This value will be displayed in the drop down (or searched, see later). | `label` |
+| `value.column` | This is what will be saved in the task data. | `value` |
+| `label.column` | This value will be displayed in the drop down (or searched, see later). | `label` |
 
 `sponsors = study_info("sponsors")`
 
@@ -297,7 +297,9 @@ You may need to search for personnel against the ldap server.  In this case:
 #### Properties
 | Property > Id | Property > Value | Example |
 | ------------- | ---------------- | ------- |
-| ldap.lookup  | True             | True    |
+| `ldap.lookup`  | True             | True    |
+| `value.column` | This is what will be saved in the task data. | `uid` |
+| `label.column` | This value will be displayed in the drop down (or searched, see later). | `display_name` |
 
 _Note: The autocomplete features for LDAP fields works by typing in a Computing ID, e.g. dhf8r, or the format Last Name, Fist Name, e.g. Funk, Daniel_
 
