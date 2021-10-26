@@ -5,6 +5,7 @@
 |-----|------------------|------------------|
 | sdsPI_ComputingID | Personnel | Study Information |
 | sdsDC_ComputingID | Personnel | Study Information |
+| sdsPI_ExperienceKey_'PI computing id' | Personnel | Email Variables |
 | sdsPI_OrgName | Study Information |  |
 | sdsRO_OrgName | Study Information | Dept. Chair Letter, Data Security Plan |
 | sdsAO_OrgName | Study Information |  |
