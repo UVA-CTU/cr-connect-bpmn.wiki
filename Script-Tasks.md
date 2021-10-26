@@ -199,3 +199,23 @@ Converts a UTC time to a different timezone. It defaults to US/Eastern
 ```new_time = get_localtime(timestamp=utc_timestamp_string)```
 
 ```new_time = get_localtime(timestamp=utc_timestamp_string, timezone=timezone_string)```
+
+## Enumeration Label
+When you have a dropdown list of options, or an autocomplete field, you may want to find the full label the user selected,
+rather than just having the raw value that was selected.  This allows you to look that back up.
+For instance, you might have a user task called "PetForm" with a dropdown field called 'pet', and the options are:
+dog => Lovely friendly Dogs
+cat => Feisty mean old kitties
+swallow => Lovely beautiful birds
+
+When the user selects "Lovely friendly dogs" the value 'dog' will be stored.  If you want to retrieve the original label displayed you can do so at anytime, if you know the task, field and value.
+
+(note that after the form is completed, the variable Pet will be set to 'dog')
+```
+pet_label = enum_label(task="PetForm",field="Pet",value=Pet);
+```
+or the less verbose, and less clear:
+```
+pet_label = enum_label("PetForm", "Pet", Pet);
+```
+
