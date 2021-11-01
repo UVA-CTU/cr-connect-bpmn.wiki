@@ -101,9 +101,9 @@ If you know the `email_id`, you can get data about a specific email.
 
 This returns a list with 1 email model.
 
-You can also get data about all emails associated with a workflow.
+You can also get data about all emails associated with a workflow spec.
 
-```email_data = get_email_data(email_workflow_id=workflow_id)```
+```email_data = get_email_data(workflow_spec_id=workflow_spec_id)```
 
 This returns a list of 1 or more email models.
 
