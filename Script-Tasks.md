@@ -219,3 +219,42 @@ or the less verbose, and less clear:
 pet_label = enum_label("PetForm", "Pet", Pet);
 ```
 
+
+## Logging
+
+### Adding Log Entries
+You can add log entries from a script task. The `log` script takes 3 arguments; level, code, and message.
+
+Level must be `debug`, `info`, `warning`, `error` or `critical`.
+
+Code is a short string meant for searching the logs. By convention, it is lower case with underscores.
+
+Message is a more descriptive string, including any info you want to log.
+
+Examples:
+
+```log = log(level='info', code='missing_info', message='You must include the correct info!')```
+
+```log = log(level='info', code='missing_info', message=f'You must include the correct info! We received {some_var}')```
+
+### Retrieving Log Entries
+You can retrieve log entries for the current workflow or study.
+
+#### Current Workflow
+The `get_logs` script accepts an optional `code` argument to filter the query. It returns logs for the current workflow.
+
+Examples:
+
+```logs = get_logs()```
+
+```logs = get_logs('missing_info')```
+
+#### Current Study
+The `get_logs_for_study` script accepts an optional `code` argument to filter the query. It returns logs for the current study.
+
+Examples:
+
+```logs = get_logs_for_study()```
+
+```logs = get_logs_for_study('missing_info')```
+
