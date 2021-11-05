@@ -98,7 +98,7 @@ Then to display each of the following types of form fields, set the type and, in
 | Text input box (single line) | `string` | *leave blank* | *leave blank* |
 | Number input box | `long` | *leave blank* | *leave blank* |
 | "Yes/No" radio buttons | `boolean` | *leave blank* | *leave blank* |
-| "Yes/No" checkbox | `boolean` | *boolean_type* | *checkbox* |
+| "Yes/No" checkbox | `boolean` | `boolean_type` | `checkbox` |
 | Date picker | `date` | *leave blank* | *leave blank* |
 | Dropdown box | `enum` | *leave blank* | *leave blank* |
 | Checkboxes | `enum` | `enum_type` | `checkbox` |
