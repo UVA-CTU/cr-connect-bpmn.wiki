@@ -27,7 +27,7 @@
 | sdsProtocol_init | Protocol, Application and Coversheet | |
 | sdsProtocol_upld_dt | Protocol, Application and Coversheet | |
 | sdsIDS_reminder_id | IDS Approval | |
-| sds_InitialLaserEmail | Laser Safety Approval | |
+| sds_InitialLaserEmail | Laser Safety Approval | Laser Safety Approval |
 
 ## User Datastores
 
