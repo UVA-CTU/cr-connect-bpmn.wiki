@@ -26,8 +26,13 @@
 | sdsNonUVA_name | Protocol, Application and Coversheet | |
 | sdsProtocol_init | Protocol, Application and Coversheet | |
 | sdsProtocol_upld_dt | Protocol, Application and Coversheet | |
+| sdsESCRO_email_ids | Protocol, Application and Coversheet | |
+| sdsFERPA_email_ids | Protocol, Application and Coversheet | |
+| sdsGMEC_email_ids | Protocol, Application and Coversheet | |
+| sdsGRIME_email_ids | Protocol, Application and Coversheet | |
 | sdsIDS_reminder_id | IDS Approval | |
 | sds_InitialLaserEmail | Laser Safety Approval | Laser Safety Approval |
+| sds_LaserEmailList | Laser Safety Approval | Laser Safety Approval |
 
 ## User Datastores
 
