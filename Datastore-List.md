@@ -34,6 +34,7 @@
 | sds_InitialLaserEmail | Laser Safety Approval | Laser Safety Approval |
 | sds_LaserEmailList | Laser Safety Approval | Laser Safety Approval |
 | sdsLaser_reminder_id | Laser Safety Approval | Laser Safety Approval |
+| sdsLaser_cancel_id | Laser Safety Approval | Laser Safety Approval |
 
 ## User Datastores
 
