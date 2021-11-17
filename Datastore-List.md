@@ -36,8 +36,8 @@
 | sds_LaserEmailList | Laser Safety Approval | Laser Safety Approval |
 | sdsLaser_reminder_id | Laser Safety Approval | Laser Safety Approval |
 | sdsLaser_cancel_id | Laser Safety Approval | Laser Safety Approval |
-| sdsDC_reminder_id | IDS Approval | |
-| sdsDC_cancel_id | IDS Approval | |
+| sdsDC_reminder_id | Department Chair Approval | |
+| sdsDC_cancel_id | Department Chair Approval | |
 
 ## User Datastores
 
