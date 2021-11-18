@@ -38,6 +38,8 @@
 | sdsLaser_cancel_id | Laser Safety Approval | Laser Safety Approval |
 | sdsDC_reminder_id | Department Chair Approval | |
 | sdsDC_cancel_id | Department Chair Approval | |
+| sdsNICU_reminder_id | NICU Scientific Review Approval | |
+| sdsNICU_cancel_id | NICU Scientific Review Approval | |
 
 ## User Datastores
 
