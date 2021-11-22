@@ -40,6 +40,7 @@
 | sdsDC_cancel_id | Department Chair Approval | |
 | sdsNICU_reminder_id | NICU Scientific Review Approval | |
 | sdsNICU_cancel_id | NICU Scientific Review Approval | |
+| sdsPreReview_status |  |  |
 
 ## User Datastores
 
