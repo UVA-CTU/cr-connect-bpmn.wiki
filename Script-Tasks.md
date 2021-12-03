@@ -260,7 +260,7 @@ Examples:
 ```logs = get_logs_for_study('missing_info')```
 
 
-## Workflow status
+## Workflow Status
 
 Get the current status of a workflow.
 
@@ -269,3 +269,16 @@ Examples:
 ```status = get_workflow_status(8)```
 
 ```status = get_workflow_status(search_workflow_id=8)```
+
+## Study Status
+
+Get and set the status for the current study.
+The status can be one of `in_progress`, `hold`, `open_for_enrollment`, or `abandoned`.
+
+Examples:
+
+``` status = get_study_status()```
+
+```status = set_study_status('hold')```
+
+```status = set_study_status(new_status='hold')```
