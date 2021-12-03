@@ -259,3 +259,13 @@ Examples:
 
 ```logs = get_logs_for_study('missing_info')```
 
+
+## Workflow status
+
+Get the current status of a workflow.
+
+Examples:
+
+```status = get_workflow_status(8)```
+
+```status = get_workflow_status(search_workflow_id=8)```
