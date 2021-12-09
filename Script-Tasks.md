@@ -282,3 +282,16 @@ Examples:
 ```status = set_study_status('hold')```
 
 ```status = set_study_status(new_status='hold')```
+
+### Valid Values 
+```
+    submitted_for_pre_review = 'submitted_for_pre_review'
+    in_pre_review = 'in_pre_review'
+    returned_from_pre_review = 'returned_from_pre_review'
+    pre_review_complete = 'pre_review_complete'
+    agenda_date_set = 'agenda_date_set'
+    approved = 'approved'
+    approved_with_conditions = 'approved_with_conditions'
+    deferred = 'deferred'
+    disapproved = 'disapproved'
+```
