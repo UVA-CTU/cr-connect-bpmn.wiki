@@ -264,34 +264,46 @@ Examples:
 
 Get the current status of a workflow.
 
+Workflow status will be one of `not_started`, `user_input_required`, `waiting`, or `complete`.
+
+You must pass in a workflow_id.
+
 Examples:
 
-```status = get_workflow_status(8)```
+```workflow_status = get_workflow_status(8)```
 
-```status = get_workflow_status(search_workflow_id=8)```
+```workflow_status = get_workflow_status(search_workflow_id=8)```
 
 ## Study Status
 
-Get and set the status for the current study.
-The status can be one of `in_progress`, `hold`, `open_for_enrollment`, or `abandoned`.
+Get the status for the current study.
 
-Examples:
+Study status will be one of `in_progress`, `hold`, `open_for_enrollment`, or `abandoned`.
 
-``` status = get_study_status()```
+Example:
 
-```status = set_study_status('hold')```
+``` study_status = get_study_status()```
 
-```status = set_study_status(new_status='hold')```
+## Study Progress Status
 
-### Valid Values 
-```
-    submitted_for_pre_review = 'submitted_for_pre_review'
-    in_pre_review = 'in_pre_review'
-    returned_from_pre_review = 'returned_from_pre_review'
-    pre_review_complete = 'pre_review_complete'
-    agenda_date_set = 'agenda_date_set'
-    approved = 'approved'
-    approved_with_conditions = 'approved_with_conditions'
-    deferred = 'deferred'
-    disapproved = 'disapproved'
-```
+Get and set progress status for the current study.
+
+Progress status is only used when the study status is `in_progress`.
+
+Progress status can be one of `in_progress`, `submitted_for_pre_review`, `in_pre_review`, `returned_from_pre_review`, `pre_review_complete`, `agenda_date_set`, `approved`, `approved_with_conditions`, `deferred`, or `disapproved`.
+
+### Get Study Progress Status
+
+Get progress status for the current study.
+
+Example:
+
+```progress_status = get_study_progress_status()```
+
+### Set Study Progress Status
+
+Set progress status for the current study.
+
+Example:
+
+```progress_status = set_study_progress_status(new_status='approved')```
