@@ -208,7 +208,7 @@ Fields can be hidden and shown conditionally with an expression.
 | ------------- | -------------------------- |
 | `hide_expression` | boolean (hide when Yes is selected): `someBooleanFieldName` |
 |                   | boolean (hide when No is selected): `!(someBooleanFieldName)` |
-|                   | boolean (hide when no selection made yet): `someBooleanFieldName == null` |
+|                   | boolean (hide when no selection made yet): `not someBooleanFieldName` |
 |                   | enum: `enumFormFieldID == 'enumValueId'` or `enumFormFieldID != 'enumValueId'` |
 |                   | date: None |
 
