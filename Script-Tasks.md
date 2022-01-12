@@ -239,7 +239,7 @@ Examples:
 ```log = log(level='info', code='missing_info', message=f'You must include the correct info! We received {some_var}')```
 
 ### Retrieving Log Entries
-You can retrieve log entries for the current workflow or study.
+You can retrieve log entries for the current workflow or study.  Please note that all log entries for a study are available on the Study Dashboard under the logs tab for everyone to see.
 
 #### Current Workflow
 The `get_logs` script accepts an optional `code` argument to filter the query. It returns logs for the current workflow.
