@@ -6,12 +6,19 @@ log(level="info", code="metrics", message = "Reviews|Automatic Email|" + ae_name
 ## Messages
 
 | Workflow Category | Workflow Grouping | Action                        | Notes                              |
-|-------------------|-------------------|-------------------------------|------------------------------------|
-| Reviews           | Automatic Email   | Start Workflow                | Approvals: Automatic Email Start   |
-| Reviews           | Automatic Email   | End Workflow                  | Approvals: Automatic Email Summary |
-| Reviews           | Automatic Email   | Send "+ae_name+" Email        | Approvals: Send Automatic Email    |
-| Reviews           | Automatic Email   | Don't Send "+ae_name+" Email  | Approvals: Send Automatic Email    |
-| Reviews           | Resubmission      | Start Workflow                | Approvals: Get Approvals Info      |
-| Reviews           | Resubmission      | Approval Request Email        | Approvals: Get Approvals Info      |
-| Reviews           | Resubmission      | Approval Request Denied Email | Approvals: Get Approvals Info      |
-| Reviews           | Resubmission      | End Workflow                  | Approvals: Send Approved Email     |
+|-------------------|-------------------|-------------------------------|------------------------------------------|
+| Reviews           | Automatic Email   | Start Workflow                | Approvals: Automatic Email Start   
+      |
+| Reviews           | Automatic Email   | End Workflow                  | Approvals: Automatic Email Summary 
+      |
+| Reviews           | Automatic Email   | Send "+ae_name+" Email        | Approvals: Send Automatic Email    
+      |
+| Reviews           | Automatic Email   | Don't Send "+ae_name+" Email  | Approvals: Send Automatic Email    
+      |
+| Reviews           | Resubmission      | Start Workflow                | Approvals: Get Approvals Info      
+      |
+| Reviews           | Resubmission      | Approval Request Email        | Approvals: Send Approval Request Email |
+| Reviews           | Resubmission      | Approval Request Denied Email | Approvals: Send Denied Email       
+      |
+| Reviews           | Resubmission      | End Workflow                  | Approvals: Send Approved Email     
+      |
