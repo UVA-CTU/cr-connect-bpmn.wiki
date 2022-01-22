@@ -11,3 +11,5 @@ log(level="info", code="metrics", message = "Reviews|Automatic Email|" + ae_name
 | Reviews           | Automatic Email   | End Workflow                 | Approvals: Automatic Email Summary |
 | Reviews           | Automatic Email   | Send "+ae_name+" Email       | Approvals: Send Automatic Email    |
 | Reviews           | Automatic Email   | Don't Send "+ae_name+" Email | Approvals: Send Automatic Email    |
+| Reviews           | Resubmission      | Start Workflow               | Approvals: Get Approvals Info      |
+| Reviews           | Resubmission      | End Workflow                 | Approvals: Send Approved Email     |
