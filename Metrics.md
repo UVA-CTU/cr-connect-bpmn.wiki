@@ -5,7 +5,8 @@ log(level="info", code="metrics", message = "Reviews|Automatic Email|" + ae_name
 
 ## Messages
 
-| Workflow Category | Workflow Grouping | Action                        | Notes                              |
+| Workflow Category | Workflow Grouping | Action                        | Notes                              
+      |
 |-------------------|-------------------|-------------------------------|------------------------------------------|
 | Reviews           | Automatic Email   | Start Workflow                | Approvals: Automatic Email Start   
       |
