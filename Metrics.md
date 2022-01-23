@@ -12,6 +12,8 @@ log(level="info", code="metrics", message = "Reviews|Automatic Email|" + ae_name
         |
 | Core              |                   | End Workflow                  | Personnel - Log Metrics                
         |
+| Core              |                   | Start Workflow                | Study Information - Set Study Info and Log Metrics      |
+| Core              |                   | End Workflow                  | Study Information - Update Study Info and Log Metrics |
 | Core              |                   | Start Workflow                | ClinicalTrial.gov - Log Start Metrics |
 | Core              |                   | End Workflow                  | ClinicalTrial.gov - Log End Metrics   
         |
