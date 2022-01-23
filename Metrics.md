@@ -8,6 +8,10 @@ log(level="info", code="metrics", message = "Reviews|Automatic Email|" + ae_name
 | Workflow Category | Workflow Grouping | Action                        | Notes                              
       |
 |-------------------|-------------------|-------------------------------|------------------------------------------|
+| Core              |                   | Start Workflow                | Personnel - Load IRB Personnel   
+      |
+| Core              |                   | End Workflow                  | Personnel - Log Metrics   
+      |
 | Reviews           | Automatic Email   | Start Workflow                | Approvals: Automatic Email Start   
       |
 | Reviews           | Automatic Email   | End Workflow                  | Approvals: Automatic Email Summary 
