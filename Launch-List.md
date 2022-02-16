@@ -12,12 +12,15 @@
 - [ ] Library - Start and End workflows
 - [ ] Text Review by UVA
 - [ ] Workflow testing by UVA
+
 **Documents for IRB**
 - [ ] Text Review by UVA
 - [ ] Workflow testing by UVA
+
 **UVA Compliance Reviews for IRB**
 - [ ] Text Review by UVA
 - [ ] Workflow testing by UVA
+
 **Finance**
 - [ ] Text Review by UVA
 - [ ] Workflow testing by UVA
