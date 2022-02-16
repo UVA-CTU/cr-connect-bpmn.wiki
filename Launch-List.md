@@ -103,6 +103,11 @@
 - [ ] Ready for workflow testing and text review by UVA
   - [ ] Grant Pricing Request
 
+**Submission to IRB**
+- [ ] IRB Pro API monitoring
+- [ ] Update workflow status based on IRB Pro API monitoring
+- [ ] Pre-Review Submission to IRB
+
 **Metrics**
 - [ ] Download filtered and sorted metrics log to spreadsheet
 - [ ] Validate that Lori's report can be duplicated
