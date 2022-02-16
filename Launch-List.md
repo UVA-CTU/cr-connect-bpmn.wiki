@@ -18,6 +18,12 @@
   - [ ] IND
   - [ ] Ancillary Services
 - [ ] Workflow testing by UVA
+  - [ ] Personnel
+  - [ ] Study Information
+  - [ ] ClinicalTrials.gov
+  - [ ] IDE
+  - [ ] IND
+  - [ ] Ancillary Services
 
 **Documents for IRB**
 - [ ] Text Review by UVA
