@@ -10,7 +10,13 @@
 ### Need to Complete
 **Core Information**
 - [ ] Library - Start and End workflows
-- [ ] Text Review by UVA
+- [ ] Ready for text review by UVA
+  - [ ] Personnel
+  - [ ] Study Information
+  - [ ] ClinicalTrials.gov
+  - [ ] IDE
+  - [ ] IND
+  - [ ] Ancillary Services
 - [ ] Workflow testing by UVA
 
 **Documents for IRB**
@@ -25,6 +31,11 @@
 - [ ] Text Review by UVA
 - [ ] Workflow testing by UVA
 
+**Metrics**
+- [ ] Log workflow start and end on all Phase I workflows
+- [ ] Log email sent on all Phase I workflow
+
+
 <hr>
 
 ## Beta - Phase II
@@ -36,3 +47,11 @@
 ### Goal
 
 ### Assumptions
+
+### Need to Complete
+**Main Dashboard**
+- [ ] Study list filter and sort
+- [ ] Study Dashboard Approval Workflows UI Update - Ticket #606
+**Metrics**
+- [ ] Download filtered and sorted metrics log to spreadsheet
+- [ ] Validate that Lori's report can be duplicated
