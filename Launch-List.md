@@ -64,6 +64,7 @@
 **Metrics**
 - [x] Log workflow start and end on all Phase I workflows
 - [x] Log email sent on all Phase I workflow
+- [ ] Improve log view in Study Dashboard
 
 **Instance Configuration**
 - [ ] Set-up instructions to UVA
