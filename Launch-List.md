@@ -11,21 +11,22 @@
 **Core Information**
 - [ ] Library - Start and End workflows
 - [ ] Ready for workflow testing and text review by UVA
-  - [ ] Personnel
+  - [x] Personnel
   - [ ] Study Information
-  - [ ] ClinicalTrials.gov
-  - [ ] IDE
-  - [ ] IND
-  - [ ] Ancillary Services
+  - [x] ClinicalTrials.gov
+  - [x] IDE
+  - [x] IND
+  - [x] Ancillary Services
 
 **Documents for IRB**
 - [ ] Library - Start and End workflows
 - [ ] Ready for workflow testing and text review by UVA
-  - [ ] Protocol, Application & Cover Sheet
-  - [ ] Data Security Plan
+  - [x] Protocol, Application & Cover Sheet
+  - [x] Data Security Plan
   - [ ] Consent Documents
-  - [ ] Drug/Deview Documents
-  - [ ] Ancillary Documents
+    - [ ] End Event Summary - Not displaying Ancillary Docs
+  - [x] Drug/Deview Documents
+  - [x] Ancillary Documents
   - [ ] Form Documents
   - [ ] non-UVA IRB Documents
 
