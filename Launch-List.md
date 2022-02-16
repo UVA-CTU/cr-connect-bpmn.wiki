@@ -67,7 +67,7 @@
 - [ ] Improve log view in Study Dashboard
 
 **Instance Configuration**
-- [ ] Set-up instructions to UVA
+- [ ] DevOps (set-up instructions) to UVA
 
 
 <hr>
@@ -91,6 +91,9 @@
 - [ ] Study list filter and sort
 - [ ] Study Dashboard Approval Workflows UI Update - Ticket #606
 
+**Study Dashboard**
+- [ ] Document history
+
 **Documents for IRB**
 - [ ] Ready for workflow testing and text review by UVA
   - [ ] Recruitment Documents
@@ -113,3 +116,7 @@
 **Metrics**
 - [ ] Download filtered and sorted metrics log to spreadsheet
 - [ ] Validate that Lori's report can be duplicated
+
+**Support**
+- [ ] Ability to add Admins
+- [ ] Email history
