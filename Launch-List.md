@@ -72,9 +72,20 @@
 ### Assumptions
 
 ### Need to Complete
+**Documents for IRB**
+- [ ] Ready for workflow testing and text review by UVA
+  - [ ] Recruitment Documents
+
 **Main Dashboard**
 - [ ] Study list filter and sort
 - [ ] Study Dashboard Approval Workflows UI Update - Ticket #606
+
+**UVA Compliance Reviews for IRB**
+- [ ] Ready for workflow testing and text review by UVA
+  - [ ] COVID-19 Approval
+  - [ ] Marketing Materials Approval
+  - [ ] MR Physicist Approval
+
 **Metrics**
 - [ ] Download filtered and sorted metrics log to spreadsheet
 - [ ] Validate that Lori's report can be duplicated
