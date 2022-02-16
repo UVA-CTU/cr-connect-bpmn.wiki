@@ -33,37 +33,37 @@
 **UVA Compliance Reviews for IRB**
 - [ ] Ready for workflow testing and text review by UVA
   - [ ] Department Chair
-  - [ ] Blood Bank Approval
-  - [ ] ESCRO Approval
-  - [ ] FERPA/SBS Approval
-  - [ ] GMEC Approval
-  - [ ] GRIME Approval
-  - [ ] IDS Waiver Application
-  - [ ] IDS Approval
-  - [ ] IBC Approval
-  - [ ] Laser Safety Approval
+  - [x] Blood Bank Approval
+  - [x] ESCRO Approval
+  - [x] FERPA/SBS Approval
+  - [x] GMEC Approval
+  - [x] GRIME Approval
+  - [x] IDS Waiver Application
+  - [x] IDS Approval
+  - [x] IBC Approval
+  - [x] Laser Safety Approval
   - [ ] NICU Committee Approval
-  - [ ] New Medical Device Approval
-  - [ ] PRC Approval
-  - [ ] PRC Waiver
+  - [x] New Medical Device Approval
+  - [x] PRC Approval
+  - [x] PRC Waiver
   - [ ] RDS-HIRE Approval
-  - [ ] RDRC Approval
+  - [x] RDRC Approval
 
 **Finance**
 - [ ] Ready for workflow testing and text review by UVA
-  - [ ] Finance Information
+  - [x] Finance Information
   - [ ] Billing Coverage Analysis
-  - [ ] Budget
-  - [ ] Contract Number and Date
-  - [ ] External Funding
-  - [ ] eNFA Confirmation
-  - [ ] eNFA Number and Date
-  - [ ] PTAO Entry
-  - [ ] Sponsor Funding Source
+  - [x] Budget
+  - [x] Contract Number and Date
+  - [x] External Funding
+  - [x] eNFA Confirmation
+  - [x] eNFA Number and Date
+  - [x] PTAO Entry
+  - [x] Sponsor Funding Source
 
 **Metrics**
-- [ ] Log workflow start and end on all Phase I workflows
-- [ ] Log email sent on all Phase I workflow
+- [x] Log workflow start and end on all Phase I workflows
+- [x] Log email sent on all Phase I workflow
 
 **Instance Configuration**
 - [ ] Set-up instructions to UVA
