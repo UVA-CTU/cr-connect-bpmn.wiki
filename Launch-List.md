@@ -10,14 +10,7 @@
 ### Need to Complete
 **Core Information**
 - [ ] Library - Start and End workflows
-- [ ] Ready for text review by UVA
-  - [ ] Personnel
-  - [ ] Study Information
-  - [ ] ClinicalTrials.gov
-  - [ ] IDE
-  - [ ] IND
-  - [ ] Ancillary Services
-- [ ] Workflow testing by UVA
+- [ ] Ready for workflow testing and text review by UVA
   - [ ] Personnel
   - [ ] Study Information
   - [ ] ClinicalTrials.gov
@@ -26,12 +19,33 @@
   - [ ] Ancillary Services
 
 **Documents for IRB**
-- [ ] Text Review by UVA
-- [ ] Workflow testing by UVA
+- [ ] Ready for workflow testing and text review by UVA
+  - [ ] Protocol, Application & Cover Sheet
+  - [ ] Data Security Plan
+  - [ ] Consent Documents
+  - [ ] Drug/Deview Documents
+  - [ ] Ancillary Documents
+  - [ ] Form Documents
+  - [ ] non-UVA IRB Documents
 
 **UVA Compliance Reviews for IRB**
-- [ ] Text Review by UVA
-- [ ] Workflow testing by UVA
+- [ ] Ready for workflow testing and text review by UVA
+  - [ ] Department Chair
+  - [ ] Blood Bank Approval
+  - [ ] ESCRO Approval
+  - [ ] FERPA/SBS Approval
+  - [ ] GMEC Approval
+  - [ ] GRIME Approval
+  - [ ] IDS Waiver Application
+  - [ ] IDS Approval
+  - [ ] IBC Approval
+  - [ ] Laser Safety Approval
+  - [ ] NICU Committee Approval
+  - [ ] New Medical Device Approval
+  - [ ] PRC Approval
+  - [ ] PRC Waiver
+  - [ ] RDS-HIRE Approval
+  - [ ] RDRC Approval
 
 **Finance**
 - [ ] Text Review by UVA
@@ -40,6 +54,9 @@
 **Metrics**
 - [ ] Log workflow start and end on all Phase I workflows
 - [ ] Log email sent on all Phase I workflow
+
+**Instance Configuration**
+- [ ] Set-up instructions to UVA
 
 
 <hr>
