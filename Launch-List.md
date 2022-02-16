@@ -19,6 +19,7 @@
   - [ ] Ancillary Services
 
 **Documents for IRB**
+- [ ] Library - Start and End workflows
 - [ ] Ready for workflow testing and text review by UVA
   - [ ] Protocol, Application & Cover Sheet
   - [ ] Data Security Plan
@@ -48,8 +49,16 @@
   - [ ] RDRC Approval
 
 **Finance**
-- [ ] Text Review by UVA
-- [ ] Workflow testing by UVA
+- [ ] Ready for workflow testing and text review by UVA
+  - [ ] Finance Information
+  - [ ] Billing Coverage Analysis
+  - [ ] Budget
+  - [ ] Contract Number and Date
+  - [ ] External Funding
+  - [ ] eNFA Confirmation
+  - [ ] eNFA Number and Date
+  - [ ] PTAO Entry
+  - [ ] Sponsor Funding Source
 
 **Metrics**
 - [ ] Log workflow start and end on all Phase I workflows
@@ -80,11 +89,19 @@
 - [ ] Study list filter and sort
 - [ ] Study Dashboard Approval Workflows UI Update - Ticket #606
 
+**Documents for IRB**
+- [ ] Ready for workflow testing and text review by UVA
+  - [ ] Recruitment Documents
+
 **UVA Compliance Reviews for IRB**
 - [ ] Ready for workflow testing and text review by UVA
   - [ ] COVID-19 Approval
   - [ ] Marketing Materials Approval
   - [ ] MR Physicist Approval
+
+**Finance**
+- [ ] Ready for workflow testing and text review by UVA
+  - [ ] Grant Pricing Request
 
 **Metrics**
 - [ ] Download filtered and sorted metrics log to spreadsheet
