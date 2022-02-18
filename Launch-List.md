@@ -42,7 +42,8 @@
   - [x] IDS Waiver Application
   - [x] IDS Approval
   - [x] IBC Approval
-  - [x] Laser Safety Approval
+  - [ ] Laser Safety Approval
+    - [ ] End Event Approval metrics
   - [ ] NICU Committee Approval
     - [ ] enum_label() error
     - [ ] approval and denied notes
