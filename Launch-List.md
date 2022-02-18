@@ -13,6 +13,7 @@
 - [ ] Ready for workflow testing and text review by UVA
   - [x] Personnel
   - [ ] Study Information
+    - [ ] Summary
   - [x] ClinicalTrials.gov
   - [x] IDE
   - [x] IND
