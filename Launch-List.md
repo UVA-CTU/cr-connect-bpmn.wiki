@@ -55,6 +55,7 @@
     - [ ] Committee Letter
     - [ ] Denied notes
   - [x] RDRC Approval
+  - [ ] CTO Review
 
 **Finance**
 - [ ] Ready for workflow testing and text review by UVA
