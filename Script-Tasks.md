@@ -307,3 +307,12 @@ Set progress status for the current study.
 Example:
 
 ```progress_status = set_study_progress_status(new_status='approved')```
+
+
+## Get Workflow Spec Information
+
+Get workflow spec information from a workflow spec id
+
+Example:
+
+```spec_info = get_spec_from_id(spec_id)```
