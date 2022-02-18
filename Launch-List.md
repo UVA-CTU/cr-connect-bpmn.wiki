@@ -59,6 +59,7 @@
 - [ ] Ready for workflow testing and text review by UVA
   - [x] Finance Information
   - [ ] Billing Coverage Analysis
+    - [ ] Insert PI approval in spreadsheet
   - [x] Budget
   - [x] Contract Number and Date
   - [x] External Funding
@@ -118,6 +119,9 @@
 - [ ] IRB Pro API monitoring
 - [ ] Update workflow status based on IRB Pro API monitoring
 - [ ] Pre-Review Submission to IRB
+- [ ] Read-Only locks
+- [ ] Zip files
+- [ ] Document submission report
 
 **Metrics**
 - [ ] Download filtered and sorted metrics log to spreadsheet
