@@ -51,6 +51,7 @@
   - [x] PRC Waiver
   - [ ] RDS-HIRE Approval
     - [ ] Committee Letter
+    - [ ] Denied notes
   - [x] RDRC Approval
 
 **Finance**
