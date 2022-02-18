@@ -17,6 +17,7 @@
   - [x] ClinicalTrials.gov
   - [x] IDE
   - [x] IND
+    - [ ] Update Holder Type and Sponsor Enum
   - [x] Ancillary Services
 
 **Documents for IRB**
