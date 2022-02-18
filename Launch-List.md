@@ -50,6 +50,7 @@
   - [x] PRC Approval
   - [x] PRC Waiver
   - [ ] RDS-HIRE Approval
+    - [ ] Committee Letter
   - [x] RDRC Approval
 
 **Finance**
