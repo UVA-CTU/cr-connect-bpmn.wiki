@@ -9,9 +9,10 @@
 - Performance issue has been addressed
 ### Need to Complete
 **Core Information**
-- [ ] Library - Start and End workflows
+- [x] Library - Start and End workflows
 - [ ] Ready for workflow testing and text review by UVA
   - [x] Personnel
+    - [ ] Boolean Form Fields not loading or loading slowly - Ticket #627
   - [ ] Study Information
     - [ ] Summary
   - [x] ClinicalTrials.gov
