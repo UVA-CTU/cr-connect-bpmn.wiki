@@ -324,6 +324,6 @@ Add data to an existing (IRB Document) spreadsheet
 
 Examples:
 
-```modify_spreadsheet(1234, 'Finance_BCA', 'C4', 'This is my inserted text')```
+```modify_spreadsheet('Finance_BCA', 'C4', 'This is my inserted text')```
 
-```modify_spreadsheet(upload_workflow_id=1234, irb_doc_code='Finance_BCA', cell='C4', text='This is my inserted text')```
+```modify_spreadsheet(irb_doc_code='Finance_BCA', cell='C4', text='This is my inserted text')```
