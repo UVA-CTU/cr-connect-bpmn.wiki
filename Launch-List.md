@@ -15,16 +15,19 @@
     - [x] All access groups
     - [ ] Boolean Form Fields not loading or loading slowly - Ticket #627
   - [ ] Study Information
+    - [ ] Blood Bank email check (ask if send again)
     - [ ] Summary
       - [x] Study Information 500 error - Ticket #628
+      - [ ] Blood Bank email date
   - [x] ClinicalTrials.gov
   - [x] IDE
   - [x] IND
-    - [ ] Update Holder Type and Sponsor Enum
+    - [x] Shared Sponsor Enum workflow
   - [x] Ancillary Services
 
 **Documents for IRB**
-- [ ] Library - Start and End workflows
+- [x] Library - Start and End workflows
+- [ ] DocZip issue - Ticket #625
 - [ ] Ready for workflow testing and text review by UVA
   - [x] Protocol, Application & Cover Sheet
   - [x] Data Security Plan
@@ -37,7 +40,7 @@
 
 **UVA Compliance Reviews for IRB**
 - [ ] Ready for workflow testing and text review by UVA
-  - [ ] Department Chair
+  - [x] Department Chair
   - [x] Blood Bank Approval
   - [x] ESCRO Approval
   - [x] FERPA/SBS Approval
