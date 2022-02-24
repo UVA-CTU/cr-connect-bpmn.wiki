@@ -16,7 +16,7 @@
     - [ ] Boolean Form Fields not loading or loading slowly - Ticket #627
   - [ ] Study Information
     - [ ] Summary
-      - [ ] Study Information 500 error - Ticket #628
+      - [x] Study Information 500 error - Ticket #628
   - [x] ClinicalTrials.gov
   - [x] IDE
   - [x] IND
