@@ -98,6 +98,11 @@
 ### Assumptions
 
 ### Need to Complete
+**Core Information**
+- [ ] Address Phase I issues
+  - [ ] Personnel
+  - [ ] Study Information
+    - [ ] Remove COVID association
 **Documents for IRB**
 - [ ] Ready for workflow testing and text review by UVA
   - [ ] Recruitment Documents
