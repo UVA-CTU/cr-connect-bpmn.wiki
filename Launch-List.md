@@ -67,7 +67,8 @@
 - [ ] Ready for workflow testing and text review by UVA
   - [x] Finance Information
   - [ ] Billing Coverage Analysis
-    - [ ] Insert PI approval in spreadsheet
+    - [x] Insert PI approval in spreadsheet
+    - [ ] Reminder emails not working
   - [x] Budget
   - [x] Contract Number and Date
   - [x] External Funding
