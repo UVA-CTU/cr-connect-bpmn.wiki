@@ -13,12 +13,12 @@
 - [ ] Ready for workflow testing and text review by UVA
   - [x] Personnel
     - [x] All access groups
-    - [ ] Boolean Form Fields not loading or loading slowly - Ticket #627
+    - [x] Boolean Form Fields not loading or loading slowly - Ticket #627
   - [ ] Study Information
     - [ ] Blood Bank email check (ask if send again)
     - [ ] Summary
       - [x] Study Information 500 error - Ticket #628
-      - [ ] Blood Bank email date
+      - [x] Blood Bank email date
   - [x] ClinicalTrials.gov
   - [x] IDE
   - [x] IND
@@ -27,7 +27,7 @@
 
 **Documents for IRB**
 - [x] Library - Start and End workflows
-- [ ] DocZip issue - Ticket #625
+- [x] DocZip issue - Ticket #625
 - [ ] Ready for workflow testing and text review by UVA
   - [x] Protocol, Application & Cover Sheet
   - [x] Data Security Plan
@@ -49,10 +49,10 @@
   - [x] IDS Waiver Application
   - [x] IDS Approval
   - [x] IBC Approval
-  - [ ] Laser Safety Approval
-    - [ ] End Event Approval metrics
+  - [x] Laser Safety Approval
+    - [x] End Event Approval metrics
   - [ ] NICU Committee Approval
-    - [ ] enum_label() error
+    - [x] enum_label() error
     - [ ] approval and denied notes
   - [x] New Medical Device Approval
   - [x] PRC Approval
