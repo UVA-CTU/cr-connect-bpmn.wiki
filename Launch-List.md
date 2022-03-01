@@ -76,7 +76,8 @@
   - [x] eNFA Confirmation
   - [x] eNFA Number and Date
   - [x] PTAO Entry
-  - [x] Sponsor Funding Source
+  - [ ] Sponsor Funding Source
+    - [ ] Needs Summary
 
 **Metrics**
 - [x] Log workflow start and end on all Phase I workflows
