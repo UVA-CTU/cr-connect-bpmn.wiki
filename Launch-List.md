@@ -37,6 +37,7 @@
   - [x] Ancillary Documents
   - [ ] Form Documents
   - [ ] non-UVA IRB Documents
+  - [ ] CTO Review
 
 **UVA Compliance Reviews for IRB**
 - [ ] Ready for workflow testing and text review by UVA
@@ -62,7 +63,6 @@
     - [ ] Committee Letter
     - [ ] Denied notes
   - [x] RDRC Approval
-  - [ ] CTO Review
 
 **Finance**
 - [ ] Ready for workflow testing and text review by UVA
