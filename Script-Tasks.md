@@ -327,3 +327,25 @@ Examples:
 ```modify_spreadsheet('Finance_BCA', 'C4', 'This is my inserted text')```
 
 ```modify_spreadsheet(irb_doc_code='Finance_BCA', cell='C4', text='This is my inserted text')```
+
+
+## Start Workflow
+
+Start a workflow programmatically. Requires a workflow_spec_id.
+
+Examples:
+
+```start_workflow(workflow_spec_id='a_workflow_spec_id')```
+
+```start_workflow('a_workflow_spec_id')```
+
+
+## Set Study Status
+
+Set the study status. Requires a study status.
+
+Study status must be 1 of 'in_progress', 'hold', 'open_for_enrollment', 'abandoned', or 'cr_connect_complete'
+
+Example:
+
+```set_study_status('cr_connect_complete')```
