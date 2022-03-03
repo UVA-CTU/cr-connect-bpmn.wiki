@@ -276,9 +276,21 @@ Examples:
 
 ## Study Status
 
+### Set Study Status
+
+Set the study status. Requires a study status.
+
+Study status must be 1 of 'in_progress', 'hold', 'open_for_enrollment', 'abandoned', or 'cr_connect_complete'
+
+Example:
+
+```set_study_status('cr_connect_complete')```
+
+### Get Study Status
+
 Get the status for the current study.
 
-Study status will be one of `in_progress`, `hold`, `open_for_enrollment`, or `abandoned`.
+Study status will be one of `in_progress`, `hold`, `open_for_enrollment`, `abandoned`, or 'cr_connect_complete'.
 
 Example:
 
@@ -338,14 +350,3 @@ Examples:
 ```start_workflow(workflow_spec_id='a_workflow_spec_id')```
 
 ```start_workflow('a_workflow_spec_id')```
-
-
-## Set Study Status
-
-Set the study status. Requires a study status.
-
-Study status must be 1 of 'in_progress', 'hold', 'open_for_enrollment', 'abandoned', or 'cr_connect_complete'
-
-Example:
-
-```set_study_status('cr_connect_complete')```
