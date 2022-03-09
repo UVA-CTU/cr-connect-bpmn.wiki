@@ -268,9 +268,9 @@ You must pass in a workflow_spec_id.
 
 Examples:
 
-```workflow_status = get_workflow_status(8)```
+```workflow_status = get_workflow_status('my_workflow_spec_id')```
 
-```workflow_status = get_workflow_status(workflow_spec_id=8)```
+```workflow_status = get_workflow_status(workflow_spec_id='my_workflow_spec_id')```
 
 ## Study Status
 
