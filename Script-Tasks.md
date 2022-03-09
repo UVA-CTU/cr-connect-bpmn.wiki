@@ -262,17 +262,15 @@ Examples:
 
 ## Workflow Status
 
-Get the current status of a workflow.
+Get the current status of a workflow for the current study.
 
-Workflow status will be one of `not_started`, `user_input_required`, `waiting`, or `complete`.
-
-You must pass in a workflow_id.
+You must pass in a workflow_spec_id.
 
 Examples:
 
 ```workflow_status = get_workflow_status(8)```
 
-```workflow_status = get_workflow_status(search_workflow_id=8)```
+```workflow_status = get_workflow_status(workflow_spec_id=8)```
 
 ## Study Status
 
