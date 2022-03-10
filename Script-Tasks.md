@@ -260,18 +260,6 @@ Examples:
 ```logs = get_logs_for_study('missing_info')```
 
 
-## Workflow Status
-
-Get the current status of a workflow for the current study.
-
-You must pass in a workflow_spec_id.
-
-Examples:
-
-```workflow_status = get_workflow_status('my_workflow_spec_id')```
-
-```workflow_status = get_workflow_status(workflow_spec_id='my_workflow_spec_id')```
-
 ## Study Status
 
 ### Set Study Status
@@ -318,6 +306,24 @@ Example:
 
 ```progress_status = set_study_progress_status(new_status='approved')```
 
+## Workflow Status
+
+Get the current status of a workflow for the current study.
+
+You must pass in a workflow_spec_id.
+
+Examples:
+
+```workflow_status = get_workflow_status('my_workflow_spec_id')```
+
+```workflow_status = get_workflow_status(workflow_spec_id='my_workflow_spec_id')```
+
+### Status List
+not_started = "not_started"
+user_input_required = "user_input_required"
+waiting = "waiting"
+complete = "complete"
+erroring = "erroring"
 
 ## Get Workflow Spec Information
 
