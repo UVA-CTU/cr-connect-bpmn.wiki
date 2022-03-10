@@ -319,11 +319,11 @@ Examples:
 ```workflow_status = get_workflow_status(workflow_spec_id='my_workflow_spec_id')```
 
 ### Status List
-not_started = "not_started"
-user_input_required = "user_input_required"
-waiting = "waiting"
-complete = "complete"
-erroring = "erroring"
+- not_started = "not_started"
+- user_input_required = "user_input_required"
+- waiting = "waiting"
+- complete = "complete"
+- erroring = "erroring"
 
 ## Get Workflow Spec Information
 
