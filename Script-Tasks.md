@@ -185,15 +185,6 @@ reset_workflow
 reset_workflow(reset_id='blah')
 ```
 
-## Zipped Files
-Creates a zip file from a list of file_ids. Returns a file model.
-
-This is meant to use as an attachment to an email message.
-
-```file_ids = [1, 2, 3]```
-
-```zip_file_model = get_zipped_files(file_ids=file_ids)```
-
 ## Get Localtime
 Converts a UTC time to a different timezone. It defaults to US/Eastern
 
@@ -219,7 +210,6 @@ or the less verbose, and less clear:
 ```
 pet_label = enum_label("PetForm", "Pet", Pet);
 ```
-
 
 ## Logging
 
@@ -259,18 +249,18 @@ Examples:
 
 ```logs = get_logs_for_study('missing_info')```
 
+## Modify Spreadsheet
+
+Add data to an existing (IRB Document) spreadsheet
+
+Examples:
+
+```modify_spreadsheet('Finance_BCA', 'C4', 'This is my inserted text')```
+
+```modify_spreadsheet(irb_doc_code='Finance_BCA', cell='C4', text='This is my inserted text')```
+
 
 ## Study Status
-
-### Set Study Status
-
-Set the study status. Requires a study status.
-
-Study status must be 1 of 'in_progress', 'hold', 'open_for_enrollment', 'abandoned', or 'cr_connect_complete'
-
-Example:
-
-```set_study_status('cr_connect_complete')```
 
 ### Get Study Status
 
@@ -281,6 +271,16 @@ Study status will be one of `in_progress`, `hold`, `open_for_enrollment`, `aband
 Example:
 
 ``` study_status = get_study_status()```
+
+### Set Study Status
+
+Set the study status. Requires a study status.
+
+Study status must be 1 of 'in_progress', 'hold', 'open_for_enrollment', 'abandoned', or 'cr_connect_complete'
+
+Example:
+
+```set_study_status('cr_connect_complete')```
 
 ## Study Progress Status
 
@@ -333,19 +333,7 @@ Example:
 
 ```spec_info = get_spec_from_id(spec_id)```
 
-
-## Modify Spreadsheet
-
-Add data to an existing (IRB Document) spreadsheet
-
-Examples:
-
-```modify_spreadsheet('Finance_BCA', 'C4', 'This is my inserted text')```
-
-```modify_spreadsheet(irb_doc_code='Finance_BCA', cell='C4', text='This is my inserted text')```
-
-
-## Start Workflow
+## Workflow - Start
 
 Start a workflow programmatically. Requires a workflow_spec_id.
 
@@ -354,3 +342,12 @@ Examples:
 ```start_workflow(workflow_spec_id='a_workflow_spec_id')```
 
 ```start_workflow('a_workflow_spec_id')```
+
+## Zipped Files
+Creates a zip file from a list of file_ids. Returns a file model.
+
+This is meant to use as an attachment to an email message.
+
+```file_ids = [1, 2, 3]```
+
+```zip_file_model = get_zipped_files(file_ids=file_ids)```
