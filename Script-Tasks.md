@@ -235,7 +235,7 @@ You can retrieve log entries for the current workflow or study.  Please note tha
 
 #### Current Workflow
 The `get_logs_for_workflow` script returns logs for the current workflow.
-It accepts 3 optional arguments to filter the query; level, code, and size, in that order. You can also pass them with keywords. 
+It accepts 3 optional arguments; level, code, and size, in that order. You can also pass them with keywords. 
 The level and code arguments filter the records.
 Size limits the number of records returned.
 
@@ -249,7 +249,7 @@ Examples:
 
 #### Current Study
 The `get_logs_for_study` script returns logs for the current study. 
-It accepts 3 optional arguments to filter the query; level, code, and size, in that order. You can also pass them with keywords. 
+It accepts 3 optional arguments; level, code, and size, in that order. You can also pass them with keywords. 
 The level and code arguments filter the records.
 Size limits the number of records returned.
 
