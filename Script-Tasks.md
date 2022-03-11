@@ -288,7 +288,21 @@ Get and set progress status for the current study.
 
 Progress status is only used when the study status is `in_progress`.
 
-Progress status can be one of `in_progress`, `submitted_for_pre_review`, `in_pre_review`, `returned_from_pre_review`, `pre_review_complete`, `agenda_date_set`, `approved`, `approved_with_conditions`, `deferred`, or `disapproved`.
+Progress status can be one of 
+| Progress Status              | UI Text                    |
+|------------------------------|----------------------------|
+| `in_progress`                | In Progress                |
+| `submitted_for_pre_review`   | Submitted for Pre-Review   |
+| `ready_for_pre_review`       | Ready for Pre-Review       |
+| `in_pre_review`.             | In pre-Review              |
+| `returned_from_pre_review`   | Returned from Pre-Review   |
+| `resubmitted_for_pre_review` | Resubmitted for Pre-Review |
+| `pre_review_complete`        | Pre-Review Complete        |
+| `agenda_date_set`            | Agenda Date Set            |
+| `approved`                   | Approved                   |
+| `approved_with_conditions`   | Approved With Conditions   |
+| `deferred`                   | Deferred                   |
+| `disapproved`                | Disapproved                |
 
 ### Get Study Progress Status
 
