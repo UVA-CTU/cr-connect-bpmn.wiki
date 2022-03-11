@@ -216,7 +216,7 @@ pet_label = enum_label("PetForm", "Pet", Pet);
 ### Adding Log Entries
 You can add log entries from a script task. The `log` script takes 3 arguments; level, code, and message.
 
-Level must be `debug`, `info`, `warning`, `error` or `critical`.
+Level must be `metrics`, `debug`, `info`, `warning`, `error` or `critical`.
 
 Code is a short string meant for searching the logs. By convention, it is lower case with underscores.
 
@@ -228,26 +228,38 @@ Examples:
 
 ```log = log(level='info', code='missing_info', message=f'You must include the correct info! We received {some_var}')```
 
+```log = log(level='metrics', code='start_workflow', message='The workflow started!')```
+
 ### Retrieving Log Entries
 You can retrieve log entries for the current workflow or study.  Please note that all log entries for a study are available on the Study Dashboard under the logs tab for everyone to see.
 
 #### Current Workflow
-The `get_logs` script accepts an optional `code` argument to filter the query. It returns logs for the current workflow.
+The `get_logs_for_workflow` script returns logs for the current workflow.
+It accepts 3 optional arguments to filter the query; level, code, and size, in that order. You can also pass them with keywords. 
+The level and code arguments filter the records.
+Size limits the number of records returned.
 
 Examples:
 
-```logs = get_logs()```
+```logs = get_logs_for_workflow()```
 
-```logs = get_logs('missing_info')```
+```logs = get_logs_for_workflow('metrics')```
+
+```logs = get_logs_for_workflow(level='info', code='missing_info', size=10)```
 
 #### Current Study
-The `get_logs_for_study` script accepts an optional `code` argument to filter the query. It returns logs for the current study.
+The `get_logs_for_study` script returns logs for the current study. 
+It accepts 3 optional arguments to filter the query; level, code, and size, in that order. You can also pass them with keywords. 
+The level and code arguments filter the records.
+Size limits the number of records returned.
 
 Examples:
 
 ```logs = get_logs_for_study()```
 
-```logs = get_logs_for_study('missing_info')```
+```logs = get_logs_for_study('metrics', 'missing_info', 10)```
+
+```logs = get_logs_for_study(level='metrics', code='missing_info', size=10)```
 
 ## Modify Spreadsheet
 
