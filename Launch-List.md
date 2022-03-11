@@ -31,12 +31,12 @@
 - [ ] Ready for workflow testing and text review by UVA
   - [x] Protocol, Application & Cover Sheet
   - [x] Data Security Plan
-  - [ ] Consent Documents
-    - [ ] End Event Summary - Not displaying Ancillary Docs
+  - [x] Consent Documents
+    - [x] End Event Summary - Not displaying Ancillary Docs
   - [x] Drug/Deview Documents
   - [x] Ancillary Documents
-  - [ ] Form Documents
-  - [ ] non-UVA IRB Documents
+  - [x] Form Documents
+  - [xa] non-UVA IRB Documents
   - [ ] CTO Review
 
 **UVA Compliance Reviews for IRB**
@@ -55,7 +55,7 @@
   - [ ] NICU Committee Approval
     - [x] enum_label() error
     - [ ] approval and denied notes
-    - [ ] Reminder email error
+    - [x] Reminder email error
   - [x] New Medical Device Approval
   - [x] PRC Approval
   - [x] PRC Waiver
@@ -67,9 +67,9 @@
 **Finance**
 - [ ] Ready for workflow testing and text review by UVA
   - [x] Finance Information
-  - [ ] Billing Coverage Analysis
+  - [x] Billing Coverage Analysis
     - [x] Insert PI approval in spreadsheet
-    - [ ] Reminder emails not working
+    - [x] Reminder emails not working
   - [x] Budget
   - [x] Contract Number and Date
   - [x] External Funding
