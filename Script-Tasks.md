@@ -278,7 +278,14 @@ Examples:
 
 Get the status for the current study.
 
-Study status will be one of `in_progress`, `hold`, `open_for_enrollment`, `abandoned`, or 'cr_connect_complete'.
+Study status will be one of:
+| Study Status              | UI Text                    |
+|-----------------------|---------------------|
+| `in_progress`         | In Progress         |
+| `open_for_enrollment` | Open for Enrollment |
+| `cr_connect_complete` | CRConnect Complete  |
+| `hold`                | Hold                |
+| `abandoned`           | Abandoned           |
 
 Example:
 
