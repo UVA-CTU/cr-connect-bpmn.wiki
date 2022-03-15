@@ -29,15 +29,28 @@ The file datastore allows a user to save metadata in one workflow within a study
 * Store: `file_data_set(file_id=x,key='somekey',value='somevalue')`
 * Retrieve: `file_data_get(file_id=x,key='somekey', default='xyz')`
 
-
 ***
 
-## Document Templates
+## Documents
+### Checking if File/Document is Uploaded
+It is possible to detect if a file has been uploaded for the current study, using the code in the Documents reference file. For example:
+
+```is_file_uploaded('Consent_AdultParentalPermission')```
+would return true if the Adult Parental Permission Consent form has been uploaded during any workflow related to the current study.
+
+### Deleting a File/Document
+You can delete a file using the code in the Documents reference file. For example:
+```delete_file('Consent_AdultParentalPermission')```
+A list of documents can also be passed in.  If you like named arguments _delete_file(code='Consent....')_ is also acceptable.
+
+### Generate Document Template
 To dynamically generate a Word document from a template, add a Script Task with an Inline Script expression:
 
 ```complete_template('template_file_name.docx', 'irb_document_code')```
 
 Replace `template_file_name.docx` with your template file name. You may add new templates to a workflow specification using the "Upload Template File" button in the Configurator.
+
+***
 
 ## Task Data
 Use Jinja template syntax to display data gathered in a particular workflow task.
@@ -107,19 +120,6 @@ You can also get data about all emails associated with a workflow spec.
 ```email_data = get_email_data(workflow_spec_id=workflow_spec_id)```
 
 This returns a list of 1 or more email models.
-
-
-## Is File/Document Uploaded
-It is possible to detect if a file has been uploaded for the current study, using the code in the Documents reference file. For example:
-
-```is_file_uploaded('Consent_AdultParentalPermission')```
-would return true if the Adult Parental Permission Consent form has been uploaded during any workflow related to the current study.
-
-## Deleting a File/Document
-You can delete a file using the code in the Documents reference file. For example:
-```delete_file('Consent_AdultParentalPermission')```
-A list of documents can also be passed in.  If you like named arguments _delete_file(code='Consent....')_ is also acceptable.
-
 
 ## Personnel Study Access / Emails
 It is possible to allow more than the owner of a workflow to log in and complete workflow tasks.
