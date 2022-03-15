@@ -280,12 +280,12 @@ Get the status for the current study.
 
 Study status will be one of:
 | Study Status              | UI Text                    |
-|-----------------------|---------------------|
-| `in_progress`         | In Progress         |
-| `open_for_enrollment` | Open for Enrollment |
-| `cr_connect_complete` | CRConnect Complete  |
-| `hold`                | Hold                |
-| `abandoned`           | Abandoned           |
+|-----------------------|-------------------------|
+| `in_progress`         | In Progress             |
+| `open_for_enrollment` | IRB Open for Enrollment |
+| `cr_connect_complete` | CRConnect Complete.     |
+| `hold`                | Hold                    |
+| `abandoned`           | Abandoned               |
 
 Example:
 
