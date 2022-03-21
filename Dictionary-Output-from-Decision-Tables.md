@@ -27,3 +27,30 @@ You can now access the output as a Python dictionary, using the dot notation we 
 This example outputs the data in Element Documentation. You could also access it in a Script Task.
 
 ![Using the output](https://user-images.githubusercontent.com/1569935/111663861-96ac4700-87e7-11eb-8b26-438816d5bca7.png)
+
+## Using Decision Tables to describe Workflow and Category Status
+
+You can use DMN tables to hide workflows and categories, as well as set additional properties on workflows.
+
+To do this, you need a DMN table alongside the top level workflow. I will use a category for this example. 
+
+First, the ID of the table needs to match the ID of the category. Here, the category ID is 'irb_submission'.
+
+![Setting the DMN ID](https://user-images.githubusercontent.com/59836375/159275125-738ae21e-6c13-496f-b750-ec1a3949555e.png)
+
+Next, the DMN table should be populated with conditions that describe state. This is a simple example where a category is always hidden- the expression is `if 1==1` and the only output tested is `True`. Set the expression and conditions in the first column. 
+
+Double-click on the second column (`category is...` box) and set the correct status output. In this case, it would be `irb_submission.status`. Generally, to set the status, it would be `workflow_id.status` or `category_id.status`.
+
+You can optionally set a message to display as well. Add a third column and set the message with `worklow_id.status` or `category_id.status`. This is especially helpful for giving users a tip about workflows in disabled or required states. 
+
+For workflows, the possible states are `hidden`, `disabled`, `required`, and `optional`.
+
+For categories, the possible state is just `hidden`.
+
+![Example DMN table](https://user-images.githubusercontent.com/59836375/159275478-b041cef4-3c4d-439d-9322-e0a80f8c40d6.png)
+
+Finally, the DMN table should be added to the top level workflow. The implementation is set to DMN, and the decision ref is the same as the DMN ID (and category ID). 
+
+![Adding to TLW](https://user-images.githubusercontent.com/59836375/159276618-69d53a17-adda-4d75-a6e8-008234dec158.png)
+
