@@ -149,7 +149,8 @@ example :
 Attempts to create a dictionary with person details, using the provided argument (a UID) and look it up through LDAP.  If no UID is provided, then returns information about the current user.
 Example: supervisor_info = ldap(supervisor_uid) sets the supervisor information to ldap details for the given uid."
 
-## Study Info
+#IRB APIs
+### Study Info
 investigators = study_info('investigators')
 pi = study_info('investigators','PI')
 scs = study_info('investigators','SC')
@@ -174,12 +175,12 @@ Which will return a dictionary of details we can get from IRB Oneline, similar t
     "UVA_STUDY_TRACKING": "UVA Study Tracking 1"
   },
 ```
-### Main Dashboard URL
+## Main Dashboard URL
 ```
 get_dashboard_url()
 ```
 
-### Reset Workflow
+## Reset Workflow
 ```
 reset_workflow
 reset_workflow(reset_id='blah')
