@@ -385,3 +385,10 @@ This is meant to use as an attachment to an email message.
 ```file_ids = [1, 2, 3]```
 
 ```zip_file_model = get_zipped_files(file_ids=file_ids)```
+
+Takes 2 optional keyword arguments; **filename** and **doc_code**
+
+- `filename` is used to name the generated file. Otherwise, `attachments.zip` is used.
+- `doc_code` is used as the document code in the DB. Otherwise, it is set to `None`.
+
+```zip_file_model = get_zipped_files(file_ids=file_ids, filename='my_file_name.zip', doc_code='CRC2_IRBSubmission_ZipFile')```
