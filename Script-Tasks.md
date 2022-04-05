@@ -180,12 +180,6 @@ Which will return a dictionary of details we can get from IRB Oneline, similar t
 get_dashboard_url()
 ```
 
-## Reset Workflow
-```
-reset_workflow
-reset_workflow(reset_id='blah')
-```
-
 ## Get Localtime
 Converts a UTC time to a different timezone. It defaults to US/Eastern
 
@@ -366,6 +360,12 @@ Get workflow spec information from a workflow spec id
 Example:
 
 ```spec_info = get_spec_from_id(spec_id)```
+
+## Reset Workflow
+```
+reset_workflow
+reset_workflow(reset_id='blah')
+```
 
 ## Workflow - Start
 
