@@ -2,11 +2,56 @@
 Occasionally there is a need to access data saved in one workflow in another workflow. Since task data is only accessible within the workflow, the ability to store data and retrieve it is available, aka the datastore.  The datastore is a key value pair with three available types; Study, User and File.
 
 #### Terms
-* key - variable name used to identify the value being stored.
+* type - the type of datastore to set; study, user, or file
+* key - variable name used to identify the value being stored
 * value - the data value to be associated with the key
-* default - value to return if key value pair has not been stored yet. 
+* file_id - the id of the associated file (only used when type is set to `file`)
+* default - value to return if key value pair has not been stored yet 
 
 A [Datastore List](https://github.com/sartography/cr-connect-bpmn/wiki/Datastore-List) is available to document information about each key value pair used in CR Connect 2.
+
+### Datastore Set
+To set a datastore, use the **data_store_set** script. It takes 3 required keyword arguments; **type**, **key**, and **value**. 
+If the type is `file`, it requires a fourth keyword argument of **file_id**.
+
+Examples:
+
+##### File
+
+`data_store_set(type='file', file_id=123, key='my_key', value='my_value')`
+
+##### Study
+
+`data_store_set(type='study', key='my_key', value='my_value')`
+
+##### User
+
+`data_store_set(type='user', key='my_key', value='my_value')`
+
+### Datastore Get
+To retrieve a datastore value, use the **data_store_get** script. It requires 2 keyword arguments; **type** and **key**. 
+If the type is file, it requires a third keyword argument of **file_id**.
+You can set an optional argument of **default** that is returned if no record is found.
+
+Examples:
+
+##### File
+
+`data_store_get(type='file', file_id=123, key='my_key')`
+
+`data_store_get(type='file', file_id=123, key='my_key', default='my_default_value')`
+
+##### Study
+
+`data_store_get(type='study', key='my_key')`
+
+`data_store_get(type='study', key='my_key', default='my_default_value')`
+
+##### User
+
+`data_store_get(type='user', key='my_key')`
+
+`data_store_get(type='user', key='my_key', default='my_default_value')`
 
 ### Study Datastore
 The study datastore allows a user to save data in one workflow within a study and retrieve it in another workflow in the same study.
@@ -74,6 +119,8 @@ For a single-file uploader field:
 {{ images[form_field_id_2].image }}
 ```
 
+***
+
 ## Email Messages
 Creates an email, using the provided `subject` and `recipients` arguments, which are required.
 The `Element Documentation` field in the script task must contain markdown/jinja that becomes the body of the email message.
@@ -121,6 +168,8 @@ You can also get data about all emails associated with a workflow spec.
 
 This returns a list of 1 or more email models.
 
+***
+
 ## Personnel Study Access / Emails
 It is possible to allow more than the owner of a workflow to log in and complete workflow tasks.
 To do add a new study assosciate, you can call:
@@ -145,9 +194,13 @@ Returns person assocated with study or an error if one is not associated.
 example : 
 ```get_study_associate('sbp3ey') => {'uid':'sbp3ey','role':'Unicorn Herder', 'send_email': False, 'access':True}```
 
+***
+
 ## LDAP
 Attempts to create a dictionary with person details, using the provided argument (a UID) and look it up through LDAP.  If no UID is provided, then returns information about the current user.
 Example: supervisor_info = ldap(supervisor_uid) sets the supervisor information to ldap details for the given uid."
+
+***
 
 #IRB APIs
 ### Study Info
@@ -175,10 +228,15 @@ Which will return a dictionary of details we can get from IRB Oneline, similar t
     "UVA_STUDY_TRACKING": "UVA Study Tracking 1"
   },
 ```
+
+***
+
 ## Main Dashboard URL
 ```
 get_dashboard_url()
 ```
+
+***
 
 ## Get Localtime
 Converts a UTC time to a different timezone. It defaults to US/Eastern
@@ -186,6 +244,8 @@ Converts a UTC time to a different timezone. It defaults to US/Eastern
 ```new_time = get_localtime(timestamp=utc_timestamp_string)```
 
 ```new_time = get_localtime(timestamp=utc_timestamp_string, timezone=timezone_string)```
+
+***
 
 ## Enumeration Label
 When you have a dropdown list of options, or an autocomplete field, you may want to find the full label the user selected,
@@ -205,6 +265,8 @@ or the less verbose, and less clear:
 ```
 pet_label = enum_label("PetForm", "Pet", Pet);
 ```
+
+***
 
 ## Logging
 
@@ -267,6 +329,8 @@ Examples:
 ```modify_spreadsheet(irb_doc_code='Finance_BCA', cell='C4', text='This is my inserted text')```
 
 
+***
+
 ## Study Status
 
 ### Get Study Status
@@ -295,6 +359,8 @@ Study status must be 1 of 'in_progress', 'hold', 'open_for_enrollment', 'abandon
 Example:
 
 ```set_study_status('cr_connect_complete')```
+
+***
 
 ## Study Progress Status
 
@@ -334,6 +400,8 @@ Example:
 
 ```progress_status = set_study_progress_status(new_status='approved')```
 
+***
+
 ## Workflow Status
 
 Get the current status of a workflow for the current study.
@@ -353,6 +421,8 @@ Examples:
 - complete = "complete"
 - erroring = "erroring"
 
+***
+
 ## Get Workflow Spec Information
 
 Get workflow spec information from a workflow spec id
@@ -361,11 +431,15 @@ Example:
 
 ```spec_info = get_spec_from_id(spec_id)```
 
+***
+
 ## Reset Workflow
 ```
 reset_workflow
 reset_workflow(reset_id='blah')
 ```
+
+***
 
 ## Workflow - Start
 
@@ -376,6 +450,8 @@ Examples:
 ```start_workflow(workflow_spec_id='a_workflow_spec_id')```
 
 ```start_workflow('a_workflow_spec_id')```
+
+***
 
 ## Zipped Files
 Creates a zip file from a list of file_ids. Returns a file model.
