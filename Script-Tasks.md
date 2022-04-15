@@ -435,8 +435,8 @@ Example:
 
 ## Reset Workflow
 ```
-reset_workflow
-reset_workflow(reset_id='blah')
+Designed for completed workflows where there is the need to force rerunning the workflow.
+reset_workflow(reset_id='workflow_spec_id')
 ```
 
 ***
