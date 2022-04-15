@@ -435,11 +435,15 @@ Example:
 
 ## Reset Workflow
 
-Will restart a completed workflow, requiring rerunning the workflow.
+Will reset any workflow to an unstarted/untouched state.  It will optionally clear any previously uploaded files or data.
 
-Example:
+Examples:
 
-```reset_workflow(reset_id='workflow_spec_id')```
+```reset_workflow('workflow_spec_id')```
+
+```reset_workflow(workflow_spec_id='workflow_spec_id')```
+
+```reset_workflow('workflow_spec_id', reset_data=True)```
 
 ***
 
@@ -449,9 +453,10 @@ Start a workflow programmatically. Requires a workflow_spec_id.
 
 Examples:
 
+```start_workflow('a_workflow_spec_id')```
+
 ```start_workflow(workflow_spec_id='a_workflow_spec_id')```
 
-```start_workflow('a_workflow_spec_id')```
 
 ***
 
