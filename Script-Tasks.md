@@ -435,7 +435,7 @@ Example:
 
 ## Reset Workflow
 
-Designed for completed workflows where there is the need to force rerunning the workflow.
+Will restart a completed workflow, requiring rerunning the workflow.
 
 Example:
 
