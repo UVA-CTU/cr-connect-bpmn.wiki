@@ -281,11 +281,11 @@ Message is a more descriptive string, including any info you want to log.
 
 Examples:
 
-```log = log(level='info', code='missing_info', message='You must include the correct info!')```
+```log_result = log(level='info', code='missing_info', message='You must include the correct info!')```
 
-```log = log(level='info', code='missing_info', message=f'You must include the correct info! We received {some_var}')```
+```log_result = log(level='info', code='missing_info', message=f'You must include the correct info! We received {some_var}')```
 
-```log = log(level='metrics', code='start_workflow', message='The workflow started!')```
+```log_result = log(level='metrics', code='start_workflow', message='The workflow started!')```
 
 ### Retrieving Log Entries
 You can retrieve log entries for the current workflow or study.  Please note that all log entries for a study are available on the Study Dashboard under the logs tab for everyone to see.
@@ -298,11 +298,11 @@ Size limits the number of records returned.
 
 Examples:
 
-```logs = get_logs_for_workflow()```
+```log_results = get_logs_for_workflow()```
 
-```logs = get_logs_for_workflow('metrics')```
+```log_results = get_logs_for_workflow('metrics')```
 
-```logs = get_logs_for_workflow(level='info', code='missing_info', size=10)```
+```log_results = get_logs_for_workflow(level='info', code='missing_info', size=10)```
 
 #### Current Study
 The `get_logs_for_study` script returns logs for the current study. 
@@ -402,7 +402,9 @@ Example:
 
 ***
 
-## Workflow Status
+## Workflow
+
+### Workflow Status
 
 Get the current status of a workflow for the current study.
 
@@ -414,7 +416,7 @@ Examples:
 
 ```workflow_status = get_workflow_status(workflow_spec_id='my_workflow_spec_id')```
 
-### Status List
+#### Status List
 - not_started = "not_started"
 - user_input_required = "user_input_required"
 - waiting = "waiting"
@@ -423,7 +425,7 @@ Examples:
 
 ***
 
-## Get Workflow Spec Information
+### Get Workflow Spec Information
 
 Get workflow spec information from a workflow spec id
 
@@ -433,7 +435,7 @@ Example:
 
 ***
 
-## Reset Workflow
+### Workflow - Reset
 
 Will reset any workflow to an unstarted/untouched state.  It will optionally clear any previously uploaded files or data.
 
@@ -447,7 +449,7 @@ Examples:
 
 ***
 
-## Workflow - Start
+### Workflow - Start
 
 Start a workflow programmatically. Requires a workflow_spec_id.
 
