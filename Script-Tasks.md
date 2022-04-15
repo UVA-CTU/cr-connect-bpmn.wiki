@@ -439,9 +439,7 @@ Designed for completed workflows where there is the need to force rerunning the 
 
 Example:
 
-```
-reset_workflow(reset_id='workflow_spec_id')
-```
+```reset_workflow(reset_id='workflow_spec_id')```
 
 ***
 
