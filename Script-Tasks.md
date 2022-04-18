@@ -287,6 +287,8 @@ Examples:
 
 ```log_result = log(level='metrics', code='start_workflow', message='The workflow started!')```
 
+_Note: Returning 'log_result' is optional._
+
 ### Retrieving Log Entries
 You can retrieve log entries for the current workflow or study.  Please note that all log entries for a study are available on the Study Dashboard under the logs tab for everyone to see.
 
