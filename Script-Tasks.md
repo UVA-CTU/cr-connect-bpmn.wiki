@@ -465,17 +465,14 @@ Examples:
 ***
 
 ## Zipped Files
-Creates a zip file from a list of file_ids. Returns a file model.
+Creates a zip file from a list of **file_ids** and a **doc_code**. Returns a file model.
 
 This is meant to use as an attachment to an email message.
 
 ```file_ids = [1, 2, 3]```
 
-```zip_file_model = get_zipped_files(file_ids=file_ids)```
+```zip_file_model = get_zipped_files(file_ids=file_ids, doc_code='CRC2_IRBSubmission_ZipFile')```
 
-Takes 2 optional keyword arguments; **filename** and **doc_code**
+Takes an optional keyword argument of **filename** that is used to name the generated file. Otherwise, `attachments.zip` is used.
 
-- `filename` is used to name the generated file. Otherwise, `attachments.zip` is used.
-- `doc_code` is used as the document code in the DB. Otherwise, it is set to `None`.
-
-```zip_file_model = get_zipped_files(file_ids=file_ids, filename='my_file_name.zip', doc_code='CRC2_IRBSubmission_ZipFile')```
+```zip_file_model = get_zipped_files(file_ids=file_ids, doc_code='CRC2_IRBSubmission_ZipFile', filename='my_file_name.zip')```
