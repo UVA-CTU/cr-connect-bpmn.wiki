@@ -344,7 +344,7 @@ Study status will be one of:
 |-----------------------|-------------------------|
 | `in_progress`         | In Progress             |
 | `open_for_enrollment` | IRB Open for Enrollment |
-| `cr_connect_complete` | CRConnect Complete.     |
+| `cr_connect_complete` | CRConnect Complete      |
 | `hold`                | Hold                    |
 | `abandoned`           | Abandoned               |
 
