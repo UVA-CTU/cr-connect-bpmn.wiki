@@ -5,9 +5,9 @@
 
 #### PB Mock
 -  Open PB Mock IRB Info for study to be tested
-  - Clear any data previously entered, if needed
-  - Set `STATUS / DETAIL` to `Error / Study not downloaded to IRB Online`, if needed
-  - Click **Submit** button
+- Clear any data previously entered, if needed
+- Set `STATUS / DETAIL` to `Error / Study not downloaded to IRB Online`, if needed
+- Click **Submit** button
 
 #### Study Toolbox
 - Set Study Status to `In Progress`, if needed
@@ -28,13 +28,12 @@ Workflow `IRB Submitted for Pre-Review Status Check` is visible to Admins Only a
 
 #### PB Mock
 -  Open PB Mock IRB Info for study to being tested
-  - Add `UVA_STUDY_TRACKING:`
-  - Add `DATE_MODIFIED:`
-  - Add `IRB_ADMINISTRATIVE_REVIEWER:`
-    - Example: `Joanna Faulconer (jld6p)`
-  - Set `STATUS / DETAIL` to `Downloaded / Study downloaded to IRB Online`, if needed
-
-
+- Add `UVA_STUDY_TRACKING:`
+- Add `DATE_MODIFIED:`
+- Add `IRB_ADMINISTRATIVE_REVIEWER:`
+  - Example: `Joanna Faulconer (jld6p)`
+- Set `STATUS / DETAIL` to `Downloaded / Study downloaded to IRB Online`, if needed
+- Click **Submit** button
 
 
 
