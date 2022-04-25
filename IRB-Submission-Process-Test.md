@@ -35,13 +35,18 @@ Workflow `IRB Submitted for Pre-Review Status Check` is visible to Admins Only a
 - Set `STATUS / DETAIL` to `Downloaded / Study downloaded to IRB Online`, if needed
 - Click **Submit** button
 
+In pre-Review
+
+and irb_info["IRBEVENT"] == "Receipt of New Protocol" (add below when available in PB Mock)
+		if irb_info["IRB_STATUS"] == "PreReview Complete New Protocol":
+
+Pre-Review Complete
+
+Investigator Agreement enabled
 
 
-submitted_for_pre_review	
-in_pre_review.	In pre-Review
 returned_from_pre_review	Returned from Pre-Review
 resubmitted_for_pre_review	Resubmitted for Pre-Review
-pre_review_complete	Pre-Review Complete
 agenda_date_set	Agenda Date Set
 approved	Approved
 approved_with_conditions	Approved With Conditions
