@@ -14,6 +14,7 @@
 - Set Study Progress Status to `Ready for Pre-Review`, if needed
 
 #### Study Dashboard State
+  ![image](https://user-images.githubusercontent.com/54854669/165836216-d541cad0-8dc3-4f3b-b039-123108a452f4.png)
 
 ### Execute Process
 - Run IRB Pre-Review Submission workflow
