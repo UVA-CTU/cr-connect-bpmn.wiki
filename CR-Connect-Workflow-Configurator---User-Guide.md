@@ -325,4 +325,4 @@ _Note: Currently Searchable Dropdown Fields does not work for enum lists populat
 
 _**Notes:**_
 - _The shortest duration the timer engine will support at this time is 1 minute._ 
-- _the current_user likely will not be available during a Timer Event.  The current_user is only established when a user physically opens a workflow._
+- _The current_user likely will not be available during a Timer Event.  The current_user is only established when a user physically opens a workflow._
