@@ -84,9 +84,11 @@ It is possible to detect if a file has been uploaded for the current study, usin
 would return true if the Adult Parental Permission Consent form has been uploaded during any workflow related to the current study.
 
 ### Deleting a File/Document
-You can delete a file using the code in the Documents reference file. For example:
+You can delete a file using the value found in the _code_ column in the Documents reference file. For example:
 ```delete_file('Consent_AdultParentalPermission')```
 A list of documents can also be passed in.  If you like named arguments _delete_file(code='Consent....')_ is also acceptable.
+
+_**Note:** Only files uploaded in the current workflow will be deleted._
 
 ### Generate Document Template
 To dynamically generate a Word document from a template, add a Script Task with an Inline Script expression:
