@@ -478,3 +478,12 @@ This is meant to use as an attachment to an email message.
 Takes an optional keyword argument of **filename** that is used to name the generated file. Otherwise, `attachments.zip` is used.
 
 ```zip_file_model = get_zipped_files(file_ids=file_ids, doc_code='CRC2_IRBSubmission_ZipFile', filename='my_file_name.zip')```
+
+## Get Instance
+Returns the value of the SERVER_NAME environment variable.
+
+Currently, this is `staging.crconnect.uvadcos.io` for the staging server and `testing.crconnect.uvadcos.io` for the testing server.
+
+Example:
+
+```instance = get_instance()```
