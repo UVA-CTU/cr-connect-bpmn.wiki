@@ -449,7 +449,7 @@ Examples:
 
 ```reset_workflow(workflow_spec_id='workflow_spec_id')```
 
-```reset_workflow('workflow_spec_id', reset_data=True)```
+```reset_workflow('workflow_spec_id', clear_data=True)```
 
 ***
 
