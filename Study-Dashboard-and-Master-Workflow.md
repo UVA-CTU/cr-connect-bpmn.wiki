@@ -1,3 +1,3 @@
 
 
-the different state types are 'required','disabled','optional','hidden'
+the different state types are 'required','disabled','optional','hidden', 'locked'
