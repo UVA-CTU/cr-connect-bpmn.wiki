@@ -487,3 +487,19 @@ Currently, this is `staging.crconnect.uvadcos.io` for the staging server and `te
 Example:
 
 ```instance = get_instance()```
+
+## Workflow State
+
+Returns a dictionary containing `state` and `message` for a workflow.
+
+```{'state': 'required', 'message': 'This workflow is required.'}```
+
+```{'state': None, 'message': None}```
+
+Requires a `workflow_spec_id`.
+
+Examples:
+
+```workflow_state = get_workflow_state('simple_workflow')```
+
+```workflow_state = get_workflow_state(workflow_spec_id='simple_workflow')```
