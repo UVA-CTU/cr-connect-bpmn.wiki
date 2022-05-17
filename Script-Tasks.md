@@ -482,7 +482,7 @@ Takes an optional keyword argument of **filename** that is used to name the gene
 ## Get Instance
 Returns the value of the INSTANCE_NAME environment variable.
 
-Currently, this is `staging.crconnect.uvadcos.io` for the staging server and `testing.crconnect.uvadcos.io` for the testing server.
+Currently, this is `staging` for the staging server and `testing` for the testing server.
 
 Example:
 
