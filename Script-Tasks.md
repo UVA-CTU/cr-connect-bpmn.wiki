@@ -95,7 +95,13 @@ To dynamically generate a Word document from a template, add a Script Task with 
 
 ```complete_template('template_file_name.docx', 'irb_document_code')```
 
-Replace `template_file_name.docx` with your template file name. You may add new templates to a workflow specification using the "Upload Template File" button in the Configurator.
+Replace `template_file_name.docx` with your template file name.
+
+We use the template file name to name the generated document. If you want to use a different name, you can pass an optional third parameter.
+
+```complete_template('template_file_name.docx', 'irb_document_code', 'some_other_file_name.docx')```
+
+You may add new templates to a workflow specification using the "Upload Template File" button in the Configurator.
 
 ***
 
