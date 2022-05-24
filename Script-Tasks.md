@@ -141,11 +141,23 @@ In place of an email address, we accept the string 'associated', in which case w
 
 The reply_to argument can contain an email address.  Each project will be setup to have have a default reply_to email address.  For CRConnect it is: uvacrconnect@virginia.edu.
 
-The attachments arguments can contain a doc_code or list of doc_codes.
+#### Attachments
+The attachments are based on doc_codes, but you can also pass a list of file_names to specify specific files.
 
-Returns an `email_model`. You can pass email_model.id to the `get_email_data` script.
+You do this with a tuple containing the doc_code and the list.
 
-Examples:
+```('Study_App_Doc', [])``` -- This would send all files for Study_App_Doc
+
+```('Study_App_Doc', ['some_file'])``` -- This would only send the file named 'some_file'
+
+```('Study_App_Doc', ['some_file', 'some_other_file'])``` -- This would send both 'some_file' and 'some_other_file'
+
+You can also pass a list of these doc_code tuples
+
+```[('Study_App_Doc', []),('Study_Protocol_Document', [])]```
+
+
+### Examples:
 
 ```email_model = email(subject="My Subject", recipients=["dhf8r@virginia.edu", pi.email, 'associated'])```
 
@@ -153,9 +165,14 @@ Examples:
 
 ```email_model = email(subject="My Subject", recipients="user@example.com", reply_to="reply_to@example.com")```
 
-```email_model = email(subject="My Subject", recipients="user@example.com", attachments='Study_App_Doc')```
+```email_model = email(subject="My Subject", recipients="user@example.com", attachments=('Study_App_Doc', []))```
 
-```email_model = email(subject="My Subject", recipients="user@example.com", attachments=['Study_App_Doc','Study_Protocol_Document'])```
+```email_model = email(subject="My Subject", recipients="user@example.com", attachments=('Study_App_Doc', ['some_file']))```
+
+```email_model = email(subject="My Subject", recipients="user@example.com", attachments=[('Study_App_Doc', []),('Study_Protocol_Document', [])])```
+
+
+Returns an `email_model`. You can pass email_model.id to the `get_email_data` script.
 
 
 In non-production environments, the email will be delivered to a shared mailtrap account that authorized users can check to see if the generated email looks correct. Access to mailtrap can be requested from the current development team. https://mailtrap.io/
