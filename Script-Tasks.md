@@ -526,3 +526,13 @@ Examples:
 ```workflow_state = get_workflow_state('simple_workflow')```
 
 ```workflow_state = get_workflow_state(workflow_spec_id='simple_workflow')```
+
+## Current User
+
+Returns information about the current user, including `id`, `uid`, `is_admin`, and `ldap_info`.
+
+If the current user is actually an admin impersonating another user, then we also return information about the `impersonator`.
+
+Example:
+
+```current_user = get_current_user()```
