@@ -88,7 +88,11 @@ You can delete a file using the value found in the _code_ column in the Document
 ```delete_file('Consent_AdultParentalPermission')```
 A list of documents can also be passed in.  If you like named arguments _delete_file(code='Consent....')_ is also acceptable.
 
-_**Note:** Only files uploaded in the current workflow will be deleted._
+_**Note:** This deletes all files with this code for the entire study._
+
+If you only want to delete files for the current workflow, you can add a `study_wide` parameter. For example:
+
+```delete_file('Consent_AdultParentalPermission', study_wide=False)```
 
 ### Generate Document Template
 To dynamically generate a Word document from a template, add a Script Task with an Inline Script expression:
