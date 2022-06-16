@@ -145,20 +145,34 @@ In place of an email address, we accept the string 'associated', in which case w
 
 The reply_to argument can contain an email address.  Each project will be setup to have have a default reply_to email address.  For CRConnect it is: uvacrconnect@virginia.edu.
 
-#### Attachments
-The attachments are based on doc_codes, but you can also pass a list of file_names to specify specific files.
+### Attachments
 
-You do this with a tuple containing the doc_code and the list.
+The attachments are based on doc_codes. The attachments argument can include a doc_code or list of doc_codes.
 
-```('Study_App_Doc', [])``` -- This would send all files for Study_App_Doc
+```attachments='Study_App_Doc'```
 
-```('Study_App_Doc', ['some_file'])``` -- This would only send the file named 'some_file'
+```attachments=['Study_App_Doc', 'Study_Protocol_Document']```
 
-```('Study_App_Doc', ['some_file', 'some_other_file'])``` -- This would send both 'some_file' and 'some_other_file'
+#### Filtering attachments
+
+Normally, we include *all* files for each doc_code. 
+
+To filter the files for a particular doc code, you can send a doc_code **tuple** instead of a doc_code. A doc_code tuple contains a doc_code and list (of file_names).
+
+```attachments=('Study_App_Doc', [])``` -- This would send all files for Study_App_Doc
+
+```attachments=('Study_App_Doc', ['some_file'])``` -- This would only send the file named 'some_file'
+
+```attachments=('Study_App_Doc', ['some_file', 'some_other_file'])``` -- This would send both 'some_file' and 'some_other_file'
 
 You can also pass a list of these doc_code tuples
 
-```[('Study_App_Doc', []),('Study_Protocol_Document', [])]```
+```attachments=[('Study_App_Doc', []),('Study_Protocol_Document', [])]```
+
+
+You can mix the doc_code strings and doc_code tuples any way you want.
+
+```attachments=['Study_App_Doc', ('Study_Protocol_Document', ['some_file'])]```
 
 
 ### Examples:
@@ -169,11 +183,17 @@ You can also pass a list of these doc_code tuples
 
 ```email_model = email(subject="My Subject", recipients="user@example.com", reply_to="reply_to@example.com")```
 
+```email_model = email(subject="My Subject", recipients="user@example.com", attachments='Study_App_Doc')```
+
+```email_model = email(subject="My Subject", recipients="user@example.com", attachments=['Study_App_Doc', Study_Protocol_Document])```
+
 ```email_model = email(subject="My Subject", recipients="user@example.com", attachments=('Study_App_Doc', []))```
 
 ```email_model = email(subject="My Subject", recipients="user@example.com", attachments=('Study_App_Doc', ['some_file']))```
 
-```email_model = email(subject="My Subject", recipients="user@example.com", attachments=[('Study_App_Doc', []),('Study_Protocol_Document', [])])```
+```email_model = email(subject="My Subject", recipients="user@example.com", attachments=[('Study_App_Doc', []), ('Study_Protocol_Document',['some_file'])])```
+
+```email_model = email(subject="My Subject", recipients="user@example.com", attachments=['Study_App_Doc', ('Study_Protocol_Document', ['some_file'])])```
 
 
 Returns an `email_model`. You can pass email_model.id to the `get_email_data` script.
