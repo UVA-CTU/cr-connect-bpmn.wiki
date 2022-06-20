@@ -560,3 +560,10 @@ If the current user is actually an admin impersonating another user, then we als
 Example:
 
 ```current_user = get_current_user()```
+
+## Pre Review
+Retrieve information about submissions returned to the PI during Pre Review.
+
+Example:
+
+```pre_reviews = get_pre_reviews()```
