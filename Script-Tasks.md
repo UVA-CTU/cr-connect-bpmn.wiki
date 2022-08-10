@@ -1,5 +1,5 @@
 ## Datastore
-Occasionally there is a need to access data saved in one workflow in another workflow. Since task data is only accessible within the workflow, the ability to store data and retrieve it is available, aka the datastore.  The datastore is a key value pair with three available types; Study, User and File.
+Occasionally there is a need to access data saved in one workflow in another workflow. Since task data is only accessible within the workflow, the ability to store data and retrieve it is available, aka the datastore.  The datastore is a key value pair with three available types; Study, User and File.  A datastore is scoped to the process level, i.e., will not be the same in a sub-process or Call Activity.
 
 #### Terms
 * type - the type of datastore to set; study, user, or file
