@@ -510,6 +510,7 @@ Examples:
 
 ```start_workflow(workflow_spec_id='a_workflow_spec_id')```
 
+_Note: Previously stated workflows will not be restarted.  They must be in the "not_started" state_
 
 ***
 
