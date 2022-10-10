@@ -76,6 +76,12 @@ The file datastore allows a user to save metadata in one workflow within a study
 
 ***
 
+## Delete Variables
+
+Using `delete_variables()` instead of `del()` does not throw an error if the variable listed is not found.
+
+***
+
 ## Documents
 ### Checking if File/Document is Uploaded
 It is possible to detect if a file has been uploaded for the current study, using the code in the Documents reference file. For example:
