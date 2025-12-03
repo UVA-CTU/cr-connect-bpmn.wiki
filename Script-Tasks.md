@@ -325,6 +325,23 @@ pet_label = enum_label("PetForm", "Pet", Pet);
 
 ## Logging
 
+Log a message to the console
+
+### Adding Log Messages
+You can add log messages from a script task. The `logger` script takes 1 argument; message.
+If succesfull, logger returns the logged message.
+
+Examples:
+
+```log_result = logger(message='You must include a log message!')```
+
+
+***
+
+## Log
+
+Log a message to the Database
+
 ### Adding Log Entries
 You can add log entries from a script task. The `log` script takes 3 arguments; level, code, and message.
 
@@ -374,6 +391,8 @@ Examples:
 ```logs = get_logs_for_study('metrics', 'missing_info', 10)```
 
 ```logs = get_logs_for_study(level='metrics', code='missing_info', size=10)```
+
+***
 
 ## Modify Spreadsheet
 
